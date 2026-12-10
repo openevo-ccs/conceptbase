@@ -1779,3 +1779,54 @@ concepts:
         source: ECS unit AI and society pathway (lab_manager scoping note of 2026-11-25)
         definitionAuthorship: AI draft of 2026-11-25, awaiting review
         reviewLabel: Drafted with AI assistance, open for review.
+
+  - id: OE-SANDBOX-CONCEPT-oe-interdisciplinary-environmental-conditions
+    type: oe:Concept
+    sandboxMeta:
+      created: "2026-12-10"
+      expiresOn: "2027-12-10"
+      status: active
+    version: 0.1.0
+    definedInVocabulary: OE-INTERDISCIPLINARY-v1.0.0
+    labels:
+      en: Environmental Conditions
+    definitions:
+      en:
+        general: >
+          Everything outside a variant that affects how far it lasts or
+          spreads: the physical surroundings, other variants, and people's
+          decisions. The conditions include what others are doing, so a group
+          can make its own conditions. Four questions open up any case. Which
+          variants are compared? Which conditions favour or hinder each of
+          them? Who or what shapes those conditions: many separate choices
+          that nobody coordinates, someone acting on purpose, or both? Do the
+          variants change the conditions in return? The word selection is
+          used only after these questions have been answered, and only where
+          there is variation, a link between a property of the variants and
+          how far they spread, and something passed on. Wording for students:
+          what helps something spread, and what holds it back.
+    relations:
+      skos:related:
+        - OE-CONCEPT-oe-interdisciplinary-selection
+        - OE-CONCEPT-oe-interdisciplinary-niche-construction
+        - OE-CONCEPT-oe-interdisciplinary-agency
+        - OE-CONCEPT-oe-interdisciplinary-variation
+        - OE-CONCEPT-bio-core-selection-pressure
+        - OE-CONCEPT-bio-core-domestication
+        - OE-CONCEPT-bio-core-frequency-dependent-selection
+        - OE-SANDBOX-CONCEPT-oe-interdisciplinary-algorithmic-selection
+    examples:
+      - "A dog breed in which a breeder keeps the puppies with the wanted traits (someone acting on purpose), while ordinary life decides which puppies thrive (many separate choices)."
+      - "A teaching method that spreads because teachers copy colleagues and a ministry lists it in the syllabus (both together), and that then becomes the default that new teachers meet (the variant changes the conditions)."
+    nonExamples:
+      - "The makeup of a variant taken by itself, such as its genes or its design. Conditions are what lies outside it."
+    citations:
+      - text: >
+          Krier, S. (2026). Intelligence as a Resource: How exactly should we
+          think about artificial intelligence? arXiv preprint arXiv:2612.04545.
+        doi: "10.48550/arXiv.2612.04545"
+    extensions:
+      oe:ecs.origin:
+        source: lab_manager design note of 2026-12-07 on the AI and commons extension of the ECS unit (Krier 2026 is the case that prompted it)
+        definitionAuthorship: AI draft of 2026-12-10, awaiting review
+        reviewLabel: Drafted with AI assistance, open for review.
