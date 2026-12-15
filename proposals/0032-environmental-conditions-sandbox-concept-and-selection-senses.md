@@ -41,7 +41,7 @@ A student who takes the biology sense into the AI case is told the two are one k
 
 **Alternatives for the reviewers.**
 1. Leave Selection as it is and rely on the new sandbox concept alone. Cheapest. The mismatch stays in the stable record.
-2. Split the education and AI senses into a separate concept about choosing (for example "Deliberate Choosing") and keep Selection for the two no-chooser senses. Cleaner, and it changes what existing strands point at, so it likely counts as MAJOR.
+2. Split the education and AI senses into a separate concept about choosing (for example "Deliberate Choosing") and keep Selection for the two no-chooser senses. Cleaner. It changes what existing strands point at, so it likely counts as MAJOR.
 
 A third alternative came up in the lab's later discussion: leave each sense as it is and attach a table that says, for each context, whether the case meets the test and who shapes the conditions. That table could live outside ConceptBase.
 
