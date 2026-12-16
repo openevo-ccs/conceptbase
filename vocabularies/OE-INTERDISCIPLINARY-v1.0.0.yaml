@@ -1924,9 +1924,9 @@ concepts:
     nonExamples:
     - Competition between two groups. That is competition between groups, which can favour cooperation inside
       each one.
+    - Scouts arguing for different nest sites while sharing one goal. That is competition among options.
     citations:
-    - &id001
-      text: West, S. A., Fisher, R. M., Gardner, A., & Kiers, E. T. (2015). Major evolutionary transitions
+    - text: West, S. A., Fisher, R. M., Gardner, A., & Kiers, E. T. (2015). Major evolutionary transitions
         in individuality. Proceedings of the National Academy of Sciences, 112(33), 10112-10119.
       doi: 10.1073/pnas.1421402112
     extensions:
@@ -1994,7 +1994,9 @@ concepts:
     - A cost that falls on a rule-breaker by accident, such as an injury while breaking the rule. The group
       did not place it.
     citations:
-    - *id001
+    - text: West, S. A., Fisher, R. M., Gardner, A., & Kiers, E. T. (2015). Major evolutionary transitions
+        in individuality. Proceedings of the National Academy of Sciences, 112(33), 10112-10119.
+      doi: 10.1073/pnas.1421402112
     extensions:
       oe:ecs.origin:
         source: lab_manager design note of 2026-12-15 on Ostrom's principles across human and non-human
