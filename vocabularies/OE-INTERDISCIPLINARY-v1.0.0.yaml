@@ -2136,6 +2136,11 @@ concepts:
     - text: Samuelson, P. A. (1954). The pure theory of public expenditure. Review of Economics and Statistics,
         36(4), 387-389.
     extensions:
+      oe:layers:
+        rung: 3
+        scale: [group, society]
+        lens: [function]
+        contexts: [human-institution]
       oe:ecs.origin:
         source: lab_manager design notes of 2026-12-16 on missing concepts and a layered model for the Ostrom,
           bees and brains space, and the Human Ecology Review 2027 draft on collective intelligence and
@@ -2173,6 +2178,11 @@ concepts:
     - text: 'Kollock, P. (1998). Social dilemmas: The anatomy of cooperation. Annual Review of Sociology,
         24, 183-214.'
     extensions:
+      oe:layers:
+        rung: 3
+        scale: [group]
+        lens: [function]
+        contexts: [any]
       oe:ecs.origin:
         source: lab_manager design notes of 2026-12-16 on missing concepts and a layered model for the Ostrom,
           bees and brains space, and the Human Ecology Review 2027 draft on collective intelligence and
@@ -2217,6 +2227,11 @@ concepts:
         Cambridge University Press.'
       doi: 10.1017/CBO9780511807763
     extensions:
+      oe:layers:
+        rung: 1
+        scale: [group, society]
+        lens: [mechanism, function, culture]
+        contexts: [human-institution]
       oe:ecs.origin:
         source: lab_manager design notes of 2026-12-16 on missing concepts and a layered model for the Ostrom,
           bees and brains space, and the Human Ecology Review 2027 draft on collective intelligence and
@@ -2262,6 +2277,11 @@ concepts:
         in the teaching of evolution. International Journal of Education in Mathematics, Science and Technology.
       doi: 10.21601/ijese/12223
     extensions:
+      oe:layers:
+        rung: 3
+        scale: [population]
+        lens: [mechanism, phylogeny]
+        contexts: [any]
       oe:ecs.origin:
         source: lab_manager design notes of 2026-12-16 on missing concepts and a layered model for the Ostrom,
           bees and brains space, and the Human Ecology Review 2027 draft on collective intelligence and
@@ -2303,6 +2323,11 @@ concepts:
         as collective information processing. Cognition, 106433.
       doi: 10.1016/j.cognition.2025.106433
     extensions:
+      oe:layers:
+        rung: 3
+        scale: [circuit, group]
+        lens: [mechanism]
+        contexts: [any]
       oe:ecs.origin:
         source: lab_manager design notes of 2026-12-16 on missing concepts and a layered model for the Ostrom,
           bees and brains space, and the Human Ecology Review 2027 draft on collective intelligence and
@@ -2342,6 +2367,11 @@ concepts:
     - text: Tomasello, M. (2008). Origins of Human Communication. MIT Press.
     - text: Herwix, A., et al. (2025). Core design principles for just sustainability transitions.
     extensions:
+      oe:layers:
+        rung: 3
+        scale: [organism, group]
+        lens: [mechanism, culture]
+        contexts: [human-institution, social-insect]
       oe:ecs.origin:
         source: lab_manager design notes of 2026-12-16 on missing concepts and a layered model for the Ostrom,
           bees and brains space, and the Human Ecology Review 2027 draft on collective intelligence and
@@ -2380,6 +2410,11 @@ concepts:
     - text: Tinbergen, N. (1963). On aims and methods of ethology. Zeitschrift fuer Tierpsychologie, 20,
         410-433.
     extensions:
+      oe:layers:
+        rung: 3
+        scale: [part, organism, group, society]
+        lens: [mechanism, function]
+        contexts: [any]
       oe:ecs.origin:
         source: lab_manager design notes of 2026-12-16 on missing concepts and a layered model for the Ostrom,
           bees and brains space, and the Human Ecology Review 2027 draft on collective intelligence and
@@ -2414,6 +2449,11 @@ concepts:
     nonExamples:
     - A level of difficulty in a game or a grade level in school. Those are other uses of the word.
     extensions:
+      oe:layers:
+        rung: 3
+        scale: [part, circuit, organism, group, population, society]
+        lens: [mechanism]
+        contexts: [any]
       oe:ecs.origin:
         source: lab_manager design notes of 2026-12-16 on missing concepts and a layered model for the Ostrom,
           bees and brains space, and the Human Ecology Review 2027 draft on collective intelligence and

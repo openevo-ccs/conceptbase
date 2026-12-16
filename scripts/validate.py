@@ -33,7 +33,7 @@ from referencing import Registry, Resource
 from referencing.exceptions import NoSuchResource
 
 SCHEMAS_DIR = pathlib.Path(__file__).resolve().parent.parent / "schemas"
-CONTAINER_KEYS = ("concepts", "competencies")
+CONTAINER_KEYS = ("concepts", "competencies", "relationRecords")
 
 
 def _load_yaml(path):
