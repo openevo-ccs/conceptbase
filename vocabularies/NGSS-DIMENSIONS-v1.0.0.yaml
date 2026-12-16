@@ -1,0 +1,378 @@
+# ============================================================================
+# OpenEvo ConceptBase -- Controlled Vocabulary: NGSS-DIMENSIONS
+# ============================================================================
+# Path: /vocabularies/NGSS-DIMENSIONS-v1.0.0.yaml
+#
+# The two NGSS dimensions that RFC-0006 left out: the seven crosscutting
+# concepts and the eight science and engineering practices (RFC-0034).
+# RFC-0006 and RFC-0015 hold the third dimension, the disciplinary core
+# ideas, as performance-expectation competencies in competencybase.
+#
+# Names and numbering follow NGSS Appendix G (crosscutting concepts) and
+# Appendix F (practices), April 2013. Definitions are paraphrases, kept short,
+# with a wording for students. Each entry names its framework tag
+# (oe:ngss.frameworkTag) so that framework relations can point at it.
+# ============================================================================
+
+meta:
+  id: NGSS-DIMENSIONS
+  version: 1.0.0
+  status: proposed
+  scope: The seven NGSS crosscutting concepts and eight science and engineering practices, as named in
+    NGSS Appendices G and F (2013).
+  discipline: science education
+  license: CC-BY-NC-SA-4.0
+  authors:
+  - name: OpenEvo ConceptBase Maintainers
+  conformsTo: OE-SCHEMA-CONCEPT-v1.2.0
+  phase: 1
+concepts:
+- id: OE-CONCEPT-ngss-dimensions-patterns
+  type: oe:Concept
+  status: proposed
+  version: 1.0.0
+  definedInVocabulary: NGSS-DIMENSIONS-v1.0.0
+  labels:
+    en: Patterns
+  definitions:
+    en:
+      general: 'Regularities in shapes, events and relationships that can be noticed, sorted and used
+        to ask why they occur. Wording for students: Things that repeat or fit together in a way you can
+        spot.'
+  relations:
+    skos:related:
+    - OE-SANDBOX-CONCEPT-oe-interdisciplinary-emergence
+  citations:
+  - text: 'NGSS Lead States (2013). Next Generation Science Standards: For States, By States. Washington,
+      DC: The National Academies Press.'
+  extensions:
+    oe:conceptRole: framework-dimension
+    oe:ngss.dimension: crosscutting-concept
+    oe:ngss.number: 1
+    oe:ngss.frameworkTag: ngss-ccc:patterns
+    oe:ngss.source: NGSS Appendix G, Crosscutting Concepts in the NGSS (April 2013)
+    oe:authorship: Definition paraphrased by an AI draft of 2026-12-16 from the cited appendix, awaiting
+      review. Drafted with AI assistance, open for review.
+- id: OE-CONCEPT-ngss-dimensions-cause-and-effect
+  type: oe:Concept
+  status: proposed
+  version: 1.0.0
+  definedInVocabulary: NGSS-DIMENSIONS-v1.0.0
+  labels:
+    en: Cause and Effect
+  definitions:
+    en:
+      general: 'Events have causes, often several at once, and finding the mechanism that links a cause
+        to its effect is a core job of science. Wording for students: What makes something happen, and
+        how.'
+  citations:
+  - text: 'NGSS Lead States (2013). Next Generation Science Standards: For States, By States. Washington,
+      DC: The National Academies Press.'
+  extensions:
+    oe:conceptRole: framework-dimension
+    oe:ngss.dimension: crosscutting-concept
+    oe:ngss.number: 2
+    oe:ngss.frameworkTag: ngss-ccc:cause-and-effect
+    oe:ngss.source: NGSS Appendix G, Crosscutting Concepts in the NGSS (April 2013)
+    oe:authorship: Definition paraphrased by an AI draft of 2026-12-16 from the cited appendix, awaiting
+      review. Drafted with AI assistance, open for review.
+- id: OE-CONCEPT-ngss-dimensions-scale-proportion-and-quantity
+  type: oe:Concept
+  status: proposed
+  version: 1.0.0
+  definedInVocabulary: NGSS-DIMENSIONS-v1.0.0
+  labels:
+    en: Scale, Proportion and Quantity
+  definitions:
+    en:
+      general: 'What matters about a phenomenon depends on its size, time span and amount, and a change
+        of scale can change what happens. Wording for students: How big, how long and how much can change
+        the story.'
+  citations:
+  - text: 'NGSS Lead States (2013). Next Generation Science Standards: For States, By States. Washington,
+      DC: The National Academies Press.'
+  extensions:
+    oe:conceptRole: framework-dimension
+    oe:ngss.dimension: crosscutting-concept
+    oe:ngss.number: 3
+    oe:ngss.frameworkTag: ngss-ccc:scale-proportion-and-quantity
+    oe:ngss.source: NGSS Appendix G, Crosscutting Concepts in the NGSS (April 2013)
+    oe:authorship: Definition paraphrased by an AI draft of 2026-12-16 from the cited appendix, awaiting
+      review. Drafted with AI assistance, open for review.
+- id: OE-CONCEPT-ngss-dimensions-systems-and-system-models
+  type: oe:Concept
+  status: proposed
+  version: 1.0.0
+  definedInVocabulary: NGSS-DIMENSIONS-v1.0.0
+  labels:
+    en: Systems and System Models
+  definitions:
+    en:
+      general: 'A system is a set of interacting parts. Deciding where its boundary lies and building
+        a model of it makes it possible to study how it behaves. Wording for students: A whole made of
+        parts that affect each other, and a model that shows how.'
+  relations:
+    skos:related:
+    - OE-SANDBOX-CONCEPT-oe-interdisciplinary-complex-systems
+    - OE-SANDBOX-CONCEPT-oe-interdisciplinary-emergence
+  citations:
+  - text: 'NGSS Lead States (2013). Next Generation Science Standards: For States, By States. Washington,
+      DC: The National Academies Press.'
+  extensions:
+    oe:conceptRole: framework-dimension
+    oe:ngss.dimension: crosscutting-concept
+    oe:ngss.number: 4
+    oe:ngss.frameworkTag: ngss-ccc:systems-and-system-models
+    oe:ngss.source: NGSS Appendix G, Crosscutting Concepts in the NGSS (April 2013)
+    oe:authorship: Definition paraphrased by an AI draft of 2026-12-16 from the cited appendix, awaiting
+      review. Drafted with AI assistance, open for review.
+- id: OE-CONCEPT-ngss-dimensions-energy-and-matter
+  type: oe:Concept
+  status: proposed
+  version: 1.0.0
+  definedInVocabulary: NGSS-DIMENSIONS-v1.0.0
+  labels:
+    en: Energy and Matter
+  definitions:
+    en:
+      general: 'Tracking the flow of energy and matter into, out of and within a system shows what the
+        system can and cannot do. Wording for students: Where stuff and energy come from, where they go
+        and how they get used.'
+  citations:
+  - text: 'NGSS Lead States (2013). Next Generation Science Standards: For States, By States. Washington,
+      DC: The National Academies Press.'
+  extensions:
+    oe:conceptRole: framework-dimension
+    oe:ngss.dimension: crosscutting-concept
+    oe:ngss.number: 5
+    oe:ngss.frameworkTag: ngss-ccc:energy-and-matter
+    oe:ngss.source: NGSS Appendix G, Crosscutting Concepts in the NGSS (April 2013)
+    oe:authorship: Definition paraphrased by an AI draft of 2026-12-16 from the cited appendix, awaiting
+      review. Drafted with AI assistance, open for review.
+- id: OE-CONCEPT-ngss-dimensions-structure-and-function
+  type: oe:Concept
+  status: proposed
+  version: 1.0.0
+  definedInVocabulary: NGSS-DIMENSIONS-v1.0.0
+  labels:
+    en: Structure and Function
+  definitions:
+    en:
+      general: 'The shape of a thing and the parts it is made of shape what it can do. Wording for students:
+        How a thing''s shape and parts decide what it does.'
+  citations:
+  - text: 'NGSS Lead States (2013). Next Generation Science Standards: For States, By States. Washington,
+      DC: The National Academies Press.'
+  extensions:
+    oe:conceptRole: framework-dimension
+    oe:ngss.dimension: crosscutting-concept
+    oe:ngss.number: 6
+    oe:ngss.frameworkTag: ngss-ccc:structure-and-function
+    oe:ngss.source: NGSS Appendix G, Crosscutting Concepts in the NGSS (April 2013)
+    oe:authorship: Definition paraphrased by an AI draft of 2026-12-16 from the cited appendix, awaiting
+      review. Drafted with AI assistance, open for review.
+- id: OE-CONCEPT-ngss-dimensions-stability-and-change
+  type: oe:Concept
+  status: proposed
+  version: 1.0.0
+  definedInVocabulary: NGSS-DIMENSIONS-v1.0.0
+  labels:
+    en: Stability and Change
+  definitions:
+    en:
+      general: 'A system can stay steady or change. What keeps it steady and what sets the pace of change
+        are key things to study. Wording for students: What keeps something steady, and what makes it
+        change.'
+  relations:
+    skos:related:
+    - OE-SANDBOX-CONCEPT-oe-interdisciplinary-non-linear-change
+  citations:
+  - text: 'NGSS Lead States (2013). Next Generation Science Standards: For States, By States. Washington,
+      DC: The National Academies Press.'
+  extensions:
+    oe:conceptRole: framework-dimension
+    oe:ngss.dimension: crosscutting-concept
+    oe:ngss.number: 7
+    oe:ngss.frameworkTag: ngss-ccc:stability-and-change
+    oe:ngss.source: NGSS Appendix G, Crosscutting Concepts in the NGSS (April 2013)
+    oe:authorship: Definition paraphrased by an AI draft of 2026-12-16 from the cited appendix, awaiting
+      review. Drafted with AI assistance, open for review.
+- id: OE-CONCEPT-ngss-dimensions-asking-questions-and-defining-problems
+  type: oe:Concept
+  status: proposed
+  version: 1.0.0
+  definedInVocabulary: NGSS-DIMENSIONS-v1.0.0
+  labels:
+    en: Asking Questions and Defining Problems
+  definitions:
+    en:
+      general: 'Asking questions about phenomena, data and claims in science, and defining problems to
+        be solved in engineering. Wording for students: Working out what to ask, or what needs fixing.'
+  citations:
+  - text: 'NGSS Lead States (2013). Next Generation Science Standards: For States, By States. Washington,
+      DC: The National Academies Press.'
+  extensions:
+    oe:conceptRole: framework-dimension
+    oe:ngss.dimension: science-and-engineering-practice
+    oe:ngss.number: 1
+    oe:ngss.frameworkTag: ngss-sep:asking-questions-and-defining-problems
+    oe:ngss.source: NGSS Appendix F, Science and Engineering Practices in the NGSS (April 2013)
+    oe:authorship: Definition paraphrased by an AI draft of 2026-12-16 from the cited appendix, awaiting
+      review. Drafted with AI assistance, open for review.
+- id: OE-CONCEPT-ngss-dimensions-developing-and-using-models
+  type: oe:Concept
+  status: proposed
+  version: 1.0.0
+  definedInVocabulary: NGSS-DIMENSIONS-v1.0.0
+  labels:
+    en: Developing and Using Models
+  definitions:
+    en:
+      general: 'Building, testing and revising models (diagrams, physical, mathematical or computer) to
+        explain a phenomenon or predict what will happen. Wording for students: Making a simplified picture
+        or program of how something works, and trying it out.'
+  citations:
+  - text: 'NGSS Lead States (2013). Next Generation Science Standards: For States, By States. Washington,
+      DC: The National Academies Press.'
+  extensions:
+    oe:conceptRole: framework-dimension
+    oe:ngss.dimension: science-and-engineering-practice
+    oe:ngss.number: 2
+    oe:ngss.frameworkTag: ngss-sep:developing-and-using-models
+    oe:ngss.source: NGSS Appendix F, Science and Engineering Practices in the NGSS (April 2013)
+    oe:authorship: Definition paraphrased by an AI draft of 2026-12-16 from the cited appendix, awaiting
+      review. Drafted with AI assistance, open for review.
+- id: OE-CONCEPT-ngss-dimensions-planning-and-carrying-out-investigations
+  type: oe:Concept
+  status: proposed
+  version: 1.0.0
+  definedInVocabulary: NGSS-DIMENSIONS-v1.0.0
+  labels:
+    en: Planning and Carrying Out Investigations
+  definitions:
+    en:
+      general: 'Designing and running observations or experiments that produce evidence, with attention
+        to variables and fair tests. Wording for students: Setting up a fair test and doing it.'
+  citations:
+  - text: 'NGSS Lead States (2013). Next Generation Science Standards: For States, By States. Washington,
+      DC: The National Academies Press.'
+  extensions:
+    oe:conceptRole: framework-dimension
+    oe:ngss.dimension: science-and-engineering-practice
+    oe:ngss.number: 3
+    oe:ngss.frameworkTag: ngss-sep:planning-and-carrying-out-investigations
+    oe:ngss.source: NGSS Appendix F, Science and Engineering Practices in the NGSS (April 2013)
+    oe:authorship: Definition paraphrased by an AI draft of 2026-12-16 from the cited appendix, awaiting
+      review. Drafted with AI assistance, open for review.
+- id: OE-CONCEPT-ngss-dimensions-analyzing-and-interpreting-data
+  type: oe:Concept
+  status: proposed
+  version: 1.0.0
+  definedInVocabulary: NGSS-DIMENSIONS-v1.0.0
+  labels:
+    en: Analyzing and Interpreting Data
+  definitions:
+    en:
+      general: 'Organising, displaying and analysing data to find patterns and judge what they show. Wording
+        for students: Looking at results to see what they say.'
+  citations:
+  - text: 'NGSS Lead States (2013). Next Generation Science Standards: For States, By States. Washington,
+      DC: The National Academies Press.'
+  extensions:
+    oe:conceptRole: framework-dimension
+    oe:ngss.dimension: science-and-engineering-practice
+    oe:ngss.number: 4
+    oe:ngss.frameworkTag: ngss-sep:analyzing-and-interpreting-data
+    oe:ngss.source: NGSS Appendix F, Science and Engineering Practices in the NGSS (April 2013)
+    oe:authorship: Definition paraphrased by an AI draft of 2026-12-16 from the cited appendix, awaiting
+      review. Drafted with AI assistance, open for review.
+- id: OE-CONCEPT-ngss-dimensions-using-mathematics-and-computational-thinking
+  type: oe:Concept
+  status: proposed
+  version: 1.0.0
+  definedInVocabulary: NGSS-DIMENSIONS-v1.0.0
+  labels:
+    en: Using Mathematics and Computational Thinking
+  definitions:
+    en:
+      general: 'Using measurement, calculation, statistics, simulation and algorithms to describe and
+        predict phenomena. Wording for students: Using numbers, rules and programs to describe and predict.'
+  citations:
+  - text: 'NGSS Lead States (2013). Next Generation Science Standards: For States, By States. Washington,
+      DC: The National Academies Press.'
+  extensions:
+    oe:conceptRole: framework-dimension
+    oe:ngss.dimension: science-and-engineering-practice
+    oe:ngss.number: 5
+    oe:ngss.frameworkTag: ngss-sep:using-mathematics-and-computational-thinking
+    oe:ngss.source: NGSS Appendix F, Science and Engineering Practices in the NGSS (April 2013)
+    oe:authorship: Definition paraphrased by an AI draft of 2026-12-16 from the cited appendix, awaiting
+      review. Drafted with AI assistance, open for review.
+- id: OE-CONCEPT-ngss-dimensions-constructing-explanations-and-designing-solutions
+  type: oe:Concept
+  status: proposed
+  version: 1.0.0
+  definedInVocabulary: NGSS-DIMENSIONS-v1.0.0
+  labels:
+    en: Constructing Explanations and Designing Solutions
+  definitions:
+    en:
+      general: 'Building explanations from evidence and theory in science, and designing solutions that
+        meet stated criteria in engineering. Wording for students: Explaining why something happens, or
+        designing something that works.'
+  citations:
+  - text: 'NGSS Lead States (2013). Next Generation Science Standards: For States, By States. Washington,
+      DC: The National Academies Press.'
+  extensions:
+    oe:conceptRole: framework-dimension
+    oe:ngss.dimension: science-and-engineering-practice
+    oe:ngss.number: 6
+    oe:ngss.frameworkTag: ngss-sep:constructing-explanations-and-designing-solutions
+    oe:ngss.source: NGSS Appendix F, Science and Engineering Practices in the NGSS (April 2013)
+    oe:authorship: Definition paraphrased by an AI draft of 2026-12-16 from the cited appendix, awaiting
+      review. Drafted with AI assistance, open for review.
+- id: OE-CONCEPT-ngss-dimensions-engaging-in-argument-from-evidence
+  type: oe:Concept
+  status: proposed
+  version: 1.0.0
+  definedInVocabulary: NGSS-DIMENSIONS-v1.0.0
+  labels:
+    en: Engaging in Argument from Evidence
+  definitions:
+    en:
+      general: 'Weighing claims against evidence, comparing explanations and critiquing reasoning in a
+        reasoned exchange. Wording for students: Backing a claim with evidence and testing other people''s
+        claims fairly.'
+  citations:
+  - text: 'NGSS Lead States (2013). Next Generation Science Standards: For States, By States. Washington,
+      DC: The National Academies Press.'
+  extensions:
+    oe:conceptRole: framework-dimension
+    oe:ngss.dimension: science-and-engineering-practice
+    oe:ngss.number: 7
+    oe:ngss.frameworkTag: ngss-sep:engaging-in-argument-from-evidence
+    oe:ngss.source: NGSS Appendix F, Science and Engineering Practices in the NGSS (April 2013)
+    oe:authorship: Definition paraphrased by an AI draft of 2026-12-16 from the cited appendix, awaiting
+      review. Drafted with AI assistance, open for review.
+- id: OE-CONCEPT-ngss-dimensions-obtaining-evaluating-and-communicating-information
+  type: oe:Concept
+  status: proposed
+  version: 1.0.0
+  definedInVocabulary: NGSS-DIMENSIONS-v1.0.0
+  labels:
+    en: Obtaining, Evaluating and Communicating Information
+  definitions:
+    en:
+      general: 'Reading, judging and sharing scientific and technical information in words, figures and
+        talk. Wording for students: Finding good information, judging it, and passing it on clearly.'
+  citations:
+  - text: 'NGSS Lead States (2013). Next Generation Science Standards: For States, By States. Washington,
+      DC: The National Academies Press.'
+  extensions:
+    oe:conceptRole: framework-dimension
+    oe:ngss.dimension: science-and-engineering-practice
+    oe:ngss.number: 8
+    oe:ngss.frameworkTag: ngss-sep:obtaining-evaluating-and-communicating-information
+    oe:ngss.source: NGSS Appendix F, Science and Engineering Practices in the NGSS (April 2013)
+    oe:authorship: Definition paraphrased by an AI draft of 2026-12-16 from the cited appendix, awaiting
+      review. Drafted with AI assistance, open for review.

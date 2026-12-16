@@ -1,0 +1,28 @@
+{
+  "citations": [
+    {
+      "text": "NGSS Lead States (2013). Next Generation Science Standards: For States, By States. Washington, DC: The National Academies Press."
+    }
+  ],
+  "definedInVocabulary": "NGSS-DIMENSIONS-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "Using measurement, calculation, statistics, simulation and algorithms to describe and predict phenomena. Wording for students: Using numbers, rules and programs to describe and predict."
+    }
+  },
+  "extensions": {
+    "oe:authorship": "Definition paraphrased by an AI draft of 2026-12-16 from the cited appendix, awaiting review. Drafted with AI assistance, open for review.",
+    "oe:conceptRole": "framework-dimension",
+    "oe:ngss.dimension": "science-and-engineering-practice",
+    "oe:ngss.frameworkTag": "ngss-sep:using-mathematics-and-computational-thinking",
+    "oe:ngss.number": 5,
+    "oe:ngss.source": "NGSS Appendix F, Science and Engineering Practices in the NGSS (April 2013)"
+  },
+  "id": "OE-CONCEPT-ngss-dimensions-using-mathematics-and-computational-thinking",
+  "labels": {
+    "en": "Using Mathematics and Computational Thinking"
+  },
+  "status": "proposed",
+  "type": "oe:Concept",
+  "version": "1.0.0"
+}

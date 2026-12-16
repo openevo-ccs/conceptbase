@@ -1,0 +1,28 @@
+{
+  "citations": [
+    {
+      "text": "NGSS Lead States (2013). Next Generation Science Standards: For States, By States. Washington, DC: The National Academies Press."
+    }
+  ],
+  "definedInVocabulary": "NGSS-DIMENSIONS-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "Events have causes, often several at once, and finding the mechanism that links a cause to its effect is a core job of science. Wording for students: What makes something happen, and how."
+    }
+  },
+  "extensions": {
+    "oe:authorship": "Definition paraphrased by an AI draft of 2026-12-16 from the cited appendix, awaiting review. Drafted with AI assistance, open for review.",
+    "oe:conceptRole": "framework-dimension",
+    "oe:ngss.dimension": "crosscutting-concept",
+    "oe:ngss.frameworkTag": "ngss-ccc:cause-and-effect",
+    "oe:ngss.number": 2,
+    "oe:ngss.source": "NGSS Appendix G, Crosscutting Concepts in the NGSS (April 2013)"
+  },
+  "id": "OE-CONCEPT-ngss-dimensions-cause-and-effect",
+  "labels": {
+    "en": "Cause and Effect"
+  },
+  "status": "proposed",
+  "type": "oe:Concept",
+  "version": "1.0.0"
+}

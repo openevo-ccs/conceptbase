@@ -1,0 +1,28 @@
+{
+  "citations": [
+    {
+      "text": "NGSS Lead States (2013). Next Generation Science Standards: For States, By States. Washington, DC: The National Academies Press."
+    }
+  ],
+  "definedInVocabulary": "NGSS-DIMENSIONS-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "Weighing claims against evidence, comparing explanations and critiquing reasoning in a reasoned exchange. Wording for students: Backing a claim with evidence and testing other people's claims fairly."
+    }
+  },
+  "extensions": {
+    "oe:authorship": "Definition paraphrased by an AI draft of 2026-12-16 from the cited appendix, awaiting review. Drafted with AI assistance, open for review.",
+    "oe:conceptRole": "framework-dimension",
+    "oe:ngss.dimension": "science-and-engineering-practice",
+    "oe:ngss.frameworkTag": "ngss-sep:engaging-in-argument-from-evidence",
+    "oe:ngss.number": 7,
+    "oe:ngss.source": "NGSS Appendix F, Science and Engineering Practices in the NGSS (April 2013)"
+  },
+  "id": "OE-CONCEPT-ngss-dimensions-engaging-in-argument-from-evidence",
+  "labels": {
+    "en": "Engaging in Argument from Evidence"
+  },
+  "status": "proposed",
+  "type": "oe:Concept",
+  "version": "1.0.0"
+}
