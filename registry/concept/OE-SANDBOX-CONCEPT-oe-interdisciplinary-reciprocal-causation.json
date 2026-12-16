@@ -1,0 +1,48 @@
+{
+  "citations": [
+    {
+      "text": "Tinbergen, N. (1963). On aims and methods of ethology. Zeitschrift fuer Tierpsychologie, 20, 410-433."
+    }
+  ],
+  "definedInVocabulary": "OE-INTERDISCIPLINARY-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "A relationship in which two things each shape the other, so that cause and effect run in both directions. It often links a whole and its parts, or processes on different time scales. Wording for students: A shapes B, and B shapes A."
+    }
+  },
+  "examples": [
+    "A community's rules shape what its members do, and members' actions change the rules over time.",
+    "Organisms change their surroundings, and the changed surroundings change which organisms do well.",
+    "A swarm's growing support for a nest site recruits more scouts, who add to the support."
+  ],
+  "extensions": {
+    "oe:ecs.origin": {
+      "definitionAuthorship": "AI draft of 2026-12-16, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "lab_manager design notes of 2026-12-16 on missing concepts and a layered model for the Ostrom, bees and brains space, and the Human Ecology Review 2027 draft on collective intelligence and social-ecological dilemmas"
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-oe-interdisciplinary-reciprocal-causation",
+  "labels": {
+    "en": "Reciprocal Causation"
+  },
+  "nonExamples": [
+    "A one-way chain in which A causes B and B causes C, with nothing coming back."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-feedback-loop",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-non-linear-change",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-complex-systems",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-emergence",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-interdependence"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2026-12-16",
+    "expiresOn": "2027-12-16",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}
