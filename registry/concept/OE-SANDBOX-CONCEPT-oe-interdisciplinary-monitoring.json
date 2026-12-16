@@ -1,0 +1,40 @@
+{
+  "definedInVocabulary": "OE-INTERDISCIPLINARY-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "Watching what members of a group do so that breaking a shared rule can be noticed. Wording for students: Keeping an eye on whether everyone keeps to the agreement."
+    }
+  },
+  "examples": [
+    "Villagers who share a forest watching each other's wood collection, or paying a warden accountable to them.",
+    "Bees checking the eggs in a hive and removing those laid by other workers."
+  ],
+  "extensions": {
+    "oe:ecs.origin": {
+      "definitionAuthorship": "AI draft of 2026-12-16, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "lab_manager design note of 2026-12-15 on Ostrom's principles across human and non-human systems (section on three problems of a group), and the ECS unit item on Honeybee Democracy"
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-oe-interdisciplinary-monitoring",
+  "labels": {
+    "en": "Monitoring"
+  },
+  "nonExamples": [
+    "Watching your own thinking. That is a different idea, metacognitive monitoring, and has its own concept."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-sanctioning",
+      "OE-CONCEPT-oe-interdisciplinary-norms",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-common-pool-resource"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2026-12-16",
+    "expiresOn": "2027-12-16",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

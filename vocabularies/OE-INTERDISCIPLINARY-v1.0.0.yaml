@@ -1830,3 +1830,278 @@ concepts:
         source: lab_manager design note of 2026-12-07 on the AI and commons extension of the ECS unit (Krier 2026 is the case that prompted it)
         definitionAuthorship: AI draft of 2026-12-10, awaiting review
         reviewLabel: Drafted with AI assistance, open for review.
+  - id: OE-SANDBOX-CONCEPT-oe-interdisciplinary-collective-decision-making
+    type: oe:Concept
+    sandboxMeta:
+      created: '2026-12-16'
+      expiresOn: '2027-12-16'
+      status: active
+    version: 0.1.0
+    definedInVocabulary: OE-INTERDISCIPLINARY-v1.0.0
+    labels:
+      en: Collective Decision-Making
+    definitions:
+      en:
+        general: 'A group ending up with one choice that its members share, whether by voting, by talking
+          it through, by copying each other, or by a signal that builds until enough members agree. Wording
+          for students: How a group turns many views into one choice.'
+    relations:
+      skos:related:
+      - OE-SANDBOX-CONCEPT-oe-interdisciplinary-collective-information-processing
+      - OE-CONCEPT-oe-interdisciplinary-cooperation
+      - OE-SANDBOX-CONCEPT-oe-interdisciplinary-social-interaction
+    examples:
+    - A honeybee swarm choosing a new nest site, where scouts advertise sites and the swarm leaves once
+      enough scouts are at one site.
+    - A village meeting that settles who may use a pasture and for how long.
+    nonExamples:
+    - One person choosing alone for the group. The choice is the group's only when members' views or signals
+      feed into it.
+    citations:
+    - text: Seeley, T. D. (2010). Honeybee Democracy. Princeton University Press.
+    extensions:
+      oe:ecs.origin:
+        source: lab_manager design note of 2026-12-15 on Ostrom's principles across human and non-human
+          systems (section on three problems of a group), and the ECS unit item on Honeybee Democracy
+        definitionAuthorship: AI draft of 2026-12-16, awaiting review
+        reviewLabel: Drafted with AI assistance, open for review.
+  - id: OE-SANDBOX-CONCEPT-oe-interdisciplinary-quorum
+    type: oe:Concept
+    sandboxMeta:
+      created: '2026-12-16'
+      expiresOn: '2027-12-16'
+      status: active
+    version: 0.1.0
+    definedInVocabulary: OE-INTERDISCIPLINARY-v1.0.0
+    labels:
+      en: Quorum
+    definitions:
+      en:
+        general: 'The number or share of members that must favour an option before the group acts on it.
+          Wording for students: The point at which enough members agree for the group to go ahead.'
+    relations:
+      skos:related:
+      - OE-SANDBOX-CONCEPT-oe-interdisciplinary-collective-decision-making
+      - OE-SANDBOX-CONCEPT-oe-interdisciplinary-collective-information-processing
+    examples:
+    - 'Honeybee scouts at one nest site: once enough of them are there, the swarm prepares to leave.'
+    - A council that may vote only when more than half of its members are present.
+    - Bacteria that switch on a behaviour once enough neighbours have released the same chemical signal.
+    nonExamples:
+    - A rule that the first member to speak decides. No count of members is involved.
+    citations:
+    - text: Seeley, T. D. (2010). Honeybee Democracy. Princeton University Press.
+    extensions:
+      oe:ecs.origin:
+        source: lab_manager design note of 2026-12-15 on Ostrom's principles across human and non-human
+          systems (section on three problems of a group), and the ECS unit item on Honeybee Democracy
+        definitionAuthorship: AI draft of 2026-12-16, awaiting review
+        reviewLabel: Drafted with AI assistance, open for review.
+  - id: OE-SANDBOX-CONCEPT-oe-interdisciplinary-within-group-competition
+    type: oe:Concept
+    sandboxMeta:
+      created: '2026-12-16'
+      expiresOn: '2027-12-16'
+      status: active
+    version: 0.1.0
+    definedInVocabulary: OE-INTERDISCIPLINARY-v1.0.0
+    labels:
+      en: Within-Group Competition
+    definitions:
+      en:
+        general: 'Members of one group competing with each other for resources, status or offspring, in
+          ways that can work against what is best for the whole group. Wording for students: When members
+          of the same team compete in ways that can hurt the team.'
+    relations:
+      skos:related:
+      - OE-CONCEPT-bio-core-multilevel-selection
+      - OE-SANDBOX-CONCEPT-oe-interdisciplinary-free-riding
+      - OE-CONCEPT-oe-interdisciplinary-cooperation
+    examples:
+    - Worker bees laying their own eggs in a hive, which costs the colony work. Other workers remove those
+      eggs.
+    - Fishers in one village each taking as many fish as they can from a shared lake.
+    nonExamples:
+    - Competition between two groups. That is competition between groups, which can favour cooperation inside
+      each one.
+    - Scouts arguing for different nest sites while sharing one goal. That is competition among options.
+    citations:
+    - text: West, S. A., Fisher, R. M., Gardner, A., & Kiers, E. T. (2015). Major evolutionary transitions
+        in individuality. Proceedings of the National Academy of Sciences, 112(33), 10112-10119.
+      doi: 10.1073/pnas.1421402112
+    extensions:
+      oe:ecs.origin:
+        source: lab_manager design note of 2026-12-15 on Ostrom's principles across human and non-human
+          systems (section on three problems of a group), and the ECS unit item on Honeybee Democracy
+        definitionAuthorship: AI draft of 2026-12-16, awaiting review
+        reviewLabel: Drafted with AI assistance, open for review.
+  - id: OE-SANDBOX-CONCEPT-oe-interdisciplinary-monitoring
+    type: oe:Concept
+    sandboxMeta:
+      created: '2026-12-16'
+      expiresOn: '2027-12-16'
+      status: active
+    version: 0.1.0
+    definedInVocabulary: OE-INTERDISCIPLINARY-v1.0.0
+    labels:
+      en: Monitoring
+    definitions:
+      en:
+        general: 'Watching what members of a group do so that breaking a shared rule can be noticed. Wording
+          for students: Keeping an eye on whether everyone keeps to the agreement.'
+    relations:
+      skos:related:
+      - OE-SANDBOX-CONCEPT-oe-interdisciplinary-sanctioning
+      - OE-CONCEPT-oe-interdisciplinary-norms
+      - OE-SANDBOX-CONCEPT-oe-interdisciplinary-common-pool-resource
+    examples:
+    - Villagers who share a forest watching each other's wood collection, or paying a warden accountable
+      to them.
+    - Bees checking the eggs in a hive and removing those laid by other workers.
+    nonExamples:
+    - Watching your own thinking. That is a different idea, metacognitive monitoring, and has its own concept.
+    extensions:
+      oe:ecs.origin:
+        source: lab_manager design note of 2026-12-15 on Ostrom's principles across human and non-human
+          systems (section on three problems of a group), and the ECS unit item on Honeybee Democracy
+        definitionAuthorship: AI draft of 2026-12-16, awaiting review
+        reviewLabel: Drafted with AI assistance, open for review.
+  - id: OE-SANDBOX-CONCEPT-oe-interdisciplinary-sanctioning
+    type: oe:Concept
+    sandboxMeta:
+      created: '2026-12-16'
+      expiresOn: '2027-12-16'
+      status: active
+    version: 0.1.0
+    definedInVocabulary: OE-INTERDISCIPLINARY-v1.0.0
+    labels:
+      en: Sanctioning
+    definitions:
+      en:
+        general: 'A cost that other group members, or people acting for them, place on a member who breaks
+          a shared rule, so that breaking it does not pay. In some animal societies the same job is done
+          by policing, for example workers removing eggs laid by other workers. Wording for students: What
+          the group does to someone who breaks the agreement, so that breaking it is not worth it.'
+    relations:
+      skos:related:
+      - OE-SANDBOX-CONCEPT-oe-interdisciplinary-monitoring
+      - OE-SANDBOX-CONCEPT-oe-interdisciplinary-free-riding
+      - OE-CONCEPT-oe-interdisciplinary-norms
+    examples:
+    - A fine that grows with each repeated breach of a fishing rule.
+    - Honeybee workers destroying eggs laid by other workers.
+    nonExamples:
+    - A cost that falls on a rule-breaker by accident, such as an injury while breaking the rule. The group
+      did not place it.
+    citations:
+    - text: West, S. A., Fisher, R. M., Gardner, A., & Kiers, E. T. (2015). Major evolutionary transitions
+        in individuality. Proceedings of the National Academy of Sciences, 112(33), 10112-10119.
+      doi: 10.1073/pnas.1421402112
+    extensions:
+      oe:ecs.origin:
+        source: lab_manager design note of 2026-12-15 on Ostrom's principles across human and non-human
+          systems (section on three problems of a group), and the ECS unit item on Honeybee Democracy
+        definitionAuthorship: AI draft of 2026-12-16, awaiting review
+        reviewLabel: Drafted with AI assistance, open for review.
+  - id: OE-SANDBOX-CONCEPT-oe-interdisciplinary-inhibition
+    type: oe:Concept
+    sandboxMeta:
+      created: '2026-12-16'
+      expiresOn: '2027-12-16'
+      status: active
+    version: 0.1.0
+    definedInVocabulary: OE-INTERDISCIPLINARY-v1.0.0
+    labels:
+      en: Inhibition
+    definitions:
+      en:
+        general: 'One part of a system reducing or stopping the activity of another part. Meanings differ
+          by field: in the brain, a nerve cell lowering the chance that another fires; in a group, a member
+          or rule holding others back. Wording for students: One part holding another part back.'
+    relations:
+      skos:related:
+      - OE-CONCEPT-oe-interdisciplinary-cooperation
+      - OE-SANDBOX-CONCEPT-oe-interdisciplinary-complex-systems
+      - OE-SANDBOX-CONCEPT-oe-interdisciplinary-feedback-loop
+    examples:
+    - Nerve cells that lower the chance that their neighbours fire, so that one action wins out over another.
+    - A meeting rule that stops members from speaking over each other.
+    nonExamples:
+    - Shyness or self-restraint as a trait of a person. This concept is about parts of a system acting on
+      each other.
+    citations:
+    - text: 'Rosenbaum, D. A. (2014). It''s a Jungle in There: How Competition and Cooperation in the Brain
+        Shape the Mind. Oxford University Press.'
+    extensions:
+      oe:ecs.origin:
+        source: lab_manager design note of 2026-12-15 on Ostrom's principles across human and non-human
+          systems (section on three problems of a group), and the ECS unit item on Honeybee Democracy
+        definitionAuthorship: AI draft of 2026-12-16, awaiting review
+        reviewLabel: Drafted with AI assistance, open for review.
+  - id: OE-SANDBOX-CONCEPT-oe-interdisciplinary-feedback-loop
+    type: oe:Concept
+    sandboxMeta:
+      created: '2026-12-16'
+      expiresOn: '2027-12-16'
+      status: active
+    version: 0.1.0
+    definedInVocabulary: OE-INTERDISCIPLINARY-v1.0.0
+    labels:
+      en: Feedback Loop
+    definitions:
+      en:
+        general: 'A process whose result changes the process itself. A positive loop strengthens the change;
+          a negative loop pushes back toward a steady state. Wording for students: When what happens next
+          depends on what just happened.'
+    relations:
+      skos:related:
+      - OE-SANDBOX-CONCEPT-oe-interdisciplinary-complex-systems
+      - OE-SANDBOX-CONCEPT-oe-interdisciplinary-emergence
+      - OE-SANDBOX-CONCEPT-oe-interdisciplinary-non-linear-change
+    examples:
+    - A honeybee scout dancing harder for a better nest site, which brings more scouts, who dance for it
+      in turn.
+    - A thermostat switching the heating off once a room is warm.
+    nonExamples:
+    - A teacher's comment on a student's work. That sense of feedback is about information given to a learner,
+      and it is not a loop in a system unless the comment changes what the next comment will be.
+    extensions:
+      oe:ecs.origin:
+        source: lab_manager design note of 2026-12-15 on Ostrom's principles across human and non-human
+          systems (section on three problems of a group), and the ECS unit item on Honeybee Democracy
+        definitionAuthorship: AI draft of 2026-12-16, awaiting review
+        reviewLabel: Drafted with AI assistance, open for review.
+  - id: OE-SANDBOX-CONCEPT-oe-interdisciplinary-swarm-intelligence
+    type: oe:Concept
+    sandboxMeta:
+      created: '2026-12-16'
+      expiresOn: '2027-12-16'
+      status: active
+    version: 0.1.0
+    definedInVocabulary: OE-INTERDISCIPLINARY-v1.0.0
+    labels:
+      en: Swarm Intelligence
+    definitions:
+      en:
+        general: 'A group of members following local rules and exchanging simple signals, with no leader
+          and no plan for the whole group, reaching a good result for the group. Wording for students: A
+          crowd with no boss that still solves a problem.'
+    relations:
+      skos:related:
+      - OE-SANDBOX-CONCEPT-oe-interdisciplinary-collective-information-processing
+      - OE-SANDBOX-CONCEPT-oe-interdisciplinary-collective-decision-making
+      - OE-SANDBOX-CONCEPT-oe-interdisciplinary-emergence
+      - OE-SANDBOX-CONCEPT-oe-interdisciplinary-complex-systems
+    examples:
+    - A honeybee swarm choosing among nest sites.
+    - Ants finding a short path to food by following and reinforcing each other's scent trails.
+    nonExamples:
+    - A group carrying out a plan made by its leader. The intelligence here comes from the way members interact.
+    citations:
+    - text: Seeley, T. D. (2010). Honeybee Democracy. Princeton University Press.
+    extensions:
+      oe:ecs.origin:
+        source: lab_manager design note of 2026-12-15 on Ostrom's principles across human and non-human
+          systems (section on three problems of a group), and the ECS unit item on Honeybee Democracy
+        definitionAuthorship: AI draft of 2026-12-16, awaiting review
+        reviewLabel: Drafted with AI assistance, open for review.

@@ -1,0 +1,40 @@
+{
+  "definedInVocabulary": "OE-INTERDISCIPLINARY-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "A process whose result changes the process itself. A positive loop strengthens the change; a negative loop pushes back toward a steady state. Wording for students: When what happens next depends on what just happened."
+    }
+  },
+  "examples": [
+    "A honeybee scout dancing harder for a better nest site, which brings more scouts, who dance for it in turn.",
+    "A thermostat switching the heating off once a room is warm."
+  ],
+  "extensions": {
+    "oe:ecs.origin": {
+      "definitionAuthorship": "AI draft of 2026-12-16, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "lab_manager design note of 2026-12-15 on Ostrom's principles across human and non-human systems (section on three problems of a group), and the ECS unit item on Honeybee Democracy"
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-oe-interdisciplinary-feedback-loop",
+  "labels": {
+    "en": "Feedback Loop"
+  },
+  "nonExamples": [
+    "A teacher's comment on a student's work. That sense of feedback is about information given to a learner, and it is not a loop in a system unless the comment changes what the next comment will be."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-complex-systems",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-emergence",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-non-linear-change"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2026-12-16",
+    "expiresOn": "2027-12-16",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

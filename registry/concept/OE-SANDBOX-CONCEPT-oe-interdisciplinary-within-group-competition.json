@@ -1,0 +1,47 @@
+{
+  "citations": [
+    {
+      "doi": "10.1073/pnas.1421402112",
+      "text": "West, S. A., Fisher, R. M., Gardner, A., & Kiers, E. T. (2015). Major evolutionary transitions in individuality. Proceedings of the National Academy of Sciences, 112(33), 10112-10119."
+    }
+  ],
+  "definedInVocabulary": "OE-INTERDISCIPLINARY-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "Members of one group competing with each other for resources, status or offspring, in ways that can work against what is best for the whole group. Wording for students: When members of the same team compete in ways that can hurt the team."
+    }
+  },
+  "examples": [
+    "Worker bees laying their own eggs in a hive, which costs the colony work. Other workers remove those eggs.",
+    "Fishers in one village each taking as many fish as they can from a shared lake."
+  ],
+  "extensions": {
+    "oe:ecs.origin": {
+      "definitionAuthorship": "AI draft of 2026-12-16, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "lab_manager design note of 2026-12-15 on Ostrom's principles across human and non-human systems (section on three problems of a group), and the ECS unit item on Honeybee Democracy"
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-oe-interdisciplinary-within-group-competition",
+  "labels": {
+    "en": "Within-Group Competition"
+  },
+  "nonExamples": [
+    "Competition between two groups. That is competition between groups, which can favour cooperation inside each one.",
+    "Scouts arguing for different nest sites while sharing one goal. That is competition among options."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-CONCEPT-bio-core-multilevel-selection",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-free-riding",
+      "OE-CONCEPT-oe-interdisciplinary-cooperation"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2026-12-16",
+    "expiresOn": "2027-12-16",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

@@ -1,0 +1,45 @@
+{
+  "citations": [
+    {
+      "text": "Rosenbaum, D. A. (2014). It's a Jungle in There: How Competition and Cooperation in the Brain Shape the Mind. Oxford University Press."
+    }
+  ],
+  "definedInVocabulary": "OE-INTERDISCIPLINARY-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "One part of a system reducing or stopping the activity of another part. Meanings differ by field: in the brain, a nerve cell lowering the chance that another fires; in a group, a member or rule holding others back. Wording for students: One part holding another part back."
+    }
+  },
+  "examples": [
+    "Nerve cells that lower the chance that their neighbours fire, so that one action wins out over another.",
+    "A meeting rule that stops members from speaking over each other."
+  ],
+  "extensions": {
+    "oe:ecs.origin": {
+      "definitionAuthorship": "AI draft of 2026-12-16, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "lab_manager design note of 2026-12-15 on Ostrom's principles across human and non-human systems (section on three problems of a group), and the ECS unit item on Honeybee Democracy"
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-oe-interdisciplinary-inhibition",
+  "labels": {
+    "en": "Inhibition"
+  },
+  "nonExamples": [
+    "Shyness or self-restraint as a trait of a person. This concept is about parts of a system acting on each other."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-CONCEPT-oe-interdisciplinary-cooperation",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-complex-systems",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-feedback-loop"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2026-12-16",
+    "expiresOn": "2027-12-16",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}
