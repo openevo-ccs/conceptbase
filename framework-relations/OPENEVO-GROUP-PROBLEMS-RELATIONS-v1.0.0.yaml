@@ -1,0 +1,409 @@
+# ============================================================================
+# OpenEvo ConceptBase -- Framework Relations: group problems, KMK Basiskonzepte, NGSS dimensions
+# ============================================================================
+# Path: /framework-relations/OPENEVO-GROUP-PROBLEMS-RELATIONS-v1.0.0.yaml
+#
+# Seed content for RFC-0034. Relations between three kinds of framework tag:
+#   kmk-basiskonzepte-biologie-2024:<tag>  existing tags, as in RFC-0018
+#   ngss-ccc:<slug> and ngss-sep:<slug>    tags for the concepts in NGSS-DIMENSIONS-v1.0.0
+#   openevo-group-problems:<tag>           a small framework of the lab:
+#     alignment    keeping members' competition from defeating the group
+#     pooling      combining what separate members know into one group judgement
+#     commitment   turning competing options into one action
+#     common-ground  the shared code that pooling and the others rest on
+#
+# The group-problems framework is a hypothesis. It is described in the lab_manager
+# design note ostrom-principles-modelling-transfer-across-human-and-nonhuman-systems-2026-12-15
+# and in three TheoryBase constructs (aligning the parts of a group, pooling dispersed
+# information into one group judgement, commitment from competing options to one action).
+#   ai4k12:<id>                            ids of AI4K12 competency records in competencybase
+# Every relation here has status proposed. The isLensFor type is new in this RFC.
+# NGSS practice tags (ngss-sep:<slug>) are the slugs of OE-COMPETENCY-ngss-practices-<slug>.
+# ============================================================================
+
+meta:
+  id: OPENEVO-GROUP-PROBLEMS-RELATIONS
+  version: 1.0.0
+  status: proposed
+  scope: Typed relations from the lab's group-problems framework to the KMK Basiskonzepte Biologie and to the NGSS
+    crosscutting concepts and practices.
+  license: CC-BY-NC-SA-4.0
+  authors:
+  - name: OpenEvo ConceptBase Maintainers
+  conformsTo: OE-SCHEMA-FRAMEWORK-RELATION-v1.1.0
+  phase: 1
+relations:
+- id: OE-FRAMEWORK-RELATION-kmk-basiskonzepte-biologie-2024-evolutive-entwicklung-explainsoriginof-openevo-group-problems-alignment
+  subject: kmk-basiskonzepte-biologie-2024:bk_evolutive_entwicklung
+  object: openevo-group-problems:alignment
+  relationType: explainsOriginOf
+  assertedBy:
+  - claude-code drafting pass (AI), for review by Dustin Eirdosh and Susan Hanisch
+  date: '2026-12-16'
+  status: proposed
+  rationale: 'Selection among members and among groups explains why devices that repress competition inside a group
+    exist: shared interest through relatedness, policing, graduated sanctions (West et al. 2015, p. 5; Atkins, Wilson
+    and Hayes 2019, pp. 19, 24). The group-problems framework is a hypothesis of the lab, in design note ostrom-principles-modelling-transfer-across-human-and-nonhuman-systems-2026-12-15.'
+- id: OE-FRAMEWORK-RELATION-openevo-group-problems-alignment-isexplainedby-kmk-basiskonzepte-biologie-2024-evolutive-entwicklung
+  subject: openevo-group-problems:alignment
+  object: kmk-basiskonzepte-biologie-2024:bk_evolutive_entwicklung
+  relationType: isExplainedBy
+  assertedBy:
+  - claude-code drafting pass (AI), for review by Dustin Eirdosh and Susan Hanisch
+  date: '2026-12-16'
+  status: proposed
+  rationale: 'Selection among members and among groups explains why devices that repress competition inside a group
+    exist: shared interest through relatedness, policing, graduated sanctions (West et al. 2015, p. 5; Atkins, Wilson
+    and Hayes 2019, pp. 19, 24). The group-problems framework is a hypothesis of the lab, in design note ostrom-principles-modelling-transfer-across-human-and-nonhuman-systems-2026-12-15.'
+- id: OE-FRAMEWORK-RELATION-kmk-basiskonzepte-biologie-2024-information-kommunikation-implements-openevo-group-problems-pooling
+  subject: kmk-basiskonzepte-biologie-2024:bk_information_kommunikation
+  object: openevo-group-problems:pooling
+  relationType: implements
+  assertedBy:
+  - claude-code drafting pass (AI), for review by Dustin Eirdosh and Susan Hanisch
+  date: '2026-12-16'
+  status: proposed
+  rationale: 'Members'' separate knowledge reaches the group as signals and codes: the waggle dance in a honeybee
+    swarm (Seeley 2010) and speech or writing in human groups. Information and communication processes are the mechanism
+    by which pooling happens.'
+- id: OE-FRAMEWORK-RELATION-openevo-group-problems-pooling-isimplementedby-kmk-basiskonzepte-biologie-2024-information-kommunikation
+  subject: openevo-group-problems:pooling
+  object: kmk-basiskonzepte-biologie-2024:bk_information_kommunikation
+  relationType: isImplementedBy
+  assertedBy:
+  - claude-code drafting pass (AI), for review by Dustin Eirdosh and Susan Hanisch
+  date: '2026-12-16'
+  status: proposed
+  rationale: 'Members'' separate knowledge reaches the group as signals and codes: the waggle dance in a honeybee
+    swarm (Seeley 2010) and speech or writing in human groups. Information and communication processes are the mechanism
+    by which pooling happens.'
+- id: OE-FRAMEWORK-RELATION-kmk-basiskonzepte-biologie-2024-steuerung-regelung-implements-openevo-group-problems-commitment
+  subject: kmk-basiskonzepte-biologie-2024:bk_steuerung_regelung
+  object: openevo-group-problems:commitment
+  relationType: implements
+  assertedBy:
+  - claude-code drafting pass (AI), for review by Dustin Eirdosh and Susan Hanisch
+  date: '2026-12-16'
+  status: proposed
+  rationale: 'Thresholds, mutual inhibition and decision rules are control mechanisms that turn several options
+    into one action: the quorum of a swarm (Seeley 2010) and inhibition among neural parts (Rosenbaum 2014, pp.
+    16, 55).'
+- id: OE-FRAMEWORK-RELATION-openevo-group-problems-commitment-isimplementedby-kmk-basiskonzepte-biologie-2024-steuerung-regelung
+  subject: openevo-group-problems:commitment
+  object: kmk-basiskonzepte-biologie-2024:bk_steuerung_regelung
+  relationType: isImplementedBy
+  assertedBy:
+  - claude-code drafting pass (AI), for review by Dustin Eirdosh and Susan Hanisch
+  date: '2026-12-16'
+  status: proposed
+  rationale: 'Thresholds, mutual inhibition and decision rules are control mechanisms that turn several options
+    into one action: the quorum of a swarm (Seeley 2010) and inhibition among neural parts (Rosenbaum 2014, pp.
+    16, 55).'
+- id: OE-FRAMEWORK-RELATION-kmk-basiskonzepte-biologie-2024-steuerung-regelung-implements-openevo-group-problems-alignment
+  subject: kmk-basiskonzepte-biologie-2024:bk_steuerung_regelung
+  object: openevo-group-problems:alignment
+  relationType: implements
+  assertedBy:
+  - claude-code drafting pass (AI), for review by Dustin Eirdosh and Susan Hanisch
+  date: '2026-12-16'
+  status: proposed
+  rationale: 'Where members'' interests differ, monitoring and graduated sanctions regulate members'' behaviour
+    from the group level (Ostrom 1990; Atkins, Wilson and Hayes 2019). Scope: this holds for human groups and for
+    policing in insect societies. A honeybee swarm choosing a nest site shows no such regulation (Seeley 2010, p.
+    233), because its members share one interest.'
+- id: OE-FRAMEWORK-RELATION-openevo-group-problems-alignment-isimplementedby-kmk-basiskonzepte-biologie-2024-steuerung-regelung
+  subject: openevo-group-problems:alignment
+  object: kmk-basiskonzepte-biologie-2024:bk_steuerung_regelung
+  relationType: isImplementedBy
+  assertedBy:
+  - claude-code drafting pass (AI), for review by Dustin Eirdosh and Susan Hanisch
+  date: '2026-12-16'
+  status: proposed
+  rationale: 'Where members'' interests differ, monitoring and graduated sanctions regulate members'' behaviour
+    from the group level (Ostrom 1990; Atkins, Wilson and Hayes 2019). Scope: this holds for human groups and for
+    policing in insect societies. A honeybee swarm choosing a nest site shows no such regulation (Seeley 2010, p.
+    233), because its members share one interest.'
+- id: OE-FRAMEWORK-RELATION-openevo-group-problems-common-ground-enables-openevo-group-problems-pooling
+  subject: openevo-group-problems:common-ground
+  object: openevo-group-problems:pooling
+  relationType: enables
+  assertedBy:
+  - claude-code drafting pass (AI), for review by Dustin Eirdosh and Susan Hanisch
+  date: '2026-12-16'
+  status: proposed
+  rationale: Pooling needs a shared code. Common ground, what both parties know and know that both know, lets a
+    signal be interpreted and lets less be said as more is shared (Tomasello 2008, pp. 90-94). Herwix et al. (2025,
+    p. 6) call common ground the foundation on which the other principles build.
+- id: OE-FRAMEWORK-RELATION-openevo-group-problems-pooling-requires-openevo-group-problems-common-ground
+  subject: openevo-group-problems:pooling
+  object: openevo-group-problems:common-ground
+  relationType: requires
+  assertedBy:
+  - claude-code drafting pass (AI), for review by Dustin Eirdosh and Susan Hanisch
+  date: '2026-12-16'
+  status: proposed
+  rationale: Pooling needs a shared code. Common ground, what both parties know and know that both know, lets a
+    signal be interpreted and lets less be said as more is shared (Tomasello 2008, pp. 90-94). Herwix et al. (2025,
+    p. 6) call common ground the foundation on which the other principles build.
+- id: OE-FRAMEWORK-RELATION-openevo-group-problems-common-ground-enables-openevo-group-problems-alignment
+  subject: openevo-group-problems:common-ground
+  object: openevo-group-problems:alignment
+  relationType: enables
+  assertedBy:
+  - claude-code drafting pass (AI), for review by Dustin Eirdosh and Susan Hanisch
+  date: '2026-12-16'
+  status: proposed
+  rationale: A shared identity and purpose gives members a reason to stay on the group's side (Atkins, Wilson and
+    Hayes 2019, principle 1). Herwix et al. (2025, p. 6) name common ground the foundation for all other principles.
+- id: OE-FRAMEWORK-RELATION-openevo-group-problems-common-ground-enables-openevo-group-problems-commitment
+  subject: openevo-group-problems:common-ground
+  object: openevo-group-problems:commitment
+  relationType: enables
+  assertedBy:
+  - claude-code drafting pass (AI), for review by Dustin Eirdosh and Susan Hanisch
+  date: '2026-12-16'
+  status: proposed
+  rationale: A group can only commit to one course of action if its members read the options in the same way. Herwix
+    et al. (2025, pp. 6-7) ask for the right amount of common ground, since too much deliberation stalls action
+    and too little gives agreements that fail under pressure.
+- id: OE-FRAMEWORK-RELATION-kmk-basiskonzepte-biologie-2024-information-kommunikation-enables-openevo-group-problems-common-ground
+  subject: kmk-basiskonzepte-biologie-2024:bk_information_kommunikation
+  object: openevo-group-problems:common-ground
+  relationType: enables
+  assertedBy:
+  - claude-code drafting pass (AI), for review by Dustin Eirdosh and Susan Hanisch
+  date: '2026-12-16'
+  status: proposed
+  rationale: 'Common ground is built by communication: joint attention, shared experience and language (Tomasello
+    2008, pp. 90-94). In a honeybee swarm the code is evolved. In human groups it has to be built.'
+- id: OE-FRAMEWORK-RELATION-kmk-basiskonzepte-biologie-2024-evolutive-entwicklung-explainsoriginof-openevo-group-problems-common-ground
+  subject: kmk-basiskonzepte-biologie-2024:bk_evolutive_entwicklung
+  object: openevo-group-problems:common-ground
+  relationType: explainsOriginOf
+  assertedBy:
+  - claude-code drafting pass (AI), for review by Dustin Eirdosh and Susan Hanisch
+  date: '2026-12-16'
+  status: proposed
+  rationale: Tomasello argues that shared intentionality and its common ground evolved with interdependent collaboration
+    (the lab holds Tomasello 2008, 2009 and Tomasello et al. 2012). The pages for this claim are to be cited after
+    reading. The link is the lab's reading and Herwix et al. do not make it.
+- id: OE-FRAMEWORK-RELATION-openevo-group-problems-common-ground-isexplainedby-kmk-basiskonzepte-biologie-2024-evolutive-entwicklung
+  subject: openevo-group-problems:common-ground
+  object: kmk-basiskonzepte-biologie-2024:bk_evolutive_entwicklung
+  relationType: isExplainedBy
+  assertedBy:
+  - claude-code drafting pass (AI), for review by Dustin Eirdosh and Susan Hanisch
+  date: '2026-12-16'
+  status: proposed
+  rationale: Tomasello argues that shared intentionality and its common ground evolved with interdependent collaboration
+    (the lab holds Tomasello 2008, 2009 and Tomasello et al. 2012). The pages for this claim are to be cited after
+    reading. The link is the lab's reading and Herwix et al. do not make it.
+- id: OE-FRAMEWORK-RELATION-ngss-ccc-systems-and-system-models-islensfor-openevo-group-problems-alignment
+  subject: ngss-ccc:systems-and-system-models
+  object: openevo-group-problems:alignment
+  relationType: isLensFor
+  assertedBy:
+  - claude-code drafting pass (AI), for review by Dustin Eirdosh and Susan Hanisch
+  date: '2026-12-16'
+  status: proposed
+  rationale: 'A system''s boundary and its parts against the whole are the starting question: what counts as one
+    group, and whose interests count inside it.'
+- id: OE-FRAMEWORK-RELATION-ngss-ccc-scale-proportion-and-quantity-islensfor-openevo-group-problems-alignment
+  subject: ngss-ccc:scale-proportion-and-quantity
+  object: openevo-group-problems:alignment
+  relationType: isLensFor
+  assertedBy:
+  - claude-code drafting pass (AI), for review by Dustin Eirdosh and Susan Hanisch
+  date: '2026-12-16'
+  status: proposed
+  rationale: What is good at one level can be bad at the next (Atkins, Wilson and Hayes 2019, p. 19), and the same
+    principles are said to apply at several scales (Herwix et al. 2025, p. 4).
+- id: OE-FRAMEWORK-RELATION-ngss-ccc-patterns-islensfor-openevo-group-problems-pooling
+  subject: ngss-ccc:patterns
+  object: openevo-group-problems:pooling
+  relationType: isLensFor
+  assertedBy:
+  - claude-code drafting pass (AI), for review by Dustin Eirdosh and Susan Hanisch
+  date: '2026-12-16'
+  status: proposed
+  rationale: Pooling is the combining of many partial and noisy observations into one reading of the situation,
+    which is pattern finding at group scale.
+- id: OE-FRAMEWORK-RELATION-ngss-ccc-stability-and-change-islensfor-openevo-group-problems-commitment
+  subject: ngss-ccc:stability-and-change
+  object: openevo-group-problems:commitment
+  relationType: isLensFor
+  assertedBy:
+  - claude-code drafting pass (AI), for review by Dustin Eirdosh and Susan Hanisch
+  date: '2026-12-16'
+  status: proposed
+  rationale: Thresholds, feedback and tipping points decide when a group stays undecided and when it commits.
+- id: OE-FRAMEWORK-RELATION-ngss-ccc-structure-and-function-islensfor-openevo-group-problems-alignment
+  subject: ngss-ccc:structure-and-function
+  object: openevo-group-problems:alignment
+  relationType: isLensFor
+  assertedBy:
+  - claude-code drafting pass (AI), for review by Dustin Eirdosh and Susan Hanisch
+  date: '2026-12-16'
+  status: proposed
+  rationale: 'Alignment is a function that different structures can serve: kinship in bees, sanctions in villages,
+    apoptosis in bodies.'
+- id: OE-FRAMEWORK-RELATION-ngss-ccc-structure-and-function-islensfor-openevo-group-problems-pooling
+  subject: ngss-ccc:structure-and-function
+  object: openevo-group-problems:pooling
+  relationType: isLensFor
+  assertedBy:
+  - claude-code drafting pass (AI), for review by Dustin Eirdosh and Susan Hanisch
+  date: '2026-12-16'
+  status: proposed
+  rationale: 'Pooling is a function that different structures can serve: dances, voting, averaging, neural convergence.'
+- id: OE-FRAMEWORK-RELATION-ngss-ccc-structure-and-function-islensfor-openevo-group-problems-commitment
+  subject: ngss-ccc:structure-and-function
+  object: openevo-group-problems:commitment
+  relationType: isLensFor
+  assertedBy:
+  - claude-code drafting pass (AI), for review by Dustin Eirdosh and Susan Hanisch
+  date: '2026-12-16'
+  status: proposed
+  rationale: 'Commitment is a function that different structures can serve: a quorum, mutual inhibition, a decision
+    rule.'
+- id: OE-FRAMEWORK-RELATION-ngss-sep-developing-and-using-models-islensfor-openevo-group-problems-alignment
+  subject: ngss-sep:developing-and-using-models
+  object: openevo-group-problems:alignment
+  relationType: isLensFor
+  assertedBy:
+  - claude-code drafting pass (AI), for review by Dustin Eirdosh and Susan Hanisch
+  date: '2026-12-16'
+  status: proposed
+  rationale: An agent-based model of monitoring and punishment lets students switch the mechanism on and off and
+    watch the group change (NetLogo collection).
+- id: OE-FRAMEWORK-RELATION-ngss-sep-developing-and-using-models-islensfor-openevo-group-problems-pooling
+  subject: ngss-sep:developing-and-using-models
+  object: openevo-group-problems:pooling
+  relationType: isLensFor
+  assertedBy:
+  - claude-code drafting pass (AI), for review by Dustin Eirdosh and Susan Hanisch
+  date: '2026-12-16'
+  status: proposed
+  rationale: A model of scouts with independent search and copying lets students test when pooling works and when
+    members merely copy each other.
+- id: OE-FRAMEWORK-RELATION-ngss-sep-developing-and-using-models-islensfor-openevo-group-problems-commitment
+  subject: ngss-sep:developing-and-using-models
+  object: openevo-group-problems:commitment
+  relationType: isLensFor
+  assertedBy:
+  - claude-code drafting pass (AI), for review by Dustin Eirdosh and Susan Hanisch
+  date: '2026-12-16'
+  status: proposed
+  rationale: A model with a quorum threshold lets students trade speed against accuracy (BeeSmart Hive Finding in
+    the NetLogo collection).
+- id: OE-FRAMEWORK-RELATION-ngss-sep-using-mathematics-and-computational-thinking-islensfor-openevo-group-problems-pooling
+  subject: ngss-sep:using-mathematics-and-computational-thinking
+  object: openevo-group-problems:pooling
+  relationType: isLensFor
+  assertedBy:
+  - claude-code drafting pass (AI), for review by Dustin Eirdosh and Susan Hanisch
+  date: '2026-12-16'
+  status: proposed
+  rationale: Averaging, sampling and ensembles show the conditions under which many judgements beat one.
+- id: OE-FRAMEWORK-RELATION-ngss-sep-using-mathematics-and-computational-thinking-islensfor-openevo-group-problems-commitment
+  subject: ngss-sep:using-mathematics-and-computational-thinking
+  object: openevo-group-problems:commitment
+  relationType: isLensFor
+  assertedBy:
+  - claude-code drafting pass (AI), for review by Dustin Eirdosh and Susan Hanisch
+  date: '2026-12-16'
+  status: proposed
+  rationale: Thresholds and accumulated evidence give a quantitative reading of when a group acts.
+- id: OE-FRAMEWORK-RELATION-ngss-sep-constructing-explanations-and-designing-solutions-islensfor-openevo-group-problems-alignment
+  subject: ngss-sep:constructing-explanations-and-designing-solutions
+  object: openevo-group-problems:alignment
+  relationType: isLensFor
+  assertedBy:
+  - claude-code drafting pass (AI), for review by Dustin Eirdosh and Susan Hanisch
+  date: '2026-12-16'
+  status: proposed
+  rationale: Design principles for groups can be read as design criteria for institutions, which is the engineering
+    side of the practice.
+- id: OE-FRAMEWORK-RELATION-ngss-sep-engaging-in-argument-from-evidence-islensfor-openevo-group-problems-common-ground
+  subject: ngss-sep:engaging-in-argument-from-evidence
+  object: openevo-group-problems:common-ground
+  relationType: isLensFor
+  assertedBy:
+  - claude-code drafting pass (AI), for review by Dustin Eirdosh and Susan Hanisch
+  date: '2026-12-16'
+  status: proposed
+  rationale: Agreed standards of evidence and shared terms are part of the common ground a group needs before it
+    can disagree usefully.
+- id: OE-FRAMEWORK-RELATION-ngss-sep-obtaining-evaluating-and-communicating-information-islensfor-openevo-group-problems-common-ground
+  subject: ngss-sep:obtaining-evaluating-and-communicating-information
+  object: openevo-group-problems:common-ground
+  relationType: isLensFor
+  assertedBy:
+  - claude-code drafting pass (AI), for review by Dustin Eirdosh and Susan Hanisch
+  date: '2026-12-16'
+  status: proposed
+  rationale: Reading across fields, and noticing that policing, sanction and inhibition name related functions,
+    builds the shared vocabulary common ground rests on.
+- id: OE-FRAMEWORK-RELATION-ai4k12-1-a-ii-6-8-lo-islensfor-openevo-group-problems-pooling
+  subject: ai4k12:1-a-ii-6-8-lo
+  object: openevo-group-problems:pooling
+  relationType: isLensFor
+  assertedBy:
+  - claude-code drafting pass (AI), for review by Dustin Eirdosh and Susan Hanisch
+  date: '2026-12-16'
+  status: proposed
+  rationale: 'Combining information from several sensors in one machine is a small, concrete case of pooling: each
+    sensor sees a part of the situation and the agent forms one reading from all of them.'
+- id: OE-FRAMEWORK-RELATION-ai4k12-3-c-ii-9-12-eu-islensfor-openevo-group-problems-pooling
+  subject: ai4k12:3-c-ii-9-12-eu
+  object: openevo-group-problems:pooling
+  relationType: isLensFor
+  assertedBy:
+  - claude-code drafting pass (AI), for review by Dustin Eirdosh and Susan Hanisch
+  date: '2026-12-16'
+  status: proposed
+  rationale: 'A dataset has to capture the diversity of a complex domain, and bias can enter at each step of building
+    it. The same holds for a group pooling its members'' knowledge: the result is only as good as how well and how
+    evenly the parts are sampled.'
+- id: OE-FRAMEWORK-RELATION-ai4k12-3-c-iii-6-8-eu-islensfor-openevo-group-problems-pooling
+  subject: ai4k12:3-c-iii-6-8-eu
+  object: openevo-group-problems:pooling
+  relationType: isLensFor
+  assertedBy:
+  - claude-code drafting pass (AI), for review by Dustin Eirdosh and Susan Hanisch
+  date: '2026-12-16'
+  status: proposed
+  rationale: A model fails on inputs unlike its training data. A group fails the same way when the information it
+    pooled does not resemble the situation it faces.
+- id: OE-FRAMEWORK-RELATION-ai4k12-5-a-iii-6-8-eu-islensfor-openevo-group-problems-alignment
+  subject: ai4k12:5-a-iii-6-8-eu
+  object: openevo-group-problems:alignment
+  relationType: isLensFor
+  assertedBy:
+  - claude-code drafting pass (AI), for review by Dustin Eirdosh and Susan Hanisch
+  date: '2026-12-16'
+  status: proposed
+  rationale: 'AI systems have to align with the norms and values of the groups they serve. Caution: AI alignment
+    (a system matched to people) is a different relation from alignment in this framework (members matched to the
+    group), and teaching material should say which is meant. Both ask how a part is kept on the side of a larger
+    whole.'
+- id: OE-FRAMEWORK-RELATION-ai4k12-4-b-i-9-12-lo-islensfor-openevo-group-problems-common-ground
+  subject: ai4k12:4-b-i-9-12-lo
+  object: openevo-group-problems:common-ground
+  relationType: isLensFor
+  assertedBy:
+  - claude-code drafting pass (AI), for review by Dustin Eirdosh and Susan Hanisch
+  date: '2026-12-16'
+  status: proposed
+  rationale: A computer needs cultural and everyday physical knowledge to read a fable correctly. Humans share that
+    knowledge as common ground (Tomasello 2008), and a machine that lacks it shows what common ground does.
+- id: OE-FRAMEWORK-RELATION-ai4k12-4-d-i-k-2-lo-islensfor-openevo-group-problems-common-ground
+  subject: ai4k12:4-d-i-k-2-lo
+  object: openevo-group-problems:common-ground
+  relationType: isLensFor
+  assertedBy:
+  - claude-code drafting pass (AI), for review by Dustin Eirdosh and Susan Hanisch
+  date: '2026-12-16'
+  status: proposed
+  rationale: Noticing that intelligent agents do not understand things the way people do is an early way of seeing
+    how much people take for granted that they share.

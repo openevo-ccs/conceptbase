@@ -1,0 +1,28 @@
+{
+  "citations": [
+    {
+      "text": "NGSS Lead States (2013). Next Generation Science Standards: For States, By States. Washington, DC: The National Academies Press."
+    }
+  ],
+  "definedInVocabulary": "NGSS-CROSSCUTTING-CONCEPTS-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "The shape of a thing and the parts it is made of shape what it can do. Wording for students: How a thing's shape and parts decide what it does."
+    }
+  },
+  "extensions": {
+    "oe:authorship": "Definition paraphrased by an AI draft of 2026-12-16 from the cited appendix, awaiting review. Drafted with AI assistance, open for review.",
+    "oe:conceptRole": "framework-dimension",
+    "oe:ngss.dimension": "crosscutting-concept",
+    "oe:ngss.frameworkTag": "ngss-ccc:structure-and-function",
+    "oe:ngss.number": 6,
+    "oe:ngss.source": "NGSS Appendix G, Crosscutting Concepts in the NGSS (April 2013)"
+  },
+  "id": "OE-CONCEPT-ngss-crosscutting-structure-and-function",
+  "labels": {
+    "en": "Structure and Function"
+  },
+  "status": "proposed",
+  "type": "oe:Concept",
+  "version": "1.0.0"
+}
