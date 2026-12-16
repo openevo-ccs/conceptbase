@@ -1,0 +1,197 @@
+# ============================================================================
+# OpenEvo ConceptBase -- Controlled Vocabulary: NGSS-CROSSCUTTING-CONCEPTS
+# ============================================================================
+# Path: /vocabularies/NGSS-CROSSCUTTING-CONCEPTS-v1.0.0.yaml
+#
+# The seven NGSS crosscutting concepts (RFC-0034). RFC-0006 and RFC-0015 hold
+# the disciplinary core ideas as performance-expectation competencies in
+# competencybase. The eight science and engineering practices are competencies
+# in competencybase too (records OE-COMPETENCY-ngss-practices-<slug>).
+#
+# Names and numbering follow NGSS Appendix G, April 2013. Definitions are
+# paraphrases, kept short, with a wording for students. Each entry names its framework tag
+# (oe:ngss.frameworkTag) so that framework relations can point at it.
+# ============================================================================
+
+meta:
+  id: NGSS-CROSSCUTTING-CONCEPTS
+  version: 1.0.0
+  status: proposed
+  scope: The seven NGSS crosscutting concepts, as named in NGSS Appendix G (2013).
+  discipline: science education
+  license: CC-BY-NC-SA-4.0
+  authors:
+  - name: OpenEvo ConceptBase Maintainers
+  conformsTo: OE-SCHEMA-CONCEPT-v1.2.0
+  phase: 1
+concepts:
+- id: OE-CONCEPT-ngss-crosscutting-patterns
+  type: oe:Concept
+  status: proposed
+  version: 1.0.0
+  definedInVocabulary: NGSS-CROSSCUTTING-CONCEPTS-v1.0.0
+  labels:
+    en: Patterns
+  definitions:
+    en:
+      general: 'Regularities in shapes, events and relationships that can be noticed, sorted and used
+        to ask why they occur. Wording for students: Things that repeat or fit together in a way you can
+        spot.'
+  relations:
+    skos:related:
+    - OE-SANDBOX-CONCEPT-oe-interdisciplinary-emergence
+  citations:
+  - text: 'NGSS Lead States (2013). Next Generation Science Standards: For States, By States. Washington,
+      DC: The National Academies Press.'
+  extensions:
+    oe:conceptRole: framework-dimension
+    oe:ngss.dimension: crosscutting-concept
+    oe:ngss.number: 1
+    oe:ngss.frameworkTag: ngss-ccc:patterns
+    oe:ngss.source: NGSS Appendix G, Crosscutting Concepts in the NGSS (April 2013)
+    oe:authorship: Definition paraphrased by an AI draft of 2026-12-16 from the cited appendix, awaiting
+      review. Drafted with AI assistance, open for review.
+- id: OE-CONCEPT-ngss-crosscutting-cause-and-effect
+  type: oe:Concept
+  status: proposed
+  version: 1.0.0
+  definedInVocabulary: NGSS-CROSSCUTTING-CONCEPTS-v1.0.0
+  labels:
+    en: Cause and Effect
+  definitions:
+    en:
+      general: 'Events have causes, often several at once, and finding the mechanism that links a cause
+        to its effect is a core job of science. Wording for students: What makes something happen, and
+        how.'
+  citations:
+  - text: 'NGSS Lead States (2013). Next Generation Science Standards: For States, By States. Washington,
+      DC: The National Academies Press.'
+  extensions:
+    oe:conceptRole: framework-dimension
+    oe:ngss.dimension: crosscutting-concept
+    oe:ngss.number: 2
+    oe:ngss.frameworkTag: ngss-ccc:cause-and-effect
+    oe:ngss.source: NGSS Appendix G, Crosscutting Concepts in the NGSS (April 2013)
+    oe:authorship: Definition paraphrased by an AI draft of 2026-12-16 from the cited appendix, awaiting
+      review. Drafted with AI assistance, open for review.
+- id: OE-CONCEPT-ngss-crosscutting-scale-proportion-and-quantity
+  type: oe:Concept
+  status: proposed
+  version: 1.0.0
+  definedInVocabulary: NGSS-CROSSCUTTING-CONCEPTS-v1.0.0
+  labels:
+    en: Scale, Proportion and Quantity
+  definitions:
+    en:
+      general: 'What matters about a phenomenon depends on its size, time span and amount, and a change
+        of scale can change what happens. Wording for students: How big, how long and how much can change
+        the story.'
+  citations:
+  - text: 'NGSS Lead States (2013). Next Generation Science Standards: For States, By States. Washington,
+      DC: The National Academies Press.'
+  extensions:
+    oe:conceptRole: framework-dimension
+    oe:ngss.dimension: crosscutting-concept
+    oe:ngss.number: 3
+    oe:ngss.frameworkTag: ngss-ccc:scale-proportion-and-quantity
+    oe:ngss.source: NGSS Appendix G, Crosscutting Concepts in the NGSS (April 2013)
+    oe:authorship: Definition paraphrased by an AI draft of 2026-12-16 from the cited appendix, awaiting
+      review. Drafted with AI assistance, open for review.
+- id: OE-CONCEPT-ngss-crosscutting-systems-and-system-models
+  type: oe:Concept
+  status: proposed
+  version: 1.0.0
+  definedInVocabulary: NGSS-CROSSCUTTING-CONCEPTS-v1.0.0
+  labels:
+    en: Systems and System Models
+  definitions:
+    en:
+      general: 'A system is a set of interacting parts. Deciding where its boundary lies and building
+        a model of it makes it possible to study how it behaves. Wording for students: A whole made of
+        parts that affect each other, and a model that shows how.'
+  relations:
+    skos:related:
+    - OE-SANDBOX-CONCEPT-oe-interdisciplinary-complex-systems
+    - OE-SANDBOX-CONCEPT-oe-interdisciplinary-emergence
+  citations:
+  - text: 'NGSS Lead States (2013). Next Generation Science Standards: For States, By States. Washington,
+      DC: The National Academies Press.'
+  extensions:
+    oe:conceptRole: framework-dimension
+    oe:ngss.dimension: crosscutting-concept
+    oe:ngss.number: 4
+    oe:ngss.frameworkTag: ngss-ccc:systems-and-system-models
+    oe:ngss.source: NGSS Appendix G, Crosscutting Concepts in the NGSS (April 2013)
+    oe:authorship: Definition paraphrased by an AI draft of 2026-12-16 from the cited appendix, awaiting
+      review. Drafted with AI assistance, open for review.
+- id: OE-CONCEPT-ngss-crosscutting-energy-and-matter
+  type: oe:Concept
+  status: proposed
+  version: 1.0.0
+  definedInVocabulary: NGSS-CROSSCUTTING-CONCEPTS-v1.0.0
+  labels:
+    en: Energy and Matter
+  definitions:
+    en:
+      general: 'Tracking the flow of energy and matter into, out of and within a system shows what the
+        system can and cannot do. Wording for students: Where stuff and energy come from, where they go
+        and how they get used.'
+  citations:
+  - text: 'NGSS Lead States (2013). Next Generation Science Standards: For States, By States. Washington,
+      DC: The National Academies Press.'
+  extensions:
+    oe:conceptRole: framework-dimension
+    oe:ngss.dimension: crosscutting-concept
+    oe:ngss.number: 5
+    oe:ngss.frameworkTag: ngss-ccc:energy-and-matter
+    oe:ngss.source: NGSS Appendix G, Crosscutting Concepts in the NGSS (April 2013)
+    oe:authorship: Definition paraphrased by an AI draft of 2026-12-16 from the cited appendix, awaiting
+      review. Drafted with AI assistance, open for review.
+- id: OE-CONCEPT-ngss-crosscutting-structure-and-function
+  type: oe:Concept
+  status: proposed
+  version: 1.0.0
+  definedInVocabulary: NGSS-CROSSCUTTING-CONCEPTS-v1.0.0
+  labels:
+    en: Structure and Function
+  definitions:
+    en:
+      general: 'The shape of a thing and the parts it is made of shape what it can do. Wording for students:
+        How a thing''s shape and parts decide what it does.'
+  citations:
+  - text: 'NGSS Lead States (2013). Next Generation Science Standards: For States, By States. Washington,
+      DC: The National Academies Press.'
+  extensions:
+    oe:conceptRole: framework-dimension
+    oe:ngss.dimension: crosscutting-concept
+    oe:ngss.number: 6
+    oe:ngss.frameworkTag: ngss-ccc:structure-and-function
+    oe:ngss.source: NGSS Appendix G, Crosscutting Concepts in the NGSS (April 2013)
+    oe:authorship: Definition paraphrased by an AI draft of 2026-12-16 from the cited appendix, awaiting
+      review. Drafted with AI assistance, open for review.
+- id: OE-CONCEPT-ngss-crosscutting-stability-and-change
+  type: oe:Concept
+  status: proposed
+  version: 1.0.0
+  definedInVocabulary: NGSS-CROSSCUTTING-CONCEPTS-v1.0.0
+  labels:
+    en: Stability and Change
+  definitions:
+    en:
+      general: 'A system can stay steady or change. What keeps it steady and what sets the pace of change
+        are key things to study. Wording for students: What keeps something steady, and what makes it
+        change.'
+  relations:
+    skos:related:
+    - OE-SANDBOX-CONCEPT-oe-interdisciplinary-non-linear-change
+  citations:
+  - text: 'NGSS Lead States (2013). Next Generation Science Standards: For States, By States. Washington,
+      DC: The National Academies Press.'
+  extensions:
+    oe:conceptRole: framework-dimension
+    oe:ngss.dimension: crosscutting-concept
+    oe:ngss.number: 7
+    oe:ngss.frameworkTag: ngss-ccc:stability-and-change
+    oe:ngss.source: NGSS Appendix G, Crosscutting Concepts in the NGSS (April 2013)
+    oe:authorship: Definition paraphrased by an AI draft of 2026-12-16 from the cited appendix, awaiting
+      review. Drafted with AI assistance, open for review.

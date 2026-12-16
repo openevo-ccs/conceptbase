@@ -4,23 +4,28 @@
       "text": "NGSS Lead States (2013). Next Generation Science Standards: For States, By States. Washington, DC: The National Academies Press."
     }
   ],
-  "definedInVocabulary": "NGSS-DIMENSIONS-v1.0.0",
+  "definedInVocabulary": "NGSS-CROSSCUTTING-CONCEPTS-v1.0.0",
   "definitions": {
     "en": {
-      "general": "Events have causes, often several at once, and finding the mechanism that links a cause to its effect is a core job of science. Wording for students: What makes something happen, and how."
+      "general": "A system can stay steady or change. What keeps it steady and what sets the pace of change are key things to study. Wording for students: What keeps something steady, and what makes it change."
     }
   },
   "extensions": {
     "oe:authorship": "Definition paraphrased by an AI draft of 2026-12-16 from the cited appendix, awaiting review. Drafted with AI assistance, open for review.",
     "oe:conceptRole": "framework-dimension",
     "oe:ngss.dimension": "crosscutting-concept",
-    "oe:ngss.frameworkTag": "ngss-ccc:cause-and-effect",
-    "oe:ngss.number": 2,
+    "oe:ngss.frameworkTag": "ngss-ccc:stability-and-change",
+    "oe:ngss.number": 7,
     "oe:ngss.source": "NGSS Appendix G, Crosscutting Concepts in the NGSS (April 2013)"
   },
-  "id": "OE-CONCEPT-ngss-dimensions-cause-and-effect",
+  "id": "OE-CONCEPT-ngss-crosscutting-stability-and-change",
   "labels": {
-    "en": "Cause and Effect"
+    "en": "Stability and Change"
+  },
+  "relations": {
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-non-linear-change"
+    ]
   },
   "status": "proposed",
   "type": "oe:Concept",

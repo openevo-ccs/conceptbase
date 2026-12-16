@@ -4,27 +4,26 @@
       "text": "NGSS Lead States (2013). Next Generation Science Standards: For States, By States. Washington, DC: The National Academies Press."
     }
   ],
-  "definedInVocabulary": "NGSS-DIMENSIONS-v1.0.0",
+  "definedInVocabulary": "NGSS-CROSSCUTTING-CONCEPTS-v1.0.0",
   "definitions": {
     "en": {
-      "general": "A system is a set of interacting parts. Deciding where its boundary lies and building a model of it makes it possible to study how it behaves. Wording for students: A whole made of parts that affect each other, and a model that shows how."
+      "general": "Regularities in shapes, events and relationships that can be noticed, sorted and used to ask why they occur. Wording for students: Things that repeat or fit together in a way you can spot."
     }
   },
   "extensions": {
     "oe:authorship": "Definition paraphrased by an AI draft of 2026-12-16 from the cited appendix, awaiting review. Drafted with AI assistance, open for review.",
     "oe:conceptRole": "framework-dimension",
     "oe:ngss.dimension": "crosscutting-concept",
-    "oe:ngss.frameworkTag": "ngss-ccc:systems-and-system-models",
-    "oe:ngss.number": 4,
+    "oe:ngss.frameworkTag": "ngss-ccc:patterns",
+    "oe:ngss.number": 1,
     "oe:ngss.source": "NGSS Appendix G, Crosscutting Concepts in the NGSS (April 2013)"
   },
-  "id": "OE-CONCEPT-ngss-dimensions-systems-and-system-models",
+  "id": "OE-CONCEPT-ngss-crosscutting-patterns",
   "labels": {
-    "en": "Systems and System Models"
+    "en": "Patterns"
   },
   "relations": {
     "skos:related": [
-      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-complex-systems",
       "OE-SANDBOX-CONCEPT-oe-interdisciplinary-emergence"
     ]
   },

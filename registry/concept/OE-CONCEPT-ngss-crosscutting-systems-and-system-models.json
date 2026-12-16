@@ -4,27 +4,28 @@
       "text": "NGSS Lead States (2013). Next Generation Science Standards: For States, By States. Washington, DC: The National Academies Press."
     }
   ],
-  "definedInVocabulary": "NGSS-DIMENSIONS-v1.0.0",
+  "definedInVocabulary": "NGSS-CROSSCUTTING-CONCEPTS-v1.0.0",
   "definitions": {
     "en": {
-      "general": "A system can stay steady or change. What keeps it steady and what sets the pace of change are key things to study. Wording for students: What keeps something steady, and what makes it change."
+      "general": "A system is a set of interacting parts. Deciding where its boundary lies and building a model of it makes it possible to study how it behaves. Wording for students: A whole made of parts that affect each other, and a model that shows how."
     }
   },
   "extensions": {
     "oe:authorship": "Definition paraphrased by an AI draft of 2026-12-16 from the cited appendix, awaiting review. Drafted with AI assistance, open for review.",
     "oe:conceptRole": "framework-dimension",
     "oe:ngss.dimension": "crosscutting-concept",
-    "oe:ngss.frameworkTag": "ngss-ccc:stability-and-change",
-    "oe:ngss.number": 7,
+    "oe:ngss.frameworkTag": "ngss-ccc:systems-and-system-models",
+    "oe:ngss.number": 4,
     "oe:ngss.source": "NGSS Appendix G, Crosscutting Concepts in the NGSS (April 2013)"
   },
-  "id": "OE-CONCEPT-ngss-dimensions-stability-and-change",
+  "id": "OE-CONCEPT-ngss-crosscutting-systems-and-system-models",
   "labels": {
-    "en": "Stability and Change"
+    "en": "Systems and System Models"
   },
   "relations": {
     "skos:related": [
-      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-non-linear-change"
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-complex-systems",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-emergence"
     ]
   },
   "status": "proposed",

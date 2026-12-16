@@ -99,7 +99,8 @@ properties:
         controls           <-> isControlledBy
         explainsOriginOf   <-> isExplainedBy
       isLensFor (added 1.1.0, RFC-0034) is a non-causal link: the subject is a framework dimension
-      (for example an NGSS crosscutting concept or practice) through which the object is examined or taught.
+      or learning outcome (for example an NGSS crosscutting concept, an NGSS practice or an AI4K12 outcome)
+      through which the object is examined or taught.
       It has no declared inverse, and a causal claim must never be recorded with it.
       A relation and its inverse are both permitted to be asserted as
       separate records (as the seed content in /framework-relations/

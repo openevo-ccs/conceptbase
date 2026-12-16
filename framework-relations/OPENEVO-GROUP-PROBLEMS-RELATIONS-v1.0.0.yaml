@@ -16,7 +16,9 @@
 # design note ostrom-principles-modelling-transfer-across-human-and-nonhuman-systems-2026-12-15
 # and in three TheoryBase constructs (aligning the parts of a group, pooling dispersed
 # information into one group judgement, commitment from competing options to one action).
+#   ai4k12:<id>                            ids of AI4K12 competency records in competencybase
 # Every relation here has status proposed. The isLensFor type is new in this RFC.
+# NGSS practice tags (ngss-sep:<slug>) are the slugs of OE-COMPETENCY-ngss-practices-<slug>.
 # ============================================================================
 
 meta:
@@ -342,3 +344,66 @@ relations:
   status: proposed
   rationale: Reading across fields, and noticing that policing, sanction and inhibition name related functions,
     builds the shared vocabulary common ground rests on.
+- id: OE-FRAMEWORK-RELATION-ai4k12-1-a-ii-6-8-lo-islensfor-openevo-group-problems-pooling
+  subject: ai4k12:1-a-ii-6-8-lo
+  object: openevo-group-problems:pooling
+  relationType: isLensFor
+  assertedBy:
+  - claude-code drafting pass (AI), for review by Dustin Eirdosh and Susan Hanisch
+  date: '2026-12-16'
+  status: proposed
+  rationale: 'Combining information from several sensors in one machine is a small, concrete case of pooling: each
+    sensor sees a part of the situation and the agent forms one reading from all of them.'
+- id: OE-FRAMEWORK-RELATION-ai4k12-3-c-ii-9-12-eu-islensfor-openevo-group-problems-pooling
+  subject: ai4k12:3-c-ii-9-12-eu
+  object: openevo-group-problems:pooling
+  relationType: isLensFor
+  assertedBy:
+  - claude-code drafting pass (AI), for review by Dustin Eirdosh and Susan Hanisch
+  date: '2026-12-16'
+  status: proposed
+  rationale: 'A dataset has to capture the diversity of a complex domain, and bias can enter at each step of building
+    it. The same holds for a group pooling its members'' knowledge: the result is only as good as how well and how
+    evenly the parts are sampled.'
+- id: OE-FRAMEWORK-RELATION-ai4k12-3-c-iii-6-8-eu-islensfor-openevo-group-problems-pooling
+  subject: ai4k12:3-c-iii-6-8-eu
+  object: openevo-group-problems:pooling
+  relationType: isLensFor
+  assertedBy:
+  - claude-code drafting pass (AI), for review by Dustin Eirdosh and Susan Hanisch
+  date: '2026-12-16'
+  status: proposed
+  rationale: A model fails on inputs unlike its training data. A group fails the same way when the information it
+    pooled does not resemble the situation it faces.
+- id: OE-FRAMEWORK-RELATION-ai4k12-5-a-iii-6-8-eu-islensfor-openevo-group-problems-alignment
+  subject: ai4k12:5-a-iii-6-8-eu
+  object: openevo-group-problems:alignment
+  relationType: isLensFor
+  assertedBy:
+  - claude-code drafting pass (AI), for review by Dustin Eirdosh and Susan Hanisch
+  date: '2026-12-16'
+  status: proposed
+  rationale: 'AI systems have to align with the norms and values of the groups they serve. Caution: AI alignment
+    (a system matched to people) is a different relation from alignment in this framework (members matched to the
+    group), and teaching material should say which is meant. Both ask how a part is kept on the side of a larger
+    whole.'
+- id: OE-FRAMEWORK-RELATION-ai4k12-4-b-i-9-12-lo-islensfor-openevo-group-problems-common-ground
+  subject: ai4k12:4-b-i-9-12-lo
+  object: openevo-group-problems:common-ground
+  relationType: isLensFor
+  assertedBy:
+  - claude-code drafting pass (AI), for review by Dustin Eirdosh and Susan Hanisch
+  date: '2026-12-16'
+  status: proposed
+  rationale: A computer needs cultural and everyday physical knowledge to read a fable correctly. Humans share that
+    knowledge as common ground (Tomasello 2008), and a machine that lacks it shows what common ground does.
+- id: OE-FRAMEWORK-RELATION-ai4k12-4-d-i-k-2-lo-islensfor-openevo-group-problems-common-ground
+  subject: ai4k12:4-d-i-k-2-lo
+  object: openevo-group-problems:common-ground
+  relationType: isLensFor
+  assertedBy:
+  - claude-code drafting pass (AI), for review by Dustin Eirdosh and Susan Hanisch
+  date: '2026-12-16'
+  status: proposed
+  rationale: Noticing that intelligent agents do not understand things the way people do is an early way of seeing
+    how much people take for granted that they share.
