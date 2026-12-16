@@ -1,0 +1,127 @@
+# ============================================================================
+# OpenEvo ConceptBase -- Relation records: examples for the group problems
+# ============================================================================
+# Path: /relation-records/OPENEVO-GROUP-PROBLEM-RELATION-RECORDS-v1.0.0.yaml
+#
+# Four example records for RFC-0036, one for each of four kinds of relation
+# that join more than two things. They show the shape. They are not a claim
+# that the comparison is settled. Page numbers refer to the books named in
+# each source and come from a machine reading of 2026-12-16 whose quotes were
+# checked by code. Cells marked unread are reading tasks that remain.
+#
+# Drafted with AI assistance, open for review.
+# ============================================================================
+
+meta:
+  id: OPENEVO-GROUP-PROBLEM-RELATION-RECORDS
+  version: 1.0.0
+  status: proposed
+  scope: Example relation records for how groups, honeybee swarms and brains turn many inputs into one action.
+  conformsTo: OE-SCHEMA-RELATION-RECORD-v1.0.0
+relationRecords:
+- id: OE-RELATION-commitment-swarm-brain-analogy
+  kind: analogy-mapping
+  label: Commitment in a honeybee swarm and in the brain
+  roles:
+    sourceSystem: system:honeybee-nest-site-choice
+    targetSystem: system:brain-action-selection
+    sharedProblem: openevo-group-problems:commitment
+    matchedParts:
+    - [rival nest sites, rival action plans]
+    - [scouts at one site, parts favouring one plan]
+    - [enough scouts at one site, one plan inhibiting the others]
+  claim: Both turn rival options into one action through a rule that lets one option win, with no member in charge.
+  strengthByLens:
+    mechanism: shared-structure
+    ontogeny: unread
+    phylogeny: loose-metaphor
+    function: shared-structure
+    agency: not-applicable
+  rung: 1
+  scale: [circuit, group]
+  lens: [mechanism, phylogeny, function]
+  holdsIn: [social-insect, nervous-system]
+  evidenceStatus: asserted
+  status: proposed
+  sources:
+  - work: Seeley (2010), Honeybee Democracy
+    pages: [6, 12, 78, 233]
+    note: Seeley compares swarms with primate brains (pages 6, 12). Rival proposals compete without pressure to conform (pages 78, 233).
+  - work: Rosenbaum (2014), It's a Jungle in There
+    pages: [20, 38, 55]
+    note: Mutual inhibition, attention as action selection and no central executive.
+  provenance:
+    added_by: agent:claude-code/claude-sonnet-5-5
+    date: '2026-12-16'
+    review_status: author-draft
+    contributor_notes: The history grade is loose-metaphor because the two arrangements have separate origins. The likeness is convergence, and homology is not claimed.
+- id: OE-RELATION-swarm-recruitment-loop
+  kind: feedback-loop
+  label: Recruitment loop in a swarm's choice of a nest site
+  roles:
+    variables:
+    - quality-of-nest-site
+    - scout-dance-strength
+    - scouts-recruited
+    - scouts-at-site
+    ringOrder: [quality-of-nest-site, scout-dance-strength, scouts-recruited, scouts-at-site, scout-dance-strength]
+  claim: A better site brings stronger dances, which bring more scouts to the site, who dance for it in turn. The loop strengthens a change until enough scouts are at one site.
+  rung: 1
+  scale: [group]
+  lens: [mechanism]
+  holdsIn: [social-insect]
+  evidenceStatus: asserted
+  status: proposed
+  sources:
+  - work: Seeley (2010), Honeybee Democracy
+    note: Pages to confirm. The loop is stated in the ConceptBase example for Feedback Loop (RFC-0033).
+  provenance:
+    added_by: agent:claude-code/claude-sonnet-5-5
+    date: '2026-12-16'
+    review_status: author-draft
+    contributor_notes: A loop is stored as a ring of variables. The diagram viewer finds the sign of the loop itself.
+- id: OE-RELATION-commitment-cell-common-pool-group-mechanism
+  kind: profile-cell
+  label: Common-pool group, commitment, mechanism
+  roles:
+    system: system:common-pool-resource-group
+    problem: openevo-group-problems:commitment
+    question: mechanism
+  claim: Unread. The passages read describe decision rules set by those affected (principle 3) through motivation and fairness. No passage was found on how a choice gets closed.
+  rung: 1
+  scale: [group]
+  lens: [mechanism]
+  holdsIn: [human-institution]
+  evidenceStatus: unread
+  status: proposed
+  sources:
+  - work: Atkins, Wilson and Hayes (2019), Prosocial
+    pages: [40, 45, 51]
+    note: Principle 3 is argued through motivation and fairness.
+  provenance:
+    added_by: agent:claude-code/claude-sonnet-5-5
+    date: '2026-12-16'
+    review_status: author-draft
+    contributor_notes: A cell with status unread is kept so that the gap shows in the map.
+- id: OE-RELATION-atkins-principles-2-to-6-balance
+  kind: principle-bundle
+  label: Principles 2 to 6 balance self-interest and collective interest together
+  roles:
+    principles: [principle-2, principle-3, principle-4, principle-5, principle-6]
+    tension: self-interest-against-collective-interest
+    version: ostrom-principles-atkins-2019
+  claim: The book describes principles 2 to 6 of its 2019 version as balancing self-interest with collective interest, so they are read as a bundle and not as five separate rules.
+  rung: 2
+  scale: [group]
+  lens: [function]
+  holdsIn: [human-institution]
+  evidenceStatus: asserted
+  status: proposed
+  sources:
+  - work: Atkins, Wilson and Hayes (2019), Prosocial
+    pages: [42]
+  provenance:
+    added_by: agent:claude-code/claude-sonnet-5-5
+    date: '2026-12-16'
+    review_status: author-draft
+    contributor_notes: Principle names are left to the TheoryBase records of the principle versions, which keep the 1990, 2013, 2019 and 2024 lists apart.

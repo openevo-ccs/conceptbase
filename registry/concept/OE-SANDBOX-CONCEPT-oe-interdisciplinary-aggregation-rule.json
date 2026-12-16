@@ -22,6 +22,19 @@
       "definitionAuthorship": "AI draft of 2026-12-16, awaiting review",
       "reviewLabel": "Drafted with AI assistance, open for review.",
       "source": "lab_manager design notes of 2026-12-16 on missing concepts and a layered model for the Ostrom, bees and brains space, and the Human Ecology Review 2027 draft on collective intelligence and social-ecological dilemmas"
+    },
+    "oe:layers": {
+      "contexts": [
+        "any"
+      ],
+      "lens": [
+        "mechanism"
+      ],
+      "rung": 3,
+      "scale": [
+        "circuit",
+        "group"
+      ]
     }
   },
   "id": "OE-SANDBOX-CONCEPT-oe-interdisciplinary-aggregation-rule",

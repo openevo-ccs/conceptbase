@@ -1,0 +1,145 @@
+# ============================================================================
+# OpenEvo ConceptBase -- Relation Record Schema (RFC-0036, proposed)
+# ============================================================================
+# Path: /schemas/relationRecord.schema.yaml
+#
+# Validates one relation that joins more than two things at once, or that
+# needs a lens (which question is being asked) and a context (in what kind of
+# system it holds). A relation record is a hyperedge stored in incidence
+# form: one record, named roles, each role pointing at one or several nodes.
+#
+# Why a new schema: frameworkRelation.schema.yaml (RFC-0018) joins exactly two
+# tags. concept.schema.yaml relations are plain SKOS links between two
+# concepts. Several things the lab needs to say have more than two ends: an
+# analogy between two systems with matched parts, a mechanism with several
+# parts and a role for each, a loop of variables, a cell of the comparison
+# map (system, problem, question), and a bundle of principles that balance one
+# tension together.
+#
+# Layer fields (the same four are used on concepts as the extension
+# "oe:layers" and on competencies as the block "layers"):
+#   rung      0 a single case, 1 a system pattern, 2 a group problem,
+#             3 a general process, 4 a cross-domain construct,
+#             5 a reasoning stance or thinking tool
+#   scale     part, circuit, organism, group, population, society
+#   lens      mechanism, ontogeny, phylogeny, function, culture, agency,
+#             subjective_experience (the seven question types of SpeciesBase;
+#             the last three are extensions of Tinbergen's four, each with its
+#             own source)
+#   contexts  human-institution, social-insect, nervous-system, machine,
+#             cell-collective, any
+#
+# A relation holds only in the contexts it names. Strength is graded per lens,
+# never as one number for the whole comparison.
+# ============================================================================
+
+"$schema": "https://json-schema.org/draft/2020-12/schema"
+"$id": "https://www.w3id.org/openevo/schemas/relationRecord.schema.json"
+title: OpenEvo ConceptBase Relation Record
+type: object
+additionalProperties: false
+required: [id, kind, roles, holdsIn, evidenceStatus, status, sources, provenance]
+
+"$defs":
+  lens:
+    enum: [mechanism, ontogeny, phylogeny, function, culture, agency, subjective_experience]
+  scale:
+    enum: [part, circuit, organism, group, population, society]
+  context:
+    enum: [human-institution, social-insect, nervous-system, machine, cell-collective, any]
+  strength:
+    description: >
+      Grade of a likeness on one lens. The first three follow the Analogies
+      and Analogy Mapping thinking tool. The rest say that no grade is given.
+    enum: [loose-metaphor, shared-structure, same-process, not-applicable, unread, cannot-tell]
+  nodeRef:
+    description: A reference to a node in any OpenEvo base, or to a system named in this file.
+    type: string
+    pattern: "^[A-Za-z][A-Za-z0-9:_.-]*$"
+
+properties:
+  id:
+    type: string
+    pattern: "^OE-RELATION-[a-z0-9]+(-[a-z0-9]+)*$"
+  kind:
+    description: >
+      analogy-mapping joins two systems, a shared problem and matched parts.
+      mechanism joins parts, each with a role. feedback-loop joins a ring of
+      variables. profile-cell joins a system, a problem and a lens.
+      principle-bundle joins principles that balance one tension together.
+    enum: [analogy-mapping, mechanism, feedback-loop, profile-cell, principle-bundle]
+  label:
+    type: string
+  roles:
+    description: >
+      Named roles. Each value is one node reference, a list of node
+      references, or a list of matched pairs written as two-item lists.
+    type: object
+    minProperties: 2
+    additionalProperties:
+      anyOf:
+        - "$ref": "#/$defs/nodeRef"
+        - type: array
+          items:
+            anyOf:
+              - "$ref": "#/$defs/nodeRef"
+              - type: array
+                minItems: 2
+                maxItems: 2
+                items: {type: string}
+        - type: string
+  claim:
+    description: One plain sentence stating what the relation says.
+    type: string
+  strengthByLens:
+    description: Grade of the likeness on each lens, for analogy-mapping records.
+    type: object
+    propertyNames: {"$ref": "#/$defs/lens"}
+    additionalProperties: {"$ref": "#/$defs/strength"}
+  rung:
+    type: integer
+    minimum: 0
+    maximum: 5
+  scale:
+    type: array
+    uniqueItems: true
+    items: {"$ref": "#/$defs/scale"}
+  lens:
+    type: array
+    uniqueItems: true
+    items: {"$ref": "#/$defs/lens"}
+  holdsIn:
+    description: The kinds of system in which the relation is claimed to hold. It says nothing outside these.
+    type: array
+    minItems: 1
+    uniqueItems: true
+    items: {"$ref": "#/$defs/context"}
+  doesNotHoldIn:
+    type: array
+    uniqueItems: true
+    items: {"$ref": "#/$defs/context"}
+  evidenceStatus:
+    description: What the evidence for the claim currently is.
+    enum: [asserted, tested, contested, unread]
+  status:
+    description: Review status of the record itself.
+    enum: [proposed, accepted, deprecated]
+  sources:
+    type: array
+    items:
+      type: object
+      additionalProperties: false
+      required: [work]
+      properties:
+        work: {type: string}
+        pages: {type: array, items: {type: integer}}
+        note: {type: string}
+  provenance:
+    type: object
+    additionalProperties: true
+    required: [added_by, date, review_status]
+    properties:
+      added_by: {type: string}
+      date: {type: string}
+      review_status: {type: string}
+      contributor_notes: {type: string}
