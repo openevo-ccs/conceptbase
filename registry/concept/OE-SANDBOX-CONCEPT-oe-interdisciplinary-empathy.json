@@ -1,0 +1,63 @@
+{
+  "citations": [
+    {
+      "doi": "10.1146/annurev.psych.59.103006.093625",
+      "text": "de Waal, F. B. M. (2008). Putting the altruism back into altruism: The evolution of empathy. Annual Review of Psychology, 59, 279-300."
+    }
+  ],
+  "definedInVocabulary": "OE-INTERDISCIPLINARY-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "Feeling something of what another feels, or being moved by their state, which can lead to helping. It is related to perspective-taking and still separate from it: a person can understand how someone sees things without feeling with them, or feel with someone without understanding them. Wording for students: Feeling with someone, or feeling moved to help when they are hurting."
+    }
+  },
+  "examples": [
+    "A young chimpanzee putting an arm around a distressed group mate.",
+    "A student who feels sad on hearing that a classmate has lost a pet."
+  ],
+  "extensions": {
+    "oe:ecs.origin": {
+      "definitionAuthorship": "AI draft of 2026-12-17, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "lab_manager design note of 2026-12-17 on the three-theme model for KoMet (theme model v2), which lists the ideas the model needs and ConceptBase lacks"
+    },
+    "oe:layers": {
+      "contexts": [
+        "human-institution",
+        "nervous-system"
+      ],
+      "lens": [
+        "subjective_experience",
+        "function",
+        "phylogeny"
+      ],
+      "rung": 4,
+      "scale": [
+        "organism",
+        "group"
+      ]
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-oe-interdisciplinary-empathy",
+  "labels": {
+    "en": "Empathy"
+  },
+  "nonExamples": [
+    "Working out what a customer wants in order to sell to them without caring how they feel. That is perspective-taking without empathy."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-perspective-taking",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-prosociality",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-theory-of-mind",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-care-and-caregiving"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2026-12-17",
+    "expiresOn": "2027-12-17",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

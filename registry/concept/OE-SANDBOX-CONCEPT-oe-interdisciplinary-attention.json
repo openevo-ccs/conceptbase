@@ -1,0 +1,59 @@
+{
+  "citations": [
+    {
+      "text": "Simon, H. A. (1971). Designing organizations for an information-rich world. In M. Greenberger (Ed.), Computers, Communications, and the Public Interest (pp. 37-72). Johns Hopkins Press."
+    }
+  ],
+  "definedInVocabulary": "OE-INTERDISCIPLINARY-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "The limited capacity to focus on some things and ignore others. Because it is limited, whatever competes for it, such as feeds, adverts and alarms, shapes what people learn and do. Wording for students: What we can notice and think about at one time, which is limited."
+    }
+  },
+  "examples": [
+    "A phone alert pulling a pupil away from a conversation.",
+    "A shop that puts sweets at a child's eye level."
+  ],
+  "extensions": {
+    "oe:ecs.origin": {
+      "definitionAuthorship": "AI draft of 2026-12-17, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "lab_manager design note of 2026-12-17 on the three-theme model for KoMet (theme model v2), which lists the ideas the model needs and ConceptBase lacks"
+    },
+    "oe:layers": {
+      "contexts": [
+        "nervous-system"
+      ],
+      "lens": [
+        "mechanism",
+        "function"
+      ],
+      "rung": 3,
+      "scale": [
+        "organism"
+      ]
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-oe-interdisciplinary-attention",
+  "labels": {
+    "en": "Attention"
+  },
+  "nonExamples": [
+    "Interest in a topic over many months."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-algorithmic-selection",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-evolutionary-mismatch",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-dual-process-theory-system-1-system-2",
+      "OE-CONCEPT-oe-interdisciplinary-information"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2026-12-17",
+    "expiresOn": "2027-12-17",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

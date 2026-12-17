@@ -1,0 +1,61 @@
+{
+  "citations": [
+    {
+      "text": "Allen, C., Bekoff, M., & Lauder, G. (Eds.). (1998). Nature's Purposes: Analyses of Function and Design in Biology. MIT Press."
+    }
+  ],
+  "definedInVocabulary": "OE-INTERDISCIPLINARY-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "Explaining something by what it is for, its goal or function. In living things, apparent purpose can come from selection over many generations: hearts pump because pumping was favoured. That differs from a plan held in a mind. Mixing the two gives mistaken ideas such as that a need makes a trait appear. Wording for students: Explaining things by what they are for, which can be a plan in someone's mind or the result of long selection."
+    }
+  },
+  "examples": [
+    "Saying a thermostat is for keeping a room warm because someone built it for that.",
+    "Saying a heart is for pumping because pumping explains why hearts persisted."
+  ],
+  "extensions": {
+    "oe:ecs.origin": {
+      "definitionAuthorship": "AI draft of 2026-12-17, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "lab_manager design note of 2026-12-17 on the three-theme model for KoMet (theme model v2), which lists the ideas the model needs and ConceptBase lacks"
+    },
+    "oe:layers": {
+      "contexts": [
+        "any"
+      ],
+      "lens": [
+        "function",
+        "agency"
+      ],
+      "rung": 5,
+      "scale": [
+        "organism",
+        "population"
+      ]
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-oe-interdisciplinary-teleology",
+  "labels": {
+    "en": "Teleology"
+  },
+  "nonExamples": [
+    "The claim that giraffes grew long necks because they needed to reach leaves. It explains a trait by a need and skips the process of selection."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-CONCEPT-oe-interdisciplinary-agency",
+      "OE-CONCEPT-oe-interdisciplinary-selection",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-objective-function",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-decentralized-causal-reasoning",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-anthropomorphism"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2026-12-17",
+    "expiresOn": "2027-12-17",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

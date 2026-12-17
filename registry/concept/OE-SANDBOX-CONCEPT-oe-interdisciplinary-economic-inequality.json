@@ -1,0 +1,60 @@
+{
+  "citations": [
+    {
+      "text": "Piketty, T. (2014). Capital in the Twenty-First Century. Harvard University Press."
+    }
+  ],
+  "definedInVocabulary": "OE-INTERDISCIPLINARY-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "Unequal sharing of income, wealth or opportunity between people, groups or countries. It can be measured inside one population and between populations. It shapes health, education and who bears environmental risk. Wording for students: When some people have much more money, resources or chances than others."
+    }
+  },
+  "examples": [
+    "Households in one city whose wealth differs tenfold.",
+    "Two countries whose citizens differ many times over in the energy they use."
+  ],
+  "extensions": {
+    "oe:ecs.origin": {
+      "definitionAuthorship": "AI draft of 2026-12-17, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "lab_manager design note of 2026-12-17 on the three-theme model for KoMet (theme model v2), which lists the ideas the model needs and ConceptBase lacks"
+    },
+    "oe:layers": {
+      "contexts": [
+        "human-institution"
+      ],
+      "lens": [
+        "function",
+        "culture"
+      ],
+      "rung": 2,
+      "scale": [
+        "society"
+      ]
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-oe-interdisciplinary-economic-inequality",
+  "labels": {
+    "en": "Economic Inequality"
+  },
+  "nonExamples": [
+    "Difference in height or taste between people. Inequality here means unequal command over resources and chances."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-fairness",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-care-and-caregiving",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-moral-circle",
+      "OE-CONCEPT-oe-interdisciplinary-institutions",
+      "OE-CONCEPT-openevo-design-concept-global-sustainability-goals"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2026-12-17",
+    "expiresOn": "2027-12-17",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

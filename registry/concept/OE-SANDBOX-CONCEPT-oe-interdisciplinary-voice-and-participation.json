@@ -1,0 +1,61 @@
+{
+  "citations": [
+    {
+      "doi": "10.1080/01944366908977225",
+      "text": "Arnstein, S. R. (1969). A ladder of citizen participation. Journal of the American Institute of Planners, 35(4), 216-224."
+    }
+  ],
+  "definedInVocabulary": "OE-INTERDISCIPLINARY-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "The ways people affected by a decision take part in making it, from being informed to being consulted to holding the final say. Who takes part shapes what is decided and how well the result is accepted. Wording for students: Who gets to speak and decide when a group makes a choice."
+    }
+  },
+  "examples": [
+    "A town council that lets pupils vote on how the school yard is redesigned.",
+    "Villagers who help write the rules for sharing a well."
+  ],
+  "extensions": {
+    "oe:ecs.origin": {
+      "definitionAuthorship": "AI draft of 2026-12-17, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "lab_manager design note of 2026-12-17 on the three-theme model for KoMet (theme model v2), which lists the ideas the model needs and ConceptBase lacks"
+    },
+    "oe:layers": {
+      "contexts": [
+        "human-institution"
+      ],
+      "lens": [
+        "function"
+      ],
+      "rung": 2,
+      "scale": [
+        "group",
+        "society"
+      ]
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-oe-interdisciplinary-voice-and-participation",
+  "labels": {
+    "en": "Voice and Participation"
+  },
+  "nonExamples": [
+    "A survey whose answers are never used."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-polycentric-governance",
+      "OE-CONCEPT-oe-interdisciplinary-institutions",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-collective-decision-making",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-aggregation-rule",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-fairness"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2026-12-17",
+    "expiresOn": "2027-12-17",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}
