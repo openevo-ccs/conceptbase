@@ -1,0 +1,62 @@
+{
+  "citations": [
+    {
+      "text": "MacAskill, W. (2022). What We Owe the Future. Basic Books."
+    }
+  ],
+  "definedInVocabulary": "OE-INTERDISCIPLINARY-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "When early choices about what a system aims at become so built in that they are very hard to change later. Rules, technologies and institutions can fix values for a long time, including values that later generations may reject. Wording for students: When a choice made early gets built in so deeply that nobody can change it later."
+    }
+  },
+  "examples": [
+    "A road network laid out around cars that shapes how a city can develop for a century.",
+    "A training goal copied into many products that all inherit it."
+  ],
+  "extensions": {
+    "oe:ecs.origin": {
+      "definitionAuthorship": "AI draft of 2026-12-17, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "lab_manager design note of 2026-12-17 on the three-theme model for KoMet (theme model v2), which lists the ideas the model needs and ConceptBase lacks"
+    },
+    "oe:layers": {
+      "contexts": [
+        "human-institution",
+        "machine"
+      ],
+      "lens": [
+        "function",
+        "culture"
+      ],
+      "rung": 3,
+      "scale": [
+        "society"
+      ]
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-oe-interdisciplinary-value-lock-in",
+  "labels": {
+    "en": "Value Lock-In"
+  },
+  "nonExamples": [
+    "A rule that is reviewed and revised on a schedule."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-irreversibility",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-ai-development-race",
+      "OE-CONCEPT-oe-interdisciplinary-institutions",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-objective-function",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-intergenerational-responsibility",
+      "OE-CONCEPT-oe-interdisciplinary-niche-construction"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2026-12-17",
+    "expiresOn": "2027-12-17",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

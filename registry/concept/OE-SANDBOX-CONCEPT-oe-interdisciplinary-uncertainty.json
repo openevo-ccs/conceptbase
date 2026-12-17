@@ -1,0 +1,62 @@
+{
+  "citations": [
+    {
+      "doi": "10.1076/iaij.4.1.5.16466",
+      "text": "Walker, W. E., Harremoes, P., Rotmans, J., van der Sluijs, J. P., van Asselt, M. B. A., Janssen, P., & Krayer von Krauss, M. P. (2003). Defining uncertainty: A conceptual basis for uncertainty management in model-based decision support. Integrated Assessment, 4(1), 5-17."
+    }
+  ],
+  "definedInVocabulary": "OE-INTERDISCIPLINARY-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "Not knowing for sure what is true or what will happen. It comes from limited evidence, from chance in a system and from incomplete models. It can be described, sometimes reduced, and acted on sensibly. Wording for students: Not knowing for sure and still having to decide."
+    }
+  },
+  "examples": [
+    "A forecast that gives a range for next week's river level.",
+    "A doctor explaining that a test result may be a false alarm."
+  ],
+  "extensions": {
+    "oe:ecs.origin": {
+      "definitionAuthorship": "AI draft of 2026-12-17, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "lab_manager design note of 2026-12-17 on the three-theme model for KoMet (theme model v2), which lists the ideas the model needs and ConceptBase lacks"
+    },
+    "oe:layers": {
+      "contexts": [
+        "any"
+      ],
+      "lens": [
+        "function"
+      ],
+      "rung": 5,
+      "scale": [
+        "organism",
+        "group"
+      ]
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-oe-interdisciplinary-uncertainty",
+  "labels": {
+    "en": "Uncertainty"
+  },
+  "nonExamples": [
+    "Ignorance of a fact that is easy to look up."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-chance-in-a-model",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-model",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-simulation",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-counterfactual-thinking",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-wicked-problems",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-time-horizon"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2026-12-17",
+    "expiresOn": "2027-12-17",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

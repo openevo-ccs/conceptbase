@@ -1,0 +1,63 @@
+{
+  "citations": [
+    {
+      "doi": "10.1257/jel.40.2.351",
+      "text": "Frederick, S., Loewenstein, G., & O'Donoghue, T. (2002). Time discounting and time preference: A critical review. Journal of Economic Literature, 40(2), 351-401."
+    }
+  ],
+  "definedInVocabulary": "OE-INTERDISCIPLINARY-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "How far into the future a person, group or institution looks when it decides. Short horizons favour quick gains. Long horizons weigh effects on later years or later generations. Wording for students: How far ahead we think when we choose."
+    }
+  },
+  "examples": [
+    "A fishing community setting quotas to protect catches ten years from now.",
+    "A company judged on quarterly profit that skips a repair which would pay off in five years."
+  ],
+  "extensions": {
+    "oe:ecs.origin": {
+      "definitionAuthorship": "AI draft of 2026-12-17, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "lab_manager design note of 2026-12-17 on the three-theme model for KoMet (theme model v2), which lists the ideas the model needs and ConceptBase lacks"
+    },
+    "oe:layers": {
+      "contexts": [
+        "any"
+      ],
+      "lens": [
+        "function",
+        "agency"
+      ],
+      "rung": 3,
+      "scale": [
+        "organism",
+        "group",
+        "society"
+      ]
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-oe-interdisciplinary-time-horizon",
+  "labels": {
+    "en": "Time Horizon"
+  },
+  "nonExamples": [
+    "A deadline. A deadline is a date set for a task. A time horizon is how far ahead decisions look."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-mental-time-travel",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-intergenerational-responsibility",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-tragedy-of-the-commons",
+      "OE-CONCEPT-bio-core-geological-time-scale",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-evolutionary-mismatch"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2026-12-17",
+    "expiresOn": "2027-12-17",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

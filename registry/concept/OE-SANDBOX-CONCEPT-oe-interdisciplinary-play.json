@@ -1,0 +1,60 @@
+{
+  "citations": [
+    {
+      "text": "Burghardt, G. M. (2005). The Genesis of Animal Play: Testing the Limits. MIT Press."
+    }
+  ],
+  "definedInVocabulary": "OE-INTERDISCIPLINARY-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "Activity done for its own sake, with a flexible, repeated and often exaggerated form, in a relaxed state. Many young mammals and some birds play. It may help them practise skills, test limits and build bonds. Wording for students: Doing something for the fun of it, which also lets young animals and children practise."
+    }
+  },
+  "examples": [
+    "Young otters wrestling.",
+    "Children inventing a game and agreeing its rules."
+  ],
+  "extensions": {
+    "oe:ecs.origin": {
+      "definitionAuthorship": "AI draft of 2026-12-17, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "lab_manager design note of 2026-12-17 on the three-theme model for KoMet (theme model v2), which lists the ideas the model needs and ConceptBase lacks"
+    },
+    "oe:layers": {
+      "contexts": [
+        "nervous-system"
+      ],
+      "lens": [
+        "ontogeny",
+        "function",
+        "phylogeny"
+      ],
+      "rung": 3,
+      "scale": [
+        "organism"
+      ]
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-oe-interdisciplinary-play",
+  "labels": {
+    "en": "Play"
+  },
+  "nonExamples": [
+    "A drill that an animal is made to repeat for a reward."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-CONCEPT-oe-interdisciplinary-development",
+      "OE-CONCEPT-oe-interdisciplinary-learning",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-comparative-cognition",
+      "OE-CONCEPT-oe-interdisciplinary-scaffolding"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2026-12-17",
+    "expiresOn": "2027-12-17",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

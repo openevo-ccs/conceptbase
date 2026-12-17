@@ -1,0 +1,61 @@
+{
+  "citations": [
+    {
+      "text": "Russell, S. (2019). Human Compatible: Artificial Intelligence and the Problem of Control. Viking."
+    }
+  ],
+  "definedInVocabulary": "OE-INTERDISCIPLINARY-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "The goal an automated system is built to pursue, written as something it can measure and push up or down. The system pursues exactly that measure, which can differ from what its makers or users want. Wording for students: The score a program is built to improve."
+    }
+  },
+  "examples": [
+    "A video platform's ranking aimed at time spent watching.",
+    "A route planner built to minimise travel time and nothing else."
+  ],
+  "extensions": {
+    "oe:ecs.origin": {
+      "definitionAuthorship": "AI draft of 2026-12-17, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "lab_manager design note of 2026-12-17 on the three-theme model for KoMet (theme model v2), which lists the ideas the model needs and ConceptBase lacks"
+    },
+    "oe:layers": {
+      "contexts": [
+        "machine"
+      ],
+      "lens": [
+        "function",
+        "agency"
+      ],
+      "rung": 3,
+      "scale": [
+        "organism",
+        "society"
+      ]
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-oe-interdisciplinary-objective-function",
+  "labels": {
+    "en": "Objective Function"
+  },
+  "nonExamples": [
+    "A person's motive. People hold goals that form and change in ways a fixed score does not."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-CONCEPT-oe-interdisciplinary-agency",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-teleology",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-algorithmic-selection",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-generative-model",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-ai-development-race"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2026-12-17",
+    "expiresOn": "2027-12-17",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

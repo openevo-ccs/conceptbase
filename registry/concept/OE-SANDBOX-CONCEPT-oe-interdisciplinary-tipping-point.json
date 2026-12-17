@@ -1,0 +1,62 @@
+{
+  "citations": [
+    {
+      "doi": "10.1073/pnas.0705414105",
+      "text": "Lenton, T. M., Held, H., Kriegler, E., Hall, J. W., Lucht, W., Rahmstorf, S., & Schellnhuber, H. J. (2008). Tipping elements in the Earth's climate system. Proceedings of the National Academy of Sciences, 105(6), 1786-1793."
+    }
+  ],
+  "definedInVocabulary": "OE-INTERDISCIPLINARY-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "A threshold in a system beyond which a reinforcing loop takes over and the system moves to a new state that is hard to reverse. Near the threshold, small extra pushes can have large effects. Wording for students: The point where one more small change sets off a big shift that is hard to undo."
+    }
+  },
+  "examples": [
+    "A shallow lake that flips from clear water to green with algae once nutrients pass a level.",
+    "A rumour that suddenly spreads once enough people repeat it."
+  ],
+  "extensions": {
+    "oe:ecs.origin": {
+      "definitionAuthorship": "AI draft of 2026-12-17, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "lab_manager design note of 2026-12-17 on the three-theme model for KoMet (theme model v2), which lists the ideas the model needs and ConceptBase lacks"
+    },
+    "oe:layers": {
+      "contexts": [
+        "any"
+      ],
+      "lens": [
+        "mechanism"
+      ],
+      "rung": 3,
+      "scale": [
+        "population",
+        "society"
+      ]
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-oe-interdisciplinary-tipping-point",
+  "labels": {
+    "en": "Tipping Point"
+  },
+  "nonExamples": [
+    "A gradual change that stays in proportion to its cause."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-feedback-loop",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-non-linear-change",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-irreversibility",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-complex-systems",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-resilience",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-carrying-capacity"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2026-12-17",
+    "expiresOn": "2027-12-17",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

@@ -1,0 +1,61 @@
+{
+  "citations": [
+    {
+      "text": "Tronto, J. C. (1993). Moral Boundaries: A Political Argument for an Ethic of Care. Routledge."
+    }
+  ],
+  "definedInVocabulary": "OE-INTERDISCIPLINARY-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "Looking after the needs of others who depend on you, such as children, the sick and the old. Care keeps people alive and learning. Most of it is unpaid or low paid. Every economy depends on it. Wording for students: The work of looking after people who need help."
+    }
+  },
+  "examples": [
+    "Parents, grandparents and older siblings sharing the care of children in many societies.",
+    "Nurses and home helpers whose work keeps older people living at home."
+  ],
+  "extensions": {
+    "oe:ecs.origin": {
+      "definitionAuthorship": "AI draft of 2026-12-17, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "lab_manager design note of 2026-12-17 on the three-theme model for KoMet (theme model v2), which lists the ideas the model needs and ConceptBase lacks"
+    },
+    "oe:layers": {
+      "contexts": [
+        "human-institution"
+      ],
+      "lens": [
+        "function",
+        "culture"
+      ],
+      "rung": 3,
+      "scale": [
+        "group",
+        "society"
+      ]
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-oe-interdisciplinary-care-and-caregiving",
+  "labels": {
+    "en": "Care and Caregiving"
+  },
+  "nonExamples": [
+    "A one-off favour with no continuing duty."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-empathy",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-prosociality",
+      "OE-CONCEPT-oe-interdisciplinary-teaching",
+      "OE-CONCEPT-oe-interdisciplinary-development",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-economic-inequality"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2026-12-17",
+    "expiresOn": "2027-12-17",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

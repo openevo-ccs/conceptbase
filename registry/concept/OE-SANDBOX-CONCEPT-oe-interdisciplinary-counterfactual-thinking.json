@@ -1,0 +1,61 @@
+{
+  "citations": [
+    {
+      "doi": "10.1146/annurev-psych-122414-033249",
+      "text": "Byrne, R. M. J. (2016). Counterfactual thought. Annual Review of Psychology, 67, 135-157."
+    }
+  ],
+  "definedInVocabulary": "OE-INTERDISCIPLINARY-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "Thinking about what would have happened if something had been different. It helps us test causes and learn from mistakes. It can mislead when only one alternative is imagined. Wording for students: Asking what would have happened if it had gone differently."
+    }
+  },
+  "examples": [
+    "Asking how a forest would have changed if wolves had never been removed from it.",
+    "Asking whether a match would still have been lost if the goalkeeper had stayed on the line."
+  ],
+  "extensions": {
+    "oe:ecs.origin": {
+      "definitionAuthorship": "AI draft of 2026-12-17, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "lab_manager design note of 2026-12-17 on the three-theme model for KoMet (theme model v2), which lists the ideas the model needs and ConceptBase lacks"
+    },
+    "oe:layers": {
+      "contexts": [
+        "nervous-system",
+        "human-institution"
+      ],
+      "lens": [
+        "mechanism",
+        "function"
+      ],
+      "rung": 5,
+      "scale": [
+        "organism"
+      ]
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-oe-interdisciplinary-counterfactual-thinking",
+  "labels": {
+    "en": "Counterfactual Thinking"
+  },
+  "nonExamples": [
+    "Wishful daydreaming that tests no cause."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-mental-time-travel",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-simulation",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-analogical-reasoning",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-uncertainty"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2026-12-17",
+    "expiresOn": "2027-12-17",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

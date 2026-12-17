@@ -1,0 +1,60 @@
+{
+  "citations": [
+    {
+      "text": "Berkes, F. (2018). Sacred Ecology (4th ed.). Routledge."
+    }
+  ],
+  "definedInVocabulary": "OE-INTERDISCIPLINARY-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "What a community has learned about its own place and practices over many generations, kept in stories, skills and rules instead of in written science. It can hold detailed observations and ways of managing resources. Like any knowledge it can be tested. Wording for students: What people who live in a place have learned about it over a very long time."
+    }
+  },
+  "examples": [
+    "Seasonal fishing rules in a coastal village that match the breeding times of the fish.",
+    "A herding family's way of reading the weather from cloud and bird behaviour."
+  ],
+  "extensions": {
+    "oe:ecs.origin": {
+      "definitionAuthorship": "AI draft of 2026-12-17, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "lab_manager design note of 2026-12-17 on the three-theme model for KoMet (theme model v2), which lists the ideas the model needs and ConceptBase lacks"
+    },
+    "oe:layers": {
+      "contexts": [
+        "human-institution"
+      ],
+      "lens": [
+        "culture",
+        "function"
+      ],
+      "rung": 3,
+      "scale": [
+        "group"
+      ]
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-oe-interdisciplinary-local-knowledge",
+  "labels": {
+    "en": "Local Knowledge"
+  },
+  "nonExamples": [
+    "A rumour about a place that people repeat without checking it against the place."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-CONCEPT-openevo-design-concept-cultural-diversity",
+      "OE-CONCEPT-oe-interdisciplinary-knowledge",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-cumulative-culture",
+      "OE-CONCEPT-oe-interdisciplinary-niche-construction",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-resilience"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2026-12-17",
+    "expiresOn": "2027-12-17",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

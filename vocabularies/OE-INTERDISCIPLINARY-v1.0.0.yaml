@@ -2460,3 +2460,799 @@ concepts:
           social-ecological dilemmas
         definitionAuthorship: AI draft of 2026-12-16, awaiting review
         reviewLabel: Drafted with AI assistance, open for review.
+  - id: OE-SANDBOX-CONCEPT-oe-interdisciplinary-perspective-taking
+    type: oe:Concept
+    sandboxMeta: {created: '2026-12-17', expiresOn: '2027-12-17', status: active}
+    version: 0.1.0
+    definedInVocabulary: OE-INTERDISCIPLINARY-v1.0.0
+    labels: {en: Perspective-Taking}
+    definitions:
+      en: {general: 'Working out how a situation looks from someone else''s position: what they can see,
+          know, want or feel, which may differ from what you know yourself. It can be a quick guess or a
+          careful effort. It fails when we assume that others know what we know. Wording for students: Imagining
+          how things look from where someone else stands.'}
+    relations:
+      skos:related: [OE-SANDBOX-CONCEPT-oe-interdisciplinary-theory-of-mind, OE-SANDBOX-CONCEPT-oe-interdisciplinary-empathy,
+        OE-SANDBOX-CONCEPT-oe-interdisciplinary-common-ground, OE-SANDBOX-CONCEPT-oe-interdisciplinary-anthropomorphism]
+    examples: [A child who hides a toy and then predicts where a friend who did not see it will look., A
+        planner asking how a new bus timetable looks to a night-shift worker.]
+    nonExamples: ['Agreeing with someone. Taking a perspective means working out how things look to them,
+        whether or not you share the view.']
+    citations:
+    - {text: 'Galinsky, A. D., Maddux, W. W., Gilin, D., & White, J. B. (2008). Why it pays to get inside
+        the head of your opponent: The differential effects of perspective taking and empathy in negotiations.
+        Psychological Science, 19(4), 378-384.', doi: 10.1111/j.1467-9280.2008.02096.x}
+    extensions:
+      oe:layers:
+        rung: 4
+        scale: [organism, group]
+        lens: [agency, ontogeny]
+        contexts: [human-institution, nervous-system]
+      oe:ecs.origin: {source: 'lab_manager design note of 2026-12-17 on the three-theme model for KoMet
+          (theme model v2), which lists the ideas the model needs and ConceptBase lacks', definitionAuthorship: 'AI
+          draft of 2026-12-17, awaiting review', reviewLabel: 'Drafted with AI assistance, open for review.'}
+  - id: OE-SANDBOX-CONCEPT-oe-interdisciplinary-empathy
+    type: oe:Concept
+    sandboxMeta: {created: '2026-12-17', expiresOn: '2027-12-17', status: active}
+    version: 0.1.0
+    definedInVocabulary: OE-INTERDISCIPLINARY-v1.0.0
+    labels: {en: Empathy}
+    definitions:
+      en: {general: 'Feeling something of what another feels, or being moved by their state, which can lead
+          to helping. It is related to perspective-taking and still separate from it: a person can understand
+          how someone sees things without feeling with them, or feel with someone without understanding
+          them. Wording for students: Feeling with someone, or feeling moved to help when they are hurting.'}
+    relations:
+      skos:related: [OE-SANDBOX-CONCEPT-oe-interdisciplinary-perspective-taking, OE-SANDBOX-CONCEPT-oe-interdisciplinary-prosociality,
+        OE-SANDBOX-CONCEPT-oe-interdisciplinary-theory-of-mind, OE-SANDBOX-CONCEPT-oe-interdisciplinary-care-and-caregiving]
+    examples: [A young chimpanzee putting an arm around a distressed group mate., A student who feels sad
+        on hearing that a classmate has lost a pet.]
+    nonExamples: [Working out what a customer wants in order to sell to them without caring how they feel.
+        That is perspective-taking without empathy.]
+    citations:
+    - {text: 'de Waal, F. B. M. (2008). Putting the altruism back into altruism: The evolution of empathy.
+        Annual Review of Psychology, 59, 279-300.', doi: 10.1146/annurev.psych.59.103006.093625}
+    extensions:
+      oe:layers:
+        rung: 4
+        scale: [organism, group]
+        lens: [subjective_experience, function, phylogeny]
+        contexts: [human-institution, nervous-system]
+      oe:ecs.origin: {source: 'lab_manager design note of 2026-12-17 on the three-theme model for KoMet
+          (theme model v2), which lists the ideas the model needs and ConceptBase lacks', definitionAuthorship: 'AI
+          draft of 2026-12-17, awaiting review', reviewLabel: 'Drafted with AI assistance, open for review.'}
+  - id: OE-SANDBOX-CONCEPT-oe-interdisciplinary-moral-circle
+    type: oe:Concept
+    sandboxMeta: {created: '2026-12-17', expiresOn: '2027-12-17', status: active}
+    version: 0.1.0
+    definedInVocabulary: OE-INTERDISCIPLINARY-v1.0.0
+    labels: {en: Moral Circle}
+    definitions:
+      en: {general: 'The set of beings whose interests a person or a society counts as mattering for their
+          own sake. Circles have widened and narrowed over history and differ between groups. Debates today
+          ask about distant people, later generations, animals and perhaps machines. Wording for students:
+          The group of beings we think we owe fair treatment.'}
+    relations:
+      skos:related: [OE-SANDBOX-CONCEPT-oe-interdisciplinary-sentience, OE-SANDBOX-CONCEPT-oe-interdisciplinary-fairness,
+        OE-SANDBOX-CONCEPT-oe-interdisciplinary-intergenerational-responsibility, OE-SANDBOX-CONCEPT-oe-interdisciplinary-ultrasociality,
+        OE-SANDBOX-CONCEPT-oe-interdisciplinary-prosociality]
+    examples: [A town debating whether wild animals on its land have claims that planning decisions must
+        respect., A school council deciding whether new pupils from abroad share in decisions on the school
+        yard.]
+    nonExamples: ['A circle of friends. Friendships are chosen by liking. A moral circle is about who counts,
+        whatever our liking.']
+    citations:
+    - {text: 'Singer, P. (1981). The Expanding Circle: Ethics and Evolution. Clarendon Press.'}
+    extensions:
+      oe:layers:
+        rung: 4
+        scale: [group, society]
+        lens: [culture, function]
+        contexts: [human-institution]
+      oe:ecs.origin: {source: 'lab_manager design note of 2026-12-17 on the three-theme model for KoMet
+          (theme model v2), which lists the ideas the model needs and ConceptBase lacks', definitionAuthorship: 'AI
+          draft of 2026-12-17, awaiting review', reviewLabel: 'Drafted with AI assistance, open for review.'}
+  - id: OE-SANDBOX-CONCEPT-oe-interdisciplinary-sentience
+    type: oe:Concept
+    sandboxMeta: {created: '2026-12-17', expiresOn: '2027-12-17', status: active}
+    version: 0.1.0
+    definedInVocabulary: OE-INTERDISCIPLINARY-v1.0.0
+    labels: {en: Sentience}
+    definitions:
+      en: {general: 'The capacity to have experiences that feel like something, such as pain, pleasure or
+          fear. Evidence comes from behaviour, body and brain. Nobody can feel another''s experience directly,
+          so judgments are made with care and with doubt. Wording for students: Being able to feel things,
+          such as pain or comfort.'}
+    relations:
+      skos:related: [OE-SANDBOX-CONCEPT-oe-interdisciplinary-animal-welfare, OE-SANDBOX-CONCEPT-oe-interdisciplinary-moral-circle,
+        OE-SANDBOX-CONCEPT-oe-interdisciplinary-comparative-cognition, OE-SANDBOX-CONCEPT-oe-interdisciplinary-anthropomorphism]
+    examples: ['Mammals and birds showing pain behaviour, stress hormones and brain activity that match
+        ours.']
+    nonExamples: ['A chatbot writing ''I feel sad''. Words about feelings are weak evidence of feeling,
+        because a system can produce them without any.']
+    citations:
+    - {text: 'Broom, D. M. (2014). Sentience and Animal Welfare. CABI.'}
+    extensions:
+      oe:layers:
+        rung: 4
+        scale: [organism]
+        lens: [subjective_experience, mechanism, phylogeny]
+        contexts: [nervous-system]
+      oe:ecs.origin: {source: 'lab_manager design note of 2026-12-17 on the three-theme model for KoMet
+          (theme model v2), which lists the ideas the model needs and ConceptBase lacks', definitionAuthorship: 'AI
+          draft of 2026-12-17, awaiting review', reviewLabel: 'Drafted with AI assistance, open for review.'}
+  - id: OE-SANDBOX-CONCEPT-oe-interdisciplinary-care-and-caregiving
+    type: oe:Concept
+    sandboxMeta: {created: '2026-12-17', expiresOn: '2027-12-17', status: active}
+    version: 0.1.0
+    definedInVocabulary: OE-INTERDISCIPLINARY-v1.0.0
+    labels: {en: Care and Caregiving}
+    definitions:
+      en: {general: 'Looking after the needs of others who depend on you, such as children, the sick and
+          the old. Care keeps people alive and learning. Most of it is unpaid or low paid. Every economy
+          depends on it. Wording for students: The work of looking after people who need help.'}
+    relations:
+      skos:related: [OE-SANDBOX-CONCEPT-oe-interdisciplinary-empathy, OE-SANDBOX-CONCEPT-oe-interdisciplinary-prosociality,
+        OE-CONCEPT-oe-interdisciplinary-teaching, OE-CONCEPT-oe-interdisciplinary-development, OE-SANDBOX-CONCEPT-oe-interdisciplinary-economic-inequality]
+    examples: ['Parents, grandparents and older siblings sharing the care of children in many societies.',
+      Nurses and home helpers whose work keeps older people living at home.]
+    nonExamples: [A one-off favour with no continuing duty.]
+    citations:
+    - {text: 'Tronto, J. C. (1993). Moral Boundaries: A Political Argument for an Ethic of Care. Routledge.'}
+    extensions:
+      oe:layers:
+        rung: 3
+        scale: [group, society]
+        lens: [function, culture]
+        contexts: [human-institution]
+      oe:ecs.origin: {source: 'lab_manager design note of 2026-12-17 on the three-theme model for KoMet
+          (theme model v2), which lists the ideas the model needs and ConceptBase lacks', definitionAuthorship: 'AI
+          draft of 2026-12-17, awaiting review', reviewLabel: 'Drafted with AI assistance, open for review.'}
+  - id: OE-SANDBOX-CONCEPT-oe-interdisciplinary-time-horizon
+    type: oe:Concept
+    sandboxMeta: {created: '2026-12-17', expiresOn: '2027-12-17', status: active}
+    version: 0.1.0
+    definedInVocabulary: OE-INTERDISCIPLINARY-v1.0.0
+    labels: {en: Time Horizon}
+    definitions:
+      en: {general: 'How far into the future a person, group or institution looks when it decides. Short
+          horizons favour quick gains. Long horizons weigh effects on later years or later generations.
+          Wording for students: How far ahead we think when we choose.'}
+    relations:
+      skos:related: [OE-SANDBOX-CONCEPT-oe-interdisciplinary-mental-time-travel, OE-SANDBOX-CONCEPT-oe-interdisciplinary-intergenerational-responsibility,
+        OE-SANDBOX-CONCEPT-oe-interdisciplinary-tragedy-of-the-commons, OE-CONCEPT-bio-core-geological-time-scale,
+        OE-SANDBOX-CONCEPT-oe-interdisciplinary-evolutionary-mismatch]
+    examples: [A fishing community setting quotas to protect catches ten years from now., A company judged
+        on quarterly profit that skips a repair which would pay off in five years.]
+    nonExamples: [A deadline. A deadline is a date set for a task. A time horizon is how far ahead decisions
+        look.]
+    citations:
+    - {text: 'Frederick, S., Loewenstein, G., & O''Donoghue, T. (2002). Time discounting and time preference:
+        A critical review. Journal of Economic Literature, 40(2), 351-401.', doi: 10.1257/jel.40.2.351}
+    extensions:
+      oe:layers:
+        rung: 3
+        scale: [organism, group, society]
+        lens: [function, agency]
+        contexts: [any]
+      oe:ecs.origin: {source: 'lab_manager design note of 2026-12-17 on the three-theme model for KoMet
+          (theme model v2), which lists the ideas the model needs and ConceptBase lacks', definitionAuthorship: 'AI
+          draft of 2026-12-17, awaiting review', reviewLabel: 'Drafted with AI assistance, open for review.'}
+  - id: OE-SANDBOX-CONCEPT-oe-interdisciplinary-counterfactual-thinking
+    type: oe:Concept
+    sandboxMeta: {created: '2026-12-17', expiresOn: '2027-12-17', status: active}
+    version: 0.1.0
+    definedInVocabulary: OE-INTERDISCIPLINARY-v1.0.0
+    labels: {en: Counterfactual Thinking}
+    definitions:
+      en: {general: 'Thinking about what would have happened if something had been different. It helps us
+          test causes and learn from mistakes. It can mislead when only one alternative is imagined. Wording
+          for students: Asking what would have happened if it had gone differently.'}
+    relations:
+      skos:related: [OE-SANDBOX-CONCEPT-oe-interdisciplinary-mental-time-travel, OE-SANDBOX-CONCEPT-oe-interdisciplinary-simulation,
+        OE-SANDBOX-CONCEPT-oe-interdisciplinary-analogical-reasoning, OE-SANDBOX-CONCEPT-oe-interdisciplinary-uncertainty]
+    examples: [Asking how a forest would have changed if wolves had never been removed from it., Asking
+        whether a match would still have been lost if the goalkeeper had stayed on the line.]
+    nonExamples: [Wishful daydreaming that tests no cause.]
+    citations:
+    - {text: 'Byrne, R. M. J. (2016). Counterfactual thought. Annual Review of Psychology, 67, 135-157.',
+      doi: 10.1146/annurev-psych-122414-033249}
+    extensions:
+      oe:layers:
+        rung: 5
+        scale: [organism]
+        lens: [mechanism, function]
+        contexts: [nervous-system, human-institution]
+      oe:ecs.origin: {source: 'lab_manager design note of 2026-12-17 on the three-theme model for KoMet
+          (theme model v2), which lists the ideas the model needs and ConceptBase lacks', definitionAuthorship: 'AI
+          draft of 2026-12-17, awaiting review', reviewLabel: 'Drafted with AI assistance, open for review.'}
+  - id: OE-SANDBOX-CONCEPT-oe-interdisciplinary-irreversibility
+    type: oe:Concept
+    sandboxMeta: {created: '2026-12-17', expiresOn: '2027-12-17', status: active}
+    version: 0.1.0
+    definedInVocabulary: OE-INTERDISCIPLINARY-v1.0.0
+    labels: {en: Irreversibility}
+    definitions:
+      en: {general: 'A change that cannot be undone on any time scale that matters to the people affected,
+          such as an extinction or the loss of a language. Irreversible changes call for more caution than
+          reversible ones, because mistakes cannot be corrected afterwards. Wording for students: A change
+          we cannot take back.'}
+    relations:
+      skos:related: [OE-CONCEPT-bio-core-extinction, OE-SANDBOX-CONCEPT-oe-interdisciplinary-tipping-point,
+        OE-SANDBOX-CONCEPT-oe-interdisciplinary-non-linear-change, OE-SANDBOX-CONCEPT-oe-interdisciplinary-time-horizon,
+        OE-SANDBOX-CONCEPT-oe-interdisciplinary-resilience]
+    examples: [A species that dies out., A glacier that melts and does not regrow within centuries.]
+    nonExamples: [A bad exam result that can be retaken.]
+    extensions:
+      oe:layers:
+        rung: 3
+        scale: [population, society]
+        lens: [function]
+        contexts: [any]
+      oe:ecs.origin: {source: 'lab_manager design note of 2026-12-17 on the three-theme model for KoMet
+          (theme model v2), which lists the ideas the model needs and ConceptBase lacks', definitionAuthorship: 'AI
+          draft of 2026-12-17, awaiting review', reviewLabel: 'Drafted with AI assistance, open for review.'}
+  - id: OE-SANDBOX-CONCEPT-oe-interdisciplinary-intergenerational-responsibility
+    type: oe:Concept
+    sandboxMeta: {created: '2026-12-17', expiresOn: '2027-12-17', status: active}
+    version: 0.1.0
+    definedInVocabulary: OE-INTERDISCIPLINARY-v1.0.0
+    labels: {en: Intergenerational Responsibility}
+    definitions:
+      en: {general: 'The idea that people living now owe something to people who will live later, such as
+          a livable climate, working institutions and stored knowledge. Open questions are how much is owed,
+          in what form and how to weigh the interests of people who cannot take part in today''s decisions.
+          Wording for students: What we owe to people who are not born yet.'}
+    relations:
+      skos:related: [OE-SANDBOX-CONCEPT-oe-interdisciplinary-moral-circle, OE-SANDBOX-CONCEPT-oe-interdisciplinary-time-horizon,
+        OE-SANDBOX-CONCEPT-oe-interdisciplinary-irreversibility, OE-SANDBOX-CONCEPT-oe-interdisciplinary-fairness,
+        OE-SANDBOX-CONCEPT-oe-interdisciplinary-tragedy-of-the-commons]
+    examples: [A community that keeps seed stocks for planting seasons long after its present members are
+        gone., A law that limits how much of a shared forest can be cut so that later cohorts still find
+        trees.]
+    nonExamples: [Saving money for a holiday next summer. That is planning for oneself and creates no duty
+        to anyone else.]
+    citations:
+    - {text: 'Rawls, J. (1971). A Theory of Justice (section 44, justice between generations). Harvard University
+        Press.'}
+    extensions:
+      oe:layers:
+        rung: 4
+        scale: [society]
+        lens: [function, culture]
+        contexts: [human-institution]
+      oe:ecs.origin: {source: 'lab_manager design note of 2026-12-17 on the three-theme model for KoMet
+          (theme model v2), which lists the ideas the model needs and ConceptBase lacks', definitionAuthorship: 'AI
+          draft of 2026-12-17, awaiting review', reviewLabel: 'Drafted with AI assistance, open for review.'}
+  - id: OE-SANDBOX-CONCEPT-oe-interdisciplinary-local-knowledge
+    type: oe:Concept
+    sandboxMeta: {created: '2026-12-17', expiresOn: '2027-12-17', status: active}
+    version: 0.1.0
+    definedInVocabulary: OE-INTERDISCIPLINARY-v1.0.0
+    labels: {en: Local Knowledge}
+    definitions:
+      en: {general: 'What a community has learned about its own place and practices over many generations,
+          kept in stories, skills and rules instead of in written science. It can hold detailed observations
+          and ways of managing resources. Like any knowledge it can be tested. Wording for students: What
+          people who live in a place have learned about it over a very long time.'}
+    relations:
+      skos:related: [OE-CONCEPT-openevo-design-concept-cultural-diversity, OE-CONCEPT-oe-interdisciplinary-knowledge,
+        OE-SANDBOX-CONCEPT-oe-interdisciplinary-cumulative-culture, OE-CONCEPT-oe-interdisciplinary-niche-construction,
+        OE-SANDBOX-CONCEPT-oe-interdisciplinary-resilience]
+    examples: [Seasonal fishing rules in a coastal village that match the breeding times of the fish., A
+        herding family's way of reading the weather from cloud and bird behaviour.]
+    nonExamples: [A rumour about a place that people repeat without checking it against the place.]
+    citations:
+    - {text: 'Berkes, F. (2018). Sacred Ecology (4th ed.). Routledge.'}
+    extensions:
+      oe:layers:
+        rung: 3
+        scale: [group]
+        lens: [culture, function]
+        contexts: [human-institution]
+      oe:ecs.origin: {source: 'lab_manager design note of 2026-12-17 on the three-theme model for KoMet
+          (theme model v2), which lists the ideas the model needs and ConceptBase lacks', definitionAuthorship: 'AI
+          draft of 2026-12-17, awaiting review', reviewLabel: 'Drafted with AI assistance, open for review.'}
+  - id: OE-SANDBOX-CONCEPT-oe-interdisciplinary-play
+    type: oe:Concept
+    sandboxMeta: {created: '2026-12-17', expiresOn: '2027-12-17', status: active}
+    version: 0.1.0
+    definedInVocabulary: OE-INTERDISCIPLINARY-v1.0.0
+    labels: {en: Play}
+    definitions:
+      en: {general: 'Activity done for its own sake, with a flexible, repeated and often exaggerated form,
+          in a relaxed state. Many young mammals and some birds play. It may help them practise skills,
+          test limits and build bonds. Wording for students: Doing something for the fun of it, which also
+          lets young animals and children practise.'}
+    relations:
+      skos:related: [OE-CONCEPT-oe-interdisciplinary-development, OE-CONCEPT-oe-interdisciplinary-learning,
+        OE-SANDBOX-CONCEPT-oe-interdisciplinary-comparative-cognition, OE-CONCEPT-oe-interdisciplinary-scaffolding]
+    examples: [Young otters wrestling., Children inventing a game and agreeing its rules.]
+    nonExamples: [A drill that an animal is made to repeat for a reward.]
+    citations:
+    - {text: 'Burghardt, G. M. (2005). The Genesis of Animal Play: Testing the Limits. MIT Press.'}
+    extensions:
+      oe:layers:
+        rung: 3
+        scale: [organism]
+        lens: [ontogeny, function, phylogeny]
+        contexts: [nervous-system]
+      oe:ecs.origin: {source: 'lab_manager design note of 2026-12-17 on the three-theme model for KoMet
+          (theme model v2), which lists the ideas the model needs and ConceptBase lacks', definitionAuthorship: 'AI
+          draft of 2026-12-17, awaiting review', reviewLabel: 'Drafted with AI assistance, open for review.'}
+  - id: OE-SANDBOX-CONCEPT-oe-interdisciplinary-economic-inequality
+    type: oe:Concept
+    sandboxMeta: {created: '2026-12-17', expiresOn: '2027-12-17', status: active}
+    version: 0.1.0
+    definedInVocabulary: OE-INTERDISCIPLINARY-v1.0.0
+    labels: {en: Economic Inequality}
+    definitions:
+      en: {general: 'Unequal sharing of income, wealth or opportunity between people, groups or countries.
+          It can be measured inside one population and between populations. It shapes health, education
+          and who bears environmental risk. Wording for students: When some people have much more money,
+          resources or chances than others.'}
+    relations:
+      skos:related: [OE-SANDBOX-CONCEPT-oe-interdisciplinary-fairness, OE-SANDBOX-CONCEPT-oe-interdisciplinary-care-and-caregiving,
+        OE-SANDBOX-CONCEPT-oe-interdisciplinary-moral-circle, OE-CONCEPT-oe-interdisciplinary-institutions,
+        OE-CONCEPT-openevo-design-concept-global-sustainability-goals]
+    examples: [Households in one city whose wealth differs tenfold., Two countries whose citizens differ
+        many times over in the energy they use.]
+    nonExamples: [Difference in height or taste between people. Inequality here means unequal command over
+        resources and chances.]
+    citations:
+    - {text: 'Piketty, T. (2014). Capital in the Twenty-First Century. Harvard University Press.'}
+    extensions:
+      oe:layers:
+        rung: 2
+        scale: [society]
+        lens: [function, culture]
+        contexts: [human-institution]
+      oe:ecs.origin: {source: 'lab_manager design note of 2026-12-17 on the three-theme model for KoMet
+          (theme model v2), which lists the ideas the model needs and ConceptBase lacks', definitionAuthorship: 'AI
+          draft of 2026-12-17, awaiting review', reviewLabel: 'Drafted with AI assistance, open for review.'}
+  - id: OE-SANDBOX-CONCEPT-oe-interdisciplinary-animal-welfare
+    type: oe:Concept
+    sandboxMeta: {created: '2026-12-17', expiresOn: '2027-12-17', status: active}
+    version: 0.1.0
+    definedInVocabulary: OE-INTERDISCIPLINARY-v1.0.0
+    labels: {en: Animal Welfare}
+    definitions:
+      en: {general: 'How well an animal is doing, judged by its health, how it feels and whether it can
+          live in ways natural to it. It applies to farmed, kept and wild animals and depends on what is
+          known about their senses and minds. Wording for students: How well an animal''s life is going,
+          in body and feelings.'}
+    relations:
+      skos:related: [OE-SANDBOX-CONCEPT-oe-interdisciplinary-sentience, OE-SANDBOX-CONCEPT-oe-interdisciplinary-moral-circle,
+        OE-SANDBOX-CONCEPT-oe-interdisciplinary-comparing-across-species-with-care, OE-SANDBOX-CONCEPT-oe-interdisciplinary-comparative-cognition,
+        OE-SANDBOX-CONCEPT-oe-interdisciplinary-biodiversity]
+    examples: [A farm that gives hens room to perch and dust-bathe., A zoo that changes an enclosure after
+        seeing signs of boredom in its apes.]
+    nonExamples: [An animal's usefulness to people. Welfare is about how things are for the animal.]
+    citations:
+    - {text: 'Fraser, D. (2008). Understanding animal welfare. Acta Veterinaria Scandinavica, 50(Suppl 1),
+        S1.', doi: 10.1186/1751-0147-50-s1-s1}
+    extensions:
+      oe:layers:
+        rung: 2
+        scale: [organism, population]
+        lens: [subjective_experience, function]
+        contexts: [nervous-system, human-institution]
+      oe:ecs.origin: {source: 'lab_manager design note of 2026-12-17 on the three-theme model for KoMet
+          (theme model v2), which lists the ideas the model needs and ConceptBase lacks', definitionAuthorship: 'AI
+          draft of 2026-12-17, awaiting review', reviewLabel: 'Drafted with AI assistance, open for review.'}
+  - id: OE-SANDBOX-CONCEPT-oe-interdisciplinary-biodiversity
+    type: oe:Concept
+    sandboxMeta: {created: '2026-12-17', expiresOn: '2027-12-17', status: active}
+    version: 0.1.0
+    definedInVocabulary: OE-INTERDISCIPLINARY-v1.0.0
+    labels: {en: Biodiversity}
+    definitions:
+      en: {general: 'The variety of life at three levels: genes within species, species within ecosystems
+          and ecosystems across regions. It supports food, medicine and stable ecosystems. It shrinks when
+          habitats are lost. Wording for students: How many different kinds of living things there are,
+          from genes to forests.'}
+    relations:
+      skos:related: [OE-CONCEPT-bio-core-extinction, OE-CONCEPT-oe-interdisciplinary-variation, OE-CONCEPT-oe-interdisciplinary-niche-construction,
+        OE-SANDBOX-CONCEPT-oe-interdisciplinary-resilience, OE-SANDBOX-CONCEPT-oe-interdisciplinary-animal-welfare]
+    examples: [Hundreds of beetle species living in one old woodland., Many local varieties of one crop
+        grown in neighbouring valleys.]
+    nonExamples: [The number of animals of one species. A huge herd of one species counts as high abundance
+        with low diversity.]
+    citations:
+    - {text: 'Convention on Biological Diversity (1992). Article 2, Use of terms. United Nations.'}
+    extensions:
+      oe:layers:
+        rung: 3
+        scale: [population, society]
+        lens: [function, phylogeny]
+        contexts: [any]
+      oe:ecs.origin: {source: 'lab_manager design note of 2026-12-17 on the three-theme model for KoMet
+          (theme model v2), which lists the ideas the model needs and ConceptBase lacks', definitionAuthorship: 'AI
+          draft of 2026-12-17, awaiting review', reviewLabel: 'Drafted with AI assistance, open for review.'}
+  - id: OE-SANDBOX-CONCEPT-oe-interdisciplinary-tipping-point
+    type: oe:Concept
+    sandboxMeta: {created: '2026-12-17', expiresOn: '2027-12-17', status: active}
+    version: 0.1.0
+    definedInVocabulary: OE-INTERDISCIPLINARY-v1.0.0
+    labels: {en: Tipping Point}
+    definitions:
+      en: {general: 'A threshold in a system beyond which a reinforcing loop takes over and the system moves
+          to a new state that is hard to reverse. Near the threshold, small extra pushes can have large
+          effects. Wording for students: The point where one more small change sets off a big shift that
+          is hard to undo.'}
+    relations:
+      skos:related: [OE-SANDBOX-CONCEPT-oe-interdisciplinary-feedback-loop, OE-SANDBOX-CONCEPT-oe-interdisciplinary-non-linear-change,
+        OE-SANDBOX-CONCEPT-oe-interdisciplinary-irreversibility, OE-SANDBOX-CONCEPT-oe-interdisciplinary-complex-systems,
+        OE-SANDBOX-CONCEPT-oe-interdisciplinary-resilience, OE-SANDBOX-CONCEPT-oe-interdisciplinary-carrying-capacity]
+    examples: [A shallow lake that flips from clear water to green with algae once nutrients pass a level.,
+      A rumour that suddenly spreads once enough people repeat it.]
+    nonExamples: [A gradual change that stays in proportion to its cause.]
+    citations:
+    - {text: 'Lenton, T. M., Held, H., Kriegler, E., Hall, J. W., Lucht, W., Rahmstorf, S., & Schellnhuber,
+        H. J. (2008). Tipping elements in the Earth''s climate system. Proceedings of the National Academy
+        of Sciences, 105(6), 1786-1793.', doi: 10.1073/pnas.0705414105}
+    extensions:
+      oe:layers:
+        rung: 3
+        scale: [population, society]
+        lens: [mechanism]
+        contexts: [any]
+      oe:ecs.origin: {source: 'lab_manager design note of 2026-12-17 on the three-theme model for KoMet
+          (theme model v2), which lists the ideas the model needs and ConceptBase lacks', definitionAuthorship: 'AI
+          draft of 2026-12-17, awaiting review', reviewLabel: 'Drafted with AI assistance, open for review.'}
+  - id: OE-SANDBOX-CONCEPT-oe-interdisciplinary-rebound-effect
+    type: oe:Concept
+    sandboxMeta: {created: '2026-12-17', expiresOn: '2027-12-17', status: active}
+    version: 0.1.0
+    definedInVocabulary: OE-INTERDISCIPLINARY-v1.0.0
+    labels: {en: Rebound Effect}
+    definitions:
+      en: {general: 'When a gain in efficiency lowers the cost of using something, people use more of it,
+          and part or all of the saving is lost. It links resource use to how choices respond to price and
+          convenience. Wording for students: When something becomes more efficient and gets used so much
+          more that the savings shrink.'}
+    relations:
+      skos:related: [OE-SANDBOX-CONCEPT-oe-interdisciplinary-efficiency, OE-SANDBOX-CONCEPT-oe-interdisciplinary-diminishing-returns,
+        OE-SANDBOX-CONCEPT-oe-interdisciplinary-feedback-loop, OE-SANDBOX-CONCEPT-oe-interdisciplinary-maximum-sustainable-yield]
+    examples: [Efficient lighting that leads people to light more rooms for longer., A fuel-saving engine
+        that makes longer drives affordable.]
+    nonExamples: [A product that is less efficient than advertised.]
+    citations:
+    - {text: 'Sorrell, S., & Dimitropoulos, J. (2008). The rebound effect: Microeconomic definitions, limitations
+        and extensions. Ecological Economics, 65(3), 636-649.', doi: 10.1016/j.ecolecon.2007.08.013}
+    extensions:
+      oe:layers:
+        rung: 3
+        scale: [society]
+        lens: [function]
+        contexts: [human-institution]
+      oe:ecs.origin: {source: 'lab_manager design note of 2026-12-17 on the three-theme model for KoMet
+          (theme model v2), which lists the ideas the model needs and ConceptBase lacks', definitionAuthorship: 'AI
+          draft of 2026-12-17, awaiting review', reviewLabel: 'Drafted with AI assistance, open for review.'}
+  - id: OE-SANDBOX-CONCEPT-oe-interdisciplinary-voice-and-participation
+    type: oe:Concept
+    sandboxMeta: {created: '2026-12-17', expiresOn: '2027-12-17', status: active}
+    version: 0.1.0
+    definedInVocabulary: OE-INTERDISCIPLINARY-v1.0.0
+    labels: {en: Voice and Participation}
+    definitions:
+      en: {general: 'The ways people affected by a decision take part in making it, from being informed
+          to being consulted to holding the final say. Who takes part shapes what is decided and how well
+          the result is accepted. Wording for students: Who gets to speak and decide when a group makes
+          a choice.'}
+    relations:
+      skos:related: [OE-SANDBOX-CONCEPT-oe-interdisciplinary-polycentric-governance, OE-CONCEPT-oe-interdisciplinary-institutions,
+        OE-SANDBOX-CONCEPT-oe-interdisciplinary-collective-decision-making, OE-SANDBOX-CONCEPT-oe-interdisciplinary-aggregation-rule,
+        OE-SANDBOX-CONCEPT-oe-interdisciplinary-fairness]
+    examples: [A town council that lets pupils vote on how the school yard is redesigned., Villagers who
+        help write the rules for sharing a well.]
+    nonExamples: [A survey whose answers are never used.]
+    citations:
+    - {text: 'Arnstein, S. R. (1969). A ladder of citizen participation. Journal of the American Institute
+        of Planners, 35(4), 216-224.', doi: 10.1080/01944366908977225}
+    extensions:
+      oe:layers:
+        rung: 2
+        scale: [group, society]
+        lens: [function]
+        contexts: [human-institution]
+      oe:ecs.origin: {source: 'lab_manager design note of 2026-12-17 on the three-theme model for KoMet
+          (theme model v2), which lists the ideas the model needs and ConceptBase lacks', definitionAuthorship: 'AI
+          draft of 2026-12-17, awaiting review', reviewLabel: 'Drafted with AI assistance, open for review.'}
+  - id: OE-SANDBOX-CONCEPT-oe-interdisciplinary-objective-function
+    type: oe:Concept
+    sandboxMeta: {created: '2026-12-17', expiresOn: '2027-12-17', status: active}
+    version: 0.1.0
+    definedInVocabulary: OE-INTERDISCIPLINARY-v1.0.0
+    labels: {en: Objective Function}
+    definitions:
+      en: {general: 'The goal an automated system is built to pursue, written as something it can measure
+          and push up or down. The system pursues exactly that measure, which can differ from what its makers
+          or users want. Wording for students: The score a program is built to improve.'}
+    relations:
+      skos:related: [OE-CONCEPT-oe-interdisciplinary-agency, OE-SANDBOX-CONCEPT-oe-interdisciplinary-teleology,
+        OE-SANDBOX-CONCEPT-oe-interdisciplinary-algorithmic-selection, OE-SANDBOX-CONCEPT-oe-interdisciplinary-generative-model,
+        OE-SANDBOX-CONCEPT-oe-interdisciplinary-ai-development-race]
+    examples: [A video platform's ranking aimed at time spent watching., A route planner built to minimise
+        travel time and nothing else.]
+    nonExamples: [A person's motive. People hold goals that form and change in ways a fixed score does not.]
+    citations:
+    - {text: 'Russell, S. (2019). Human Compatible: Artificial Intelligence and the Problem of Control.
+        Viking.'}
+    extensions:
+      oe:layers:
+        rung: 3
+        scale: [organism, society]
+        lens: [function, agency]
+        contexts: [machine]
+      oe:ecs.origin: {source: 'lab_manager design note of 2026-12-17 on the three-theme model for KoMet
+          (theme model v2), which lists the ideas the model needs and ConceptBase lacks', definitionAuthorship: 'AI
+          draft of 2026-12-17, awaiting review', reviewLabel: 'Drafted with AI assistance, open for review.'}
+  - id: OE-SANDBOX-CONCEPT-oe-interdisciplinary-algorithmic-bias
+    type: oe:Concept
+    sandboxMeta: {created: '2026-12-17', expiresOn: '2027-12-17', status: active}
+    version: 0.1.0
+    definedInVocabulary: OE-INTERDISCIPLINARY-v1.0.0
+    labels: {en: Algorithmic Bias}
+    definitions:
+      en: {general: 'Systematic differences in how an automated system treats groups or cases. They come
+          from the data it learned from, the way its task was set up or the way it is used. Wording for
+          students: When a program gives worse results for some people because of the examples it learned
+          from.'}
+    relations:
+      skos:related: [OE-SANDBOX-CONCEPT-oe-interdisciplinary-generative-model, OE-SANDBOX-CONCEPT-oe-interdisciplinary-model-collapse,
+        OE-SANDBOX-CONCEPT-oe-interdisciplinary-algorithmic-selection, OE-SANDBOX-CONCEPT-oe-interdisciplinary-fairness,
+        OE-SANDBOX-CONCEPT-oe-interdisciplinary-imitation-bias]
+    examples: [A face-recognition system trained mostly on lighter-skinned faces that makes more mistakes
+        on darker-skinned faces., A hiring tool trained on past hires that repeats the old pattern of who
+        was hired.]
+    nonExamples: [A random error that is as likely to affect any group.]
+    citations:
+    - {text: 'Mehrabi, N., Morstatter, F., Saxena, N., Lerman, K., & Galstyan, A. (2021). A survey on bias
+        and fairness in machine learning. ACM Computing Surveys, 54(6), Article 115.', doi: 10.1145/3457607}
+    extensions:
+      oe:layers:
+        rung: 3
+        scale: [society]
+        lens: [mechanism, function]
+        contexts: [machine]
+      oe:ecs.origin: {source: 'lab_manager design note of 2026-12-17 on the three-theme model for KoMet
+          (theme model v2), which lists the ideas the model needs and ConceptBase lacks', definitionAuthorship: 'AI
+          draft of 2026-12-17, awaiting review', reviewLabel: 'Drafted with AI assistance, open for review.'}
+  - id: OE-SANDBOX-CONCEPT-oe-interdisciplinary-attention
+    type: oe:Concept
+    sandboxMeta: {created: '2026-12-17', expiresOn: '2027-12-17', status: active}
+    version: 0.1.0
+    definedInVocabulary: OE-INTERDISCIPLINARY-v1.0.0
+    labels: {en: Attention}
+    definitions:
+      en: {general: 'The limited capacity to focus on some things and ignore others. Because it is limited,
+          whatever competes for it, such as feeds, adverts and alarms, shapes what people learn and do.
+          Wording for students: What we can notice and think about at one time, which is limited.'}
+    relations:
+      skos:related: [OE-SANDBOX-CONCEPT-oe-interdisciplinary-algorithmic-selection, OE-SANDBOX-CONCEPT-oe-interdisciplinary-evolutionary-mismatch,
+        OE-SANDBOX-CONCEPT-oe-interdisciplinary-dual-process-theory-system-1-system-2, OE-CONCEPT-oe-interdisciplinary-information]
+    examples: [A phone alert pulling a pupil away from a conversation., A shop that puts sweets at a child's
+        eye level.]
+    nonExamples: [Interest in a topic over many months.]
+    citations:
+    - {text: 'Simon, H. A. (1971). Designing organizations for an information-rich world. In M. Greenberger
+        (Ed.), Computers, Communications, and the Public Interest (pp. 37-72). Johns Hopkins Press.'}
+    extensions:
+      oe:layers:
+        rung: 3
+        scale: [organism]
+        lens: [mechanism, function]
+        contexts: [nervous-system]
+      oe:ecs.origin: {source: 'lab_manager design note of 2026-12-17 on the three-theme model for KoMet
+          (theme model v2), which lists the ideas the model needs and ConceptBase lacks', definitionAuthorship: 'AI
+          draft of 2026-12-17, awaiting review', reviewLabel: 'Drafted with AI assistance, open for review.'}
+  - id: OE-SANDBOX-CONCEPT-oe-interdisciplinary-trust
+    type: oe:Concept
+    sandboxMeta: {created: '2026-12-17', expiresOn: '2027-12-17', status: active}
+    version: 0.1.0
+    definedInVocabulary: OE-INTERDISCIPLINARY-v1.0.0
+    labels: {en: Trust}
+    definitions:
+      en: {general: 'Willingness to rely on someone or something while accepting the risk of being let down.
+          Trust is built by track record, shared rules and good reasons. It can be misplaced in both directions:
+          too much and too little. Wording for students: Relying on someone, or something, even though they
+          might let us down.'}
+    relations:
+      skos:related: [OE-CONCEPT-oe-interdisciplinary-cooperation, OE-CONCEPT-oe-interdisciplinary-institutions,
+        OE-SANDBOX-CONCEPT-oe-interdisciplinary-honest-signal, OE-SANDBOX-CONCEPT-oe-interdisciplinary-algorithm-aversion,
+        OE-SANDBOX-CONCEPT-oe-interdisciplinary-prosociality, OE-CONCEPT-oe-interdisciplinary-norms]
+    examples: [Passengers relying on a pilot., A user who checks an AI answer against a second source before
+        relying on it.]
+    nonExamples: [Certainty. Trusting means acting under doubt.]
+    citations:
+    - {text: 'Rousseau, D. M., Sitkin, S. B., Burt, R. S., & Camerer, C. (1998). Not so different after
+        all: A cross-discipline view of trust. Academy of Management Review, 23(3), 393-404.', doi: 10.5465/amr.1998.926617}
+    extensions:
+      oe:layers:
+        rung: 4
+        scale: [organism, group, society]
+        lens: [function, agency]
+        contexts: [human-institution, machine]
+      oe:ecs.origin: {source: 'lab_manager design note of 2026-12-17 on the three-theme model for KoMet
+          (theme model v2), which lists the ideas the model needs and ConceptBase lacks', definitionAuthorship: 'AI
+          draft of 2026-12-17, awaiting review', reviewLabel: 'Drafted with AI assistance, open for review.'}
+  - id: OE-SANDBOX-CONCEPT-oe-interdisciplinary-honest-signal
+    type: oe:Concept
+    sandboxMeta: {created: '2026-12-17', expiresOn: '2027-12-17', status: active}
+    version: 0.1.0
+    definedInVocabulary: OE-INTERDISCIPLINARY-v1.0.0
+    labels: {en: Honest Signal}
+    definitions:
+      en: {general: 'A signal, such as a call, a display or a statement, that is costly or hard to fake,
+          so that receivers can rely on it. Where faking is cheap, signals lose their value and receivers
+          learn to discount them. Wording for students: A sign that is hard to fake, so we can believe it.'}
+    relations:
+      skos:related: [OE-CONCEPT-oe-interdisciplinary-communication, OE-SANDBOX-CONCEPT-oe-interdisciplinary-trust,
+        OE-CONCEPT-oe-interdisciplinary-cooperation, OE-SANDBOX-CONCEPT-oe-interdisciplinary-free-riding]
+    examples: [A gazelle leaping high to show a hunter that it is fit to flee., A certificate that is hard
+        to forge.]
+    nonExamples: ['A message anyone can send at no cost, such as an unchecked claim on a social platform.']
+    citations:
+    - {text: 'Zahavi, A. (1975). Mate selection: A selection for a handicap. Journal of Theoretical Biology,
+        53(1), 205-214.', doi: 10.1016/0022-5193(75)90111-3}
+    extensions:
+      oe:layers:
+        rung: 3
+        scale: [organism, group]
+        lens: [function, phylogeny]
+        contexts: [any]
+      oe:ecs.origin: {source: 'lab_manager design note of 2026-12-17 on the three-theme model for KoMet
+          (theme model v2), which lists the ideas the model needs and ConceptBase lacks', definitionAuthorship: 'AI
+          draft of 2026-12-17, awaiting review', reviewLabel: 'Drafted with AI assistance, open for review.'}
+  - id: OE-SANDBOX-CONCEPT-oe-interdisciplinary-embodied-cognition
+    type: oe:Concept
+    sandboxMeta: {created: '2026-12-17', expiresOn: '2027-12-17', status: active}
+    version: 0.1.0
+    definedInVocabulary: OE-INTERDISCIPLINARY-v1.0.0
+    labels: {en: Embodied Cognition}
+    definitions:
+      en: {general: 'The view that thinking is shaped by having a body that senses and acts in a surrounding
+          world. Processes inside the head are one part of the picture. It bears on what animals and machines
+          of different kinds can know. Wording for students: Thinking that depends on having a body that
+          moves and senses.'}
+    relations:
+      skos:related: [OE-SANDBOX-CONCEPT-oe-interdisciplinary-comparative-cognition, OE-CONCEPT-oe-interdisciplinary-agency,
+        OE-SANDBOX-CONCEPT-oe-interdisciplinary-anthropomorphism, OE-CONCEPT-oe-interdisciplinary-niche-construction,
+        OE-CONCEPT-oe-interdisciplinary-representation]
+    examples: [A person who solves a puzzle more easily by moving the pieces with their hands., A robot
+        that learns to balance by walking.]
+    nonExamples: [A calculation on numbers in which the body of the solver plays no role.]
+    citations:
+    - {text: 'Wilson, M. (2002). Six views of embodied cognition. Psychonomic Bulletin & Review, 9(4), 625-636.',
+      doi: 10.3758/bf03196322}
+    extensions:
+      oe:layers:
+        rung: 4
+        scale: [organism]
+        lens: [mechanism, agency]
+        contexts: [nervous-system, machine]
+      oe:ecs.origin: {source: 'lab_manager design note of 2026-12-17 on the three-theme model for KoMet
+          (theme model v2), which lists the ideas the model needs and ConceptBase lacks', definitionAuthorship: 'AI
+          draft of 2026-12-17, awaiting review', reviewLabel: 'Drafted with AI assistance, open for review.'}
+  - id: OE-SANDBOX-CONCEPT-oe-interdisciplinary-value-lock-in
+    type: oe:Concept
+    sandboxMeta: {created: '2026-12-17', expiresOn: '2027-12-17', status: active}
+    version: 0.1.0
+    definedInVocabulary: OE-INTERDISCIPLINARY-v1.0.0
+    labels: {en: Value Lock-In}
+    definitions:
+      en: {general: 'When early choices about what a system aims at become so built in that they are very
+          hard to change later. Rules, technologies and institutions can fix values for a long time, including
+          values that later generations may reject. Wording for students: When a choice made early gets
+          built in so deeply that nobody can change it later.'}
+    relations:
+      skos:related: [OE-SANDBOX-CONCEPT-oe-interdisciplinary-irreversibility, OE-SANDBOX-CONCEPT-oe-interdisciplinary-ai-development-race,
+        OE-CONCEPT-oe-interdisciplinary-institutions, OE-SANDBOX-CONCEPT-oe-interdisciplinary-objective-function,
+        OE-SANDBOX-CONCEPT-oe-interdisciplinary-intergenerational-responsibility, OE-CONCEPT-oe-interdisciplinary-niche-construction]
+    examples: [A road network laid out around cars that shapes how a city can develop for a century., A
+        training goal copied into many products that all inherit it.]
+    nonExamples: [A rule that is reviewed and revised on a schedule.]
+    citations:
+    - {text: 'MacAskill, W. (2022). What We Owe the Future. Basic Books.'}
+    extensions:
+      oe:layers:
+        rung: 3
+        scale: [society]
+        lens: [function, culture]
+        contexts: [human-institution, machine]
+      oe:ecs.origin: {source: 'lab_manager design note of 2026-12-17 on the three-theme model for KoMet
+          (theme model v2), which lists the ideas the model needs and ConceptBase lacks', definitionAuthorship: 'AI
+          draft of 2026-12-17, awaiting review', reviewLabel: 'Drafted with AI assistance, open for review.'}
+  - id: OE-SANDBOX-CONCEPT-oe-interdisciplinary-responsibility-gap
+    type: oe:Concept
+    sandboxMeta: {created: '2026-12-17', expiresOn: '2027-12-17', status: active}
+    version: 0.1.0
+    definedInVocabulary: OE-INTERDISCIPLINARY-v1.0.0
+    labels: {en: Responsibility Gap}
+    definitions:
+      en: {general: 'The problem that when an automated system causes harm, it can be unclear who answers
+          for it: the maker, the owner, the user or nobody. The gap grows as systems act more on their own
+          and in ways their makers cannot fully predict. Wording for students: When a machine does harm
+          and it is unclear who has to answer for it.'}
+    relations:
+      skos:related: [OE-CONCEPT-oe-interdisciplinary-agency, OE-SANDBOX-CONCEPT-oe-interdisciplinary-objective-function,
+        OE-CONCEPT-oe-interdisciplinary-institutions, OE-SANDBOX-CONCEPT-oe-interdisciplinary-ai-development-race,
+        OE-SANDBOX-CONCEPT-oe-interdisciplinary-fairness]
+    examples: [A self-driving car crash in which no single person chose the manoeuvre.]
+    nonExamples: [A fault caused by a user who ignored clear instructions. The responsible party is plain
+        there.]
+    citations:
+    - {text: 'Matthias, A. (2004). The responsibility gap: Ascribing responsibility for the actions of learning
+        automata. Ethics and Information Technology, 6(3), 175-183.', doi: 10.1007/s10676-004-3422-1}
+    extensions:
+      oe:layers:
+        rung: 2
+        scale: [society]
+        lens: [agency, function]
+        contexts: [machine, human-institution]
+      oe:ecs.origin: {source: 'lab_manager design note of 2026-12-17 on the three-theme model for KoMet
+          (theme model v2), which lists the ideas the model needs and ConceptBase lacks', definitionAuthorship: 'AI
+          draft of 2026-12-17, awaiting review', reviewLabel: 'Drafted with AI assistance, open for review.'}
+  - id: OE-SANDBOX-CONCEPT-oe-interdisciplinary-teleology
+    type: oe:Concept
+    sandboxMeta: {created: '2026-12-17', expiresOn: '2027-12-17', status: active}
+    version: 0.1.0
+    definedInVocabulary: OE-INTERDISCIPLINARY-v1.0.0
+    labels: {en: Teleology}
+    definitions:
+      en: {general: 'Explaining something by what it is for, its goal or function. In living things, apparent
+          purpose can come from selection over many generations: hearts pump because pumping was favoured.
+          That differs from a plan held in a mind. Mixing the two gives mistaken ideas such as that a need
+          makes a trait appear. Wording for students: Explaining things by what they are for, which can
+          be a plan in someone''s mind or the result of long selection.'}
+    relations:
+      skos:related: [OE-CONCEPT-oe-interdisciplinary-agency, OE-CONCEPT-oe-interdisciplinary-selection,
+        OE-SANDBOX-CONCEPT-oe-interdisciplinary-objective-function, OE-SANDBOX-CONCEPT-oe-interdisciplinary-decentralized-causal-reasoning,
+        OE-SANDBOX-CONCEPT-oe-interdisciplinary-anthropomorphism]
+    examples: [Saying a thermostat is for keeping a room warm because someone built it for that., Saying
+        a heart is for pumping because pumping explains why hearts persisted.]
+    nonExamples: [The claim that giraffes grew long necks because they needed to reach leaves. It explains
+        a trait by a need and skips the process of selection.]
+    citations:
+    - {text: 'Allen, C., Bekoff, M., & Lauder, G. (Eds.). (1998). Nature''s Purposes: Analyses of Function
+        and Design in Biology. MIT Press.'}
+    extensions:
+      oe:layers:
+        rung: 5
+        scale: [organism, population]
+        lens: [function, agency]
+        contexts: [any]
+      oe:ecs.origin: {source: 'lab_manager design note of 2026-12-17 on the three-theme model for KoMet
+          (theme model v2), which lists the ideas the model needs and ConceptBase lacks', definitionAuthorship: 'AI
+          draft of 2026-12-17, awaiting review', reviewLabel: 'Drafted with AI assistance, open for review.'}
+  - id: OE-SANDBOX-CONCEPT-oe-interdisciplinary-uncertainty
+    type: oe:Concept
+    sandboxMeta: {created: '2026-12-17', expiresOn: '2027-12-17', status: active}
+    version: 0.1.0
+    definedInVocabulary: OE-INTERDISCIPLINARY-v1.0.0
+    labels: {en: Uncertainty}
+    definitions:
+      en: {general: 'Not knowing for sure what is true or what will happen. It comes from limited evidence,
+          from chance in a system and from incomplete models. It can be described, sometimes reduced, and
+          acted on sensibly. Wording for students: Not knowing for sure and still having to decide.'}
+    relations:
+      skos:related: [OE-SANDBOX-CONCEPT-oe-interdisciplinary-chance-in-a-model, OE-SANDBOX-CONCEPT-oe-interdisciplinary-model,
+        OE-SANDBOX-CONCEPT-oe-interdisciplinary-simulation, OE-SANDBOX-CONCEPT-oe-interdisciplinary-counterfactual-thinking,
+        OE-SANDBOX-CONCEPT-oe-interdisciplinary-wicked-problems, OE-SANDBOX-CONCEPT-oe-interdisciplinary-time-horizon]
+    examples: [A forecast that gives a range for next week's river level., A doctor explaining that a test
+        result may be a false alarm.]
+    nonExamples: [Ignorance of a fact that is easy to look up.]
+    citations:
+    - {text: 'Walker, W. E., Harremoes, P., Rotmans, J., van der Sluijs, J. P., van Asselt, M. B. A., Janssen,
+        P., & Krayer von Krauss, M. P. (2003). Defining uncertainty: A conceptual basis for uncertainty
+        management in model-based decision support. Integrated Assessment, 4(1), 5-17.', doi: 10.1076/iaij.4.1.5.16466}
+    extensions:
+      oe:layers:
+        rung: 5
+        scale: [organism, group]
+        lens: [function]
+        contexts: [any]
+      oe:ecs.origin: {source: 'lab_manager design note of 2026-12-17 on the three-theme model for KoMet
+          (theme model v2), which lists the ideas the model needs and ConceptBase lacks', definitionAuthorship: 'AI
+          draft of 2026-12-17, awaiting review', reviewLabel: 'Drafted with AI assistance, open for review.'}

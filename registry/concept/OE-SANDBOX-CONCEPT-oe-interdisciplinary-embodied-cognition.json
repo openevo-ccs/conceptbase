@@ -1,0 +1,62 @@
+{
+  "citations": [
+    {
+      "doi": "10.3758/bf03196322",
+      "text": "Wilson, M. (2002). Six views of embodied cognition. Psychonomic Bulletin & Review, 9(4), 625-636."
+    }
+  ],
+  "definedInVocabulary": "OE-INTERDISCIPLINARY-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "The view that thinking is shaped by having a body that senses and acts in a surrounding world. Processes inside the head are one part of the picture. It bears on what animals and machines of different kinds can know. Wording for students: Thinking that depends on having a body that moves and senses."
+    }
+  },
+  "examples": [
+    "A person who solves a puzzle more easily by moving the pieces with their hands.",
+    "A robot that learns to balance by walking."
+  ],
+  "extensions": {
+    "oe:ecs.origin": {
+      "definitionAuthorship": "AI draft of 2026-12-17, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "lab_manager design note of 2026-12-17 on the three-theme model for KoMet (theme model v2), which lists the ideas the model needs and ConceptBase lacks"
+    },
+    "oe:layers": {
+      "contexts": [
+        "nervous-system",
+        "machine"
+      ],
+      "lens": [
+        "mechanism",
+        "agency"
+      ],
+      "rung": 4,
+      "scale": [
+        "organism"
+      ]
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-oe-interdisciplinary-embodied-cognition",
+  "labels": {
+    "en": "Embodied Cognition"
+  },
+  "nonExamples": [
+    "A calculation on numbers in which the body of the solver plays no role."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-comparative-cognition",
+      "OE-CONCEPT-oe-interdisciplinary-agency",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-anthropomorphism",
+      "OE-CONCEPT-oe-interdisciplinary-niche-construction",
+      "OE-CONCEPT-oe-interdisciplinary-representation"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2026-12-17",
+    "expiresOn": "2027-12-17",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

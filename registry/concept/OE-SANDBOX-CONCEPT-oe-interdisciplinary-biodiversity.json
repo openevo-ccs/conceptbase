@@ -1,0 +1,61 @@
+{
+  "citations": [
+    {
+      "text": "Convention on Biological Diversity (1992). Article 2, Use of terms. United Nations."
+    }
+  ],
+  "definedInVocabulary": "OE-INTERDISCIPLINARY-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "The variety of life at three levels: genes within species, species within ecosystems and ecosystems across regions. It supports food, medicine and stable ecosystems. It shrinks when habitats are lost. Wording for students: How many different kinds of living things there are, from genes to forests."
+    }
+  },
+  "examples": [
+    "Hundreds of beetle species living in one old woodland.",
+    "Many local varieties of one crop grown in neighbouring valleys."
+  ],
+  "extensions": {
+    "oe:ecs.origin": {
+      "definitionAuthorship": "AI draft of 2026-12-17, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "lab_manager design note of 2026-12-17 on the three-theme model for KoMet (theme model v2), which lists the ideas the model needs and ConceptBase lacks"
+    },
+    "oe:layers": {
+      "contexts": [
+        "any"
+      ],
+      "lens": [
+        "function",
+        "phylogeny"
+      ],
+      "rung": 3,
+      "scale": [
+        "population",
+        "society"
+      ]
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-oe-interdisciplinary-biodiversity",
+  "labels": {
+    "en": "Biodiversity"
+  },
+  "nonExamples": [
+    "The number of animals of one species. A huge herd of one species counts as high abundance with low diversity."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-CONCEPT-bio-core-extinction",
+      "OE-CONCEPT-oe-interdisciplinary-variation",
+      "OE-CONCEPT-oe-interdisciplinary-niche-construction",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-resilience",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-animal-welfare"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2026-12-17",
+    "expiresOn": "2027-12-17",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}
