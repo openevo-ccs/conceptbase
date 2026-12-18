@@ -2473,7 +2473,7 @@ concepts:
           how things look from where someone else stands.'}
     relations:
       skos:related: [OE-SANDBOX-CONCEPT-oe-interdisciplinary-theory-of-mind, OE-SANDBOX-CONCEPT-oe-interdisciplinary-empathy,
-        OE-SANDBOX-CONCEPT-oe-interdisciplinary-common-ground, OE-SANDBOX-CONCEPT-oe-interdisciplinary-anthropomorphism]
+        OE-SANDBOX-CONCEPT-oe-interdisciplinary-common-ground, OE-SANDBOX-CONCEPT-oe-interdisciplinary-anthropomorphism, OE-SANDBOX-CONCEPT-oe-interdisciplinary-self-as-context]
     examples: [A child who hides a toy and then predicts where a friend who did not see it will look., A
         planner asking how a new bus timetable looks to a night-shift worker.]
     nonExamples: ['Agreeing with someone. Taking a perspective means working out how things look to them,
@@ -2943,7 +2943,7 @@ concepts:
     relations:
       skos:related: [OE-SANDBOX-CONCEPT-oe-interdisciplinary-polycentric-governance, OE-CONCEPT-oe-interdisciplinary-institutions,
         OE-SANDBOX-CONCEPT-oe-interdisciplinary-collective-decision-making, OE-SANDBOX-CONCEPT-oe-interdisciplinary-aggregation-rule,
-        OE-SANDBOX-CONCEPT-oe-interdisciplinary-fairness]
+        OE-SANDBOX-CONCEPT-oe-interdisciplinary-fairness, OE-SANDBOX-CONCEPT-oe-interdisciplinary-group-agency]
     examples: [A town council that lets pupils vote on how the school yard is redesigned., Villagers who
         help write the rules for sharing a well.]
     nonExamples: [A survey whose answers are never used.]
@@ -3061,7 +3061,7 @@ concepts:
     relations:
       skos:related: [OE-CONCEPT-oe-interdisciplinary-cooperation, OE-CONCEPT-oe-interdisciplinary-institutions,
         OE-SANDBOX-CONCEPT-oe-interdisciplinary-honest-signal, OE-SANDBOX-CONCEPT-oe-interdisciplinary-algorithm-aversion,
-        OE-SANDBOX-CONCEPT-oe-interdisciplinary-prosociality, OE-CONCEPT-oe-interdisciplinary-norms]
+        OE-SANDBOX-CONCEPT-oe-interdisciplinary-prosociality, OE-CONCEPT-oe-interdisciplinary-norms, OE-SANDBOX-CONCEPT-oe-interdisciplinary-group-agency]
     examples: [Passengers relying on a pilot., A user who checks an AI answer against a second source before
         relying on it.]
     nonExamples: [Certainty. Trusting means acting under doubt.]
@@ -3149,7 +3149,7 @@ concepts:
     relations:
       skos:related: [OE-SANDBOX-CONCEPT-oe-interdisciplinary-irreversibility, OE-SANDBOX-CONCEPT-oe-interdisciplinary-ai-development-race,
         OE-CONCEPT-oe-interdisciplinary-institutions, OE-SANDBOX-CONCEPT-oe-interdisciplinary-objective-function,
-        OE-SANDBOX-CONCEPT-oe-interdisciplinary-intergenerational-responsibility, OE-CONCEPT-oe-interdisciplinary-niche-construction]
+        OE-SANDBOX-CONCEPT-oe-interdisciplinary-intergenerational-responsibility, OE-CONCEPT-oe-interdisciplinary-niche-construction, OE-SANDBOX-CONCEPT-oe-interdisciplinary-group-agency]
     examples: [A road network laid out around cars that shapes how a city can develop for a century., A
         training goal copied into many products that all inherit it.]
     nonExamples: [A rule that is reviewed and revised on a schedule.]
@@ -3178,7 +3178,7 @@ concepts:
     relations:
       skos:related: [OE-CONCEPT-oe-interdisciplinary-agency, OE-SANDBOX-CONCEPT-oe-interdisciplinary-objective-function,
         OE-CONCEPT-oe-interdisciplinary-institutions, OE-SANDBOX-CONCEPT-oe-interdisciplinary-ai-development-race,
-        OE-SANDBOX-CONCEPT-oe-interdisciplinary-fairness]
+        OE-SANDBOX-CONCEPT-oe-interdisciplinary-fairness, OE-SANDBOX-CONCEPT-oe-interdisciplinary-group-agency]
     examples: [A self-driving car crash in which no single person chose the manoeuvre.]
     nonExamples: [A fault caused by a user who ignored clear instructions. The responsible party is plain
         there.]
@@ -3209,7 +3209,7 @@ concepts:
     relations:
       skos:related: [OE-CONCEPT-oe-interdisciplinary-agency, OE-CONCEPT-oe-interdisciplinary-selection,
         OE-SANDBOX-CONCEPT-oe-interdisciplinary-objective-function, OE-SANDBOX-CONCEPT-oe-interdisciplinary-decentralized-causal-reasoning,
-        OE-SANDBOX-CONCEPT-oe-interdisciplinary-anthropomorphism]
+        OE-SANDBOX-CONCEPT-oe-interdisciplinary-anthropomorphism, OE-SANDBOX-CONCEPT-oe-interdisciplinary-group-agency]
     examples: [Saying a thermostat is for keeping a room warm because someone built it for that., Saying
         a heart is for pumping because pumping explains why hearts persisted.]
     nonExamples: [The claim that giraffes grew long necks because they needed to reach leaves. It explains
