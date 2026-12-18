@@ -3283,6 +3283,11 @@ concepts:
       - OE-SANDBOX-CONCEPT-oe-interdisciplinary-collective-action
       - OE-SANDBOX-CONCEPT-oe-interdisciplinary-level-of-organization
       - OE-SANDBOX-CONCEPT-oe-interdisciplinary-common-ground
+      - OE-SANDBOX-CONCEPT-oe-interdisciplinary-voice-and-participation
+      - OE-SANDBOX-CONCEPT-oe-interdisciplinary-trust
+      - OE-SANDBOX-CONCEPT-oe-interdisciplinary-value-lock-in
+      - OE-SANDBOX-CONCEPT-oe-interdisciplinary-responsibility-gap
+      - OE-SANDBOX-CONCEPT-oe-interdisciplinary-teleology
     examples:
     - A honeybee swarm that picks one nest site and flies there together.
     - A team that agrees a plan, shares the work and carries it out.
@@ -3336,6 +3341,7 @@ concepts:
       - OE-SANDBOX-CONCEPT-oe-interdisciplinary-metacognitive-regulation
       - OE-SANDBOX-CONCEPT-oe-interdisciplinary-cognitive-defusion
       - OE-SANDBOX-CONCEPT-oe-interdisciplinary-decentering
+      - OE-SANDBOX-CONCEPT-oe-interdisciplinary-perspective-taking
     examples:
     - Saying, I am having the thought that I will fail, and not, I will fail.
     - Looking at one's own anger as something moving through, without acting on it at once.

@@ -31,7 +31,7 @@ Sources are the references the page itself lists (Bernstein and colleagues 2015;
 
 ## Relations
 
-All new links are `skos:related`. Every target exists as a registry file. `group-agency` links to `agency`, `collective-intelligence`, `decentralized-self`, `decentralized-causal-reasoning`, `collective-decision-making`, `collective-action`, `level-of-organization` and `common-ground`. The three self-perspective concepts link to each other, to `psychological-flexibility`, to `metacognition` and, where fitting, to `metacognitive-regulation`, `agency` and `decentralized-self`.
+All new links are `skos:related`. Every target exists as a registry file. `group-agency` links to `agency`, `collective-intelligence`, `decentralized-self`, `decentralized-causal-reasoning`, `collective-decision-making`, `collective-action`, `level-of-organization`, `common-ground` and, from the KoMet theme-model session's RFC-0037, `voice-and-participation`, `trust`, `value-lock-in`, `responsibility-gap` and `teleology`. `self-as-context` also links to `perspective-taking`. The KoMet session agreed these six links on 2026-12-18 and will add the reverse links on its entries after this RFC is merged. The three self-perspective concepts link to each other, to `psychological-flexibility`, to `metacognition` and, where fitting, to `metacognitive-regulation`, `agency` and `decentralized-self`.
 
 ## Standards justification
 
