@@ -1,0 +1,63 @@
+{
+  "citations": [
+    {
+      "text": "Hayes, S. C., Hofmann, S. G., & Ciarrochi, J. (2020). A process-based approach to psychological diagnosis and treatment: The conceptual and treatment utility of an extended evolutionary meta model. Clinical Psychology Review, 82, 101908."
+    },
+    {
+      "text": "Godbee, M., & Kangas, M. (2020). The relationship between flexible perspective taking and emotional well-being: A systematic review of the self-as-context component of acceptance and commitment therapy. Behavior Therapy, 51(6), 917-932."
+    }
+  ],
+  "definedInVocabulary": "OE-INTERDISCIPLINARY-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "Stepping back from a thought so that it has less hold on what one does, by seeing it as a thought and not as a fact or an order. It helps a person keep acting on what they value while difficult thoughts and feelings are present. It is a core process of psychological flexibility. Wording for students: Letting a thought be just a thought."
+    }
+  },
+  "examples": [
+    "Naming a worry as a worry and carrying on with the task.",
+    "Repeating a negative word until it becomes only a sound."
+  ],
+  "extensions": {
+    "oe:ecs.origin": {
+      "definitionAuthorship": "AI draft of 2026-12-18, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "TeachingBase page The Decentralized Self (author draft), and the lab_manager design note of 2026-12-16 on missing concepts and a layered model for the Ostrom, bees and brains space (section on the Decentralized Self)"
+    },
+    "oe:layers": {
+      "contexts": [
+        "human-institution"
+      ],
+      "lens": [
+        "mechanism",
+        "subjective_experience"
+      ],
+      "rung": 5,
+      "scale": [
+        "organism"
+      ]
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-oe-interdisciplinary-cognitive-defusion",
+  "labels": {
+    "en": "Cognitive Defusion"
+  },
+  "nonExamples": [
+    "Arguing with the thought until it is proved wrong.",
+    "Distracting oneself so as not to feel it."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-psychological-flexibility",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-self-as-context",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-decentering",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-metacognitive-regulation"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2026-12-18",
+    "expiresOn": "2027-12-18",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

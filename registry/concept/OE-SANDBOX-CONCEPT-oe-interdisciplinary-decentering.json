@@ -1,0 +1,67 @@
+{
+  "citations": [
+    {
+      "doi": "10.1177/1745691615594577",
+      "text": "Bernstein, A., Hadash, Y., Lichtash, Y., Tanay, G., Shepherd, K., & Fresco, D. M. (2015). Decentering and Related Constructs: A Critical Review and Metacognitive Processes Model. Perspectives on Psychological Science, 10(5), 599-617."
+    },
+    {
+      "text": "McNamara, P. (2022). The Cognitive Neuroscience of Religious Experience: Decentering and the Self. Cambridge University Press."
+    }
+  ],
+  "definedInVocabulary": "OE-INTERDISCIPLINARY-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "The ability to observe thoughts and feelings as passing events in the mind, and not as the self or as accurate pictures of reality. In the Decentralized Self account it also names a path: from seeing oneself as an agent, to grappling with the self as a decentralized system, and back to a re-integrated agent view within a wider setting of social bonds or meaning. Wording for students: Stepping back to watch your own thinking, and then stepping back in."
+    }
+  },
+  "examples": [
+    "Noticing that a feeling of dread is a feeling and that it will change.",
+    "Seeing one's own choice as shaped by many small influences, and still making it."
+  ],
+  "extensions": {
+    "oe:ecs.origin": {
+      "definitionAuthorship": "AI draft of 2026-12-18, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "TeachingBase page The Decentralized Self (author draft), and the lab_manager design note of 2026-12-16 on missing concepts and a layered model for the Ostrom, bees and brains space (section on the Decentralized Self)"
+    },
+    "oe:layers": {
+      "contexts": [
+        "human-institution"
+      ],
+      "lens": [
+        "mechanism",
+        "ontogeny",
+        "subjective_experience"
+      ],
+      "rung": 3,
+      "scale": [
+        "organism"
+      ]
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-oe-interdisciplinary-decentering",
+  "labels": {
+    "en": "Decentering"
+  },
+  "nonExamples": [
+    "Detachment in which a person stops caring or acting.",
+    "Losing the sense of being someone who can act."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-decentralized-self",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-psychological-flexibility",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-self-as-context",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-cognitive-defusion",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-metacognition",
+      "OE-CONCEPT-oe-interdisciplinary-agency"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2026-12-18",
+    "expiresOn": "2027-12-18",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

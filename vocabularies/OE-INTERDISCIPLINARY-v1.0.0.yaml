@@ -3256,3 +3256,220 @@ concepts:
       oe:ecs.origin: {source: 'lab_manager design note of 2026-12-17 on the three-theme model for KoMet
           (theme model v2), which lists the ideas the model needs and ConceptBase lacks', definitionAuthorship: 'AI
           draft of 2026-12-17, awaiting review', reviewLabel: 'Drafted with AI assistance, open for review.'}
+  - id: OE-SANDBOX-CONCEPT-oe-interdisciplinary-group-agency
+    type: oe:Concept
+    sandboxMeta:
+      created: '2026-12-18'
+      expiresOn: '2027-12-18'
+      status: active
+    version: 0.1.0
+    definedInVocabulary: OE-INTERDISCIPLINARY-v1.0.0
+    labels:
+      en: Group Agency
+    definitions:
+      en:
+        general: 'The degree to which a group acts as one agent, with goals and a course of action of its
+          own that the members carry out. A group is agent-like to the extent that members'' goals, behaviors
+          and outcomes line up (alignment), that what members know is combined into one view (pooling) and
+          that the group settles on one course and acts on it (commitment). Wording for students: How far
+          a group acts like one actor with one plan.'
+    relations:
+      skos:related:
+      - OE-CONCEPT-oe-interdisciplinary-agency
+      - OE-CONCEPT-oe-interdisciplinary-collective-intelligence
+      - OE-SANDBOX-CONCEPT-oe-interdisciplinary-decentralized-self
+      - OE-SANDBOX-CONCEPT-oe-interdisciplinary-decentralized-causal-reasoning
+      - OE-SANDBOX-CONCEPT-oe-interdisciplinary-collective-decision-making
+      - OE-SANDBOX-CONCEPT-oe-interdisciplinary-collective-action
+      - OE-SANDBOX-CONCEPT-oe-interdisciplinary-level-of-organization
+      - OE-SANDBOX-CONCEPT-oe-interdisciplinary-common-ground
+    examples:
+    - A honeybee swarm that picks one nest site and flies there together.
+    - A team that agrees a plan, shares the work and carries it out.
+    - A brain that settles on one action out of many possible ones.
+    nonExamples:
+    - A crowd that happens to be in the same place with no shared aim or plan.
+    - A group whose members each pursue different aims, so that no single course of action comes from the
+      group.
+    citations:
+    - text: 'List, C., & Pettit, P. (2011). Group Agency: The Possibility, Design, and Status of Corporate
+        Agents. Oxford University Press.'
+    extensions:
+      oe:layers:
+        rung: 3
+        scale:
+        - group
+        - society
+        lens:
+        - function
+        - agency
+        contexts:
+        - any
+      oe:ecs.origin:
+        source: TeachingBase page The Decentralized Self (author draft), and the lab_manager design note
+          of 2026-12-16 on missing concepts and a layered model for the Ostrom, bees and brains space (section
+          on the Decentralized Self)
+        definitionAuthorship: AI draft of 2026-12-18, awaiting review
+        reviewLabel: Drafted with AI assistance, open for review.
+  - id: OE-SANDBOX-CONCEPT-oe-interdisciplinary-self-as-context
+    type: oe:Concept
+    sandboxMeta:
+      created: '2026-12-18'
+      expiresOn: '2027-12-18'
+      status: active
+    version: 0.1.0
+    definedInVocabulary: OE-INTERDISCIPLINARY-v1.0.0
+    labels:
+      en: Self-as-Context
+    definitions:
+      en:
+        general: 'Seeing oneself as the place in which thoughts, feelings and sensations happen, and not
+          as the content of any one of them. The view lets a person notice a thought without being run by
+          it, and take different perspectives on oneself. It is a core process of acceptance and commitment
+          therapy and a component of psychological flexibility. Wording for students: Noticing that you
+          are the one who has the thought, and not the thought itself.'
+    relations:
+      skos:related:
+      - OE-SANDBOX-CONCEPT-oe-interdisciplinary-psychological-flexibility
+      - OE-SANDBOX-CONCEPT-oe-interdisciplinary-decentralized-self
+      - OE-SANDBOX-CONCEPT-oe-interdisciplinary-metacognition
+      - OE-SANDBOX-CONCEPT-oe-interdisciplinary-metacognitive-regulation
+      - OE-SANDBOX-CONCEPT-oe-interdisciplinary-cognitive-defusion
+      - OE-SANDBOX-CONCEPT-oe-interdisciplinary-decentering
+    examples:
+    - Saying, I am having the thought that I will fail, and not, I will fail.
+    - Looking at one's own anger as something moving through, without acting on it at once.
+    nonExamples:
+    - Suppressing a thought so that it is never noticed.
+    - Believing that one has no self. The view keeps the person who notices.
+    citations:
+    - text: 'Godbee, M., & Kangas, M. (2020). The relationship between flexible perspective taking and emotional
+        well-being: A systematic review of the self-as-context component of acceptance and commitment therapy.
+        Behavior Therapy, 51(6), 917-932.'
+    - text: McHugh, L. (2015). A contextual behavioural science approach to the self and perspective taking.
+        Current Opinion in Psychology, 2, 6-10.
+    - text: 'Hayes, S. C., Hofmann, S. G., & Ciarrochi, J. (2020). A process-based approach to psychological
+        diagnosis and treatment: The conceptual and treatment utility of an extended evolutionary meta model.
+        Clinical Psychology Review, 82, 101908.'
+    extensions:
+      oe:layers:
+        rung: 5
+        scale:
+        - organism
+        lens:
+        - subjective_experience
+        - agency
+        contexts:
+        - human-institution
+      oe:ecs.origin:
+        source: TeachingBase page The Decentralized Self (author draft), and the lab_manager design note
+          of 2026-12-16 on missing concepts and a layered model for the Ostrom, bees and brains space (section
+          on the Decentralized Self)
+        definitionAuthorship: AI draft of 2026-12-18, awaiting review
+        reviewLabel: Drafted with AI assistance, open for review.
+  - id: OE-SANDBOX-CONCEPT-oe-interdisciplinary-cognitive-defusion
+    type: oe:Concept
+    sandboxMeta:
+      created: '2026-12-18'
+      expiresOn: '2027-12-18'
+      status: active
+    version: 0.1.0
+    definedInVocabulary: OE-INTERDISCIPLINARY-v1.0.0
+    labels:
+      en: Cognitive Defusion
+    definitions:
+      en:
+        general: 'Stepping back from a thought so that it has less hold on what one does, by seeing it as
+          a thought and not as a fact or an order. It helps a person keep acting on what they value while
+          difficult thoughts and feelings are present. It is a core process of psychological flexibility.
+          Wording for students: Letting a thought be just a thought.'
+    relations:
+      skos:related:
+      - OE-SANDBOX-CONCEPT-oe-interdisciplinary-psychological-flexibility
+      - OE-SANDBOX-CONCEPT-oe-interdisciplinary-self-as-context
+      - OE-SANDBOX-CONCEPT-oe-interdisciplinary-decentering
+      - OE-SANDBOX-CONCEPT-oe-interdisciplinary-metacognitive-regulation
+    examples:
+    - Naming a worry as a worry and carrying on with the task.
+    - Repeating a negative word until it becomes only a sound.
+    nonExamples:
+    - Arguing with the thought until it is proved wrong.
+    - Distracting oneself so as not to feel it.
+    citations:
+    - text: 'Hayes, S. C., Hofmann, S. G., & Ciarrochi, J. (2020). A process-based approach to psychological
+        diagnosis and treatment: The conceptual and treatment utility of an extended evolutionary meta model.
+        Clinical Psychology Review, 82, 101908.'
+    - text: 'Godbee, M., & Kangas, M. (2020). The relationship between flexible perspective taking and emotional
+        well-being: A systematic review of the self-as-context component of acceptance and commitment therapy.
+        Behavior Therapy, 51(6), 917-932.'
+    extensions:
+      oe:layers:
+        rung: 5
+        scale:
+        - organism
+        lens:
+        - mechanism
+        - subjective_experience
+        contexts:
+        - human-institution
+      oe:ecs.origin:
+        source: TeachingBase page The Decentralized Self (author draft), and the lab_manager design note
+          of 2026-12-16 on missing concepts and a layered model for the Ostrom, bees and brains space (section
+          on the Decentralized Self)
+        definitionAuthorship: AI draft of 2026-12-18, awaiting review
+        reviewLabel: Drafted with AI assistance, open for review.
+  - id: OE-SANDBOX-CONCEPT-oe-interdisciplinary-decentering
+    type: oe:Concept
+    sandboxMeta:
+      created: '2026-12-18'
+      expiresOn: '2027-12-18'
+      status: active
+    version: 0.1.0
+    definedInVocabulary: OE-INTERDISCIPLINARY-v1.0.0
+    labels:
+      en: Decentering
+    definitions:
+      en:
+        general: 'The ability to observe thoughts and feelings as passing events in the mind, and not as
+          the self or as accurate pictures of reality. In the Decentralized Self account it also names a
+          path: from seeing oneself as an agent, to grappling with the self as a decentralized system, and
+          back to a re-integrated agent view within a wider setting of social bonds or meaning. Wording
+          for students: Stepping back to watch your own thinking, and then stepping back in.'
+    relations:
+      skos:related:
+      - OE-SANDBOX-CONCEPT-oe-interdisciplinary-decentralized-self
+      - OE-SANDBOX-CONCEPT-oe-interdisciplinary-psychological-flexibility
+      - OE-SANDBOX-CONCEPT-oe-interdisciplinary-self-as-context
+      - OE-SANDBOX-CONCEPT-oe-interdisciplinary-cognitive-defusion
+      - OE-SANDBOX-CONCEPT-oe-interdisciplinary-metacognition
+      - OE-CONCEPT-oe-interdisciplinary-agency
+    examples:
+    - Noticing that a feeling of dread is a feeling and that it will change.
+    - Seeing one's own choice as shaped by many small influences, and still making it.
+    nonExamples:
+    - Detachment in which a person stops caring or acting.
+    - Losing the sense of being someone who can act.
+    citations:
+    - text: 'Bernstein, A., Hadash, Y., Lichtash, Y., Tanay, G., Shepherd, K., & Fresco, D. M. (2015). Decentering
+        and Related Constructs: A Critical Review and Metacognitive Processes Model. Perspectives on Psychological
+        Science, 10(5), 599-617.'
+      doi: 10.1177/1745691615594577
+    - text: 'McNamara, P. (2022). The Cognitive Neuroscience of Religious Experience: Decentering and the
+        Self. Cambridge University Press.'
+    extensions:
+      oe:layers:
+        rung: 3
+        scale:
+        - organism
+        lens:
+        - mechanism
+        - ontogeny
+        - subjective_experience
+        contexts:
+        - human-institution
+      oe:ecs.origin:
+        source: TeachingBase page The Decentralized Self (author draft), and the lab_manager design note
+          of 2026-12-16 on missing concepts and a layered model for the Ostrom, bees and brains space (section
+          on the Decentralized Self)
+        definitionAuthorship: AI draft of 2026-12-18, awaiting review
+        reviewLabel: Drafted with AI assistance, open for review.
