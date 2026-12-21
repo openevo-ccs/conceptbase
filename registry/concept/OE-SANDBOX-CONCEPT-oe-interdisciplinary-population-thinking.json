@@ -1,0 +1,66 @@
+{
+  "citations": [
+    {
+      "doi": "10.1002/tea.3660270907",
+      "text": "Greene, E. D. (1990). The logic of university students' misunderstanding of natural selection. Journal of Research in Science Teaching, 27(9), 875-885."
+    },
+    {
+      "doi": "10.21601/ijese/12223",
+      "text": "Perez, G., Gomez Galindo, A., & Gonzalez Galli, L. (2022). Metacognitive regulation of essentialism in the teaching of evolution. International Journal of Education in Mathematics, Science and Technology."
+    }
+  ],
+  "definedInVocabulary": "OE-INTERDISCIPLINARY-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "Treating a group as a spread of different members, and explaining change in the group as a shift in that spread. The opposite habit describes the group by one typical member and treats differences as noise. Wording for students: Seeing a group as many different individuals, and change as the mix shifting."
+    }
+  },
+  "examples": [
+    "Finches whose beaks differ in size, where a drought shifts the mix toward bigger beaks.",
+    "A class whose members differ in how closely they follow a rule, so that the rule is judged against the whole range.",
+    "Scouts in a swarm that differ in what they report, so that the swarm's choice comes from the mix."
+  ],
+  "extensions": {
+    "oe:ecs.origin": {
+      "definitionAuthorship": "AI draft of 2026-12-16, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "lab_manager design notes of 2026-12-16 on missing concepts and a layered model for the Ostrom, bees and brains space, and the Human Ecology Review 2027 draft on collective intelligence and social-ecological dilemmas"
+    },
+    "oe:layers": {
+      "contexts": [
+        "any"
+      ],
+      "lens": [
+        "mechanism",
+        "phylogeny"
+      ],
+      "rung": 3,
+      "scale": [
+        "population"
+      ]
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-oe-interdisciplinary-population-thinking",
+  "labels": {
+    "en": "Population Thinking"
+  },
+  "nonExamples": [
+    "Describing a species by one ideal type and ignoring the differences. This is the typological habit.",
+    "Calculating an average or a spread from data. That is a statistical skill. Population thinking is the habit of seeing a group this way before calculating anything."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-CONCEPT-oe-interdisciplinary-variation",
+      "OE-CONCEPT-bio-core-natural-selection",
+      "OE-CONCEPT-bio-core-population",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-decentralized-causal-reasoning"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2026-12-16",
+    "expiresOn": "2027-12-16",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

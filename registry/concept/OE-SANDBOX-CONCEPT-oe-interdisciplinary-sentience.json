@@ -1,0 +1,59 @@
+{
+  "citations": [
+    {
+      "text": "Broom, D. M. (2014). Sentience and Animal Welfare. CABI."
+    }
+  ],
+  "definedInVocabulary": "OE-INTERDISCIPLINARY-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "The capacity to have experiences that feel like something, such as pain, pleasure or fear. Evidence comes from behaviour, body and brain. Nobody can feel another's experience directly, so judgments are made with care and with doubt. Wording for students: Being able to feel things, such as pain or comfort."
+    }
+  },
+  "examples": [
+    "Mammals and birds showing pain behaviour, stress hormones and brain activity that match ours."
+  ],
+  "extensions": {
+    "oe:ecs.origin": {
+      "definitionAuthorship": "AI draft of 2026-12-17, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "lab_manager design note of 2026-12-17 on the three-theme model for KoMet (theme model v2), which lists the ideas the model needs and ConceptBase lacks"
+    },
+    "oe:layers": {
+      "contexts": [
+        "nervous-system"
+      ],
+      "lens": [
+        "subjective_experience",
+        "mechanism",
+        "phylogeny"
+      ],
+      "rung": 4,
+      "scale": [
+        "organism"
+      ]
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-oe-interdisciplinary-sentience",
+  "labels": {
+    "en": "Sentience"
+  },
+  "nonExamples": [
+    "A chatbot writing 'I feel sad'. Words about feelings are weak evidence of feeling, because a system can produce them without any."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-animal-welfare",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-moral-circle",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-comparative-cognition",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-anthropomorphism"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2026-12-17",
+    "expiresOn": "2027-12-17",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

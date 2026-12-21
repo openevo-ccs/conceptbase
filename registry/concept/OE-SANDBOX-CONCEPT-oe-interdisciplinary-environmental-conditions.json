@@ -1,4 +1,9 @@
 {
+  "aliases": {
+    "en": [
+      "Conditions that foster and hinder"
+    ]
+  },
   "citations": [
     {
       "doi": "10.48550/arXiv.2612.04545",
@@ -8,18 +13,19 @@
   "definedInVocabulary": "OE-INTERDISCIPLINARY-v1.0.0",
   "definitions": {
     "en": {
-      "general": "Everything outside a variant that affects how far it lasts or spreads: the physical surroundings, other variants, and people's decisions. The conditions include what others are doing, so a group can make its own conditions. Four questions open up any case. Which variants are compared? Which conditions favour or hinder each of them? Who or what shapes those conditions: many separate choices that nobody coordinates, someone acting on purpose, or both? Do the variants change the conditions in return? The word selection is used only after these questions have been answered, and only where there is variation, a link between a property of the variants and how far they spread, and something passed on. Wording for students: what helps something spread, and what holds it back.\n"
+      "general": "What surrounds a variant, including what others do, that makes it more or less likely to last or spread. The conditions can come from someone deciding, from many small events that nobody coordinates, or from both. The variants can also change the conditions in return. Wording for students: what makes it easier or harder for something to spread.\n"
     }
   },
   "examples": [
-    "A dog breed in which a breeder keeps the puppies with the wanted traits (someone acting on purpose), while ordinary life decides which puppies thrive (many separate choices).",
-    "A teaching method that spreads because teachers copy colleagues and a ministry lists it in the syllabus (both together), and that then becomes the default that new teachers meet (the variant changes the conditions)."
+    "A dog breed in which a breeder keeps the puppies with the wanted traits (someone decided) while ordinary life decides which puppies thrive (many small events).",
+    "A teaching method that spreads partly because teachers copy colleagues (many small events) and partly because a ministry lists it in the syllabus (someone decided).",
+    "A village pond where the fish stock, the neighbours' fishing habits and the village rules all affect whether a restrained way of fishing lasts."
   ],
   "extensions": {
     "oe:ecs.origin": {
-      "definitionAuthorship": "AI draft of 2026-12-10, awaiting review",
+      "definitionAuthorship": "AI draft of 2026-12-10, revised 2026-12-15, awaiting review",
       "reviewLabel": "Drafted with AI assistance, open for review.",
-      "source": "lab_manager design note of 2026-12-07 on the AI and commons extension of the ECS unit (Krier 2026 is the case that prompted it)"
+      "source": "lab_manager design notes of 2026-12-07 to 2026-12-15 on the AI and commons extension of the ECS unit. The wording follows the unit's guiding question (conditions and behaviours that foster and hinder) and the \"someone decided, many small events, or both\" framing of the OpenEvo learning core. Krier (2026) is the paper that prompted the work."
     }
   },
   "id": "OE-SANDBOX-CONCEPT-oe-interdisciplinary-environmental-conditions",
@@ -27,7 +33,8 @@
     "en": "Environmental Conditions"
   },
   "nonExamples": [
-    "The makeup of a variant taken by itself, such as its genes or its design. Conditions are what lies outside it."
+    "The makeup of a variant taken by itself, such as its genes or its design. Conditions are what lies outside it.",
+    "A difference in spread that comes only from chance, when nothing about the variants or their surroundings makes one more likely than another."
   ],
   "relations": {
     "skos:related": [
@@ -47,5 +54,5 @@
     "status": "active"
   },
   "type": "oe:Concept",
-  "version": "0.1.0"
+  "version": "0.1.1"
 }

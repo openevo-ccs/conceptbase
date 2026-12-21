@@ -1,0 +1,60 @@
+{
+  "citations": [
+    {
+      "text": "Rawls, J. (1971). A Theory of Justice (section 44, justice between generations). Harvard University Press."
+    }
+  ],
+  "definedInVocabulary": "OE-INTERDISCIPLINARY-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "The idea that people living now owe something to people who will live later, such as a livable climate, working institutions and stored knowledge. Open questions are how much is owed, in what form and how to weigh the interests of people who cannot take part in today's decisions. Wording for students: What we owe to people who are not born yet."
+    }
+  },
+  "examples": [
+    "A community that keeps seed stocks for planting seasons long after its present members are gone.",
+    "A law that limits how much of a shared forest can be cut so that later cohorts still find trees."
+  ],
+  "extensions": {
+    "oe:ecs.origin": {
+      "definitionAuthorship": "AI draft of 2026-12-17, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "lab_manager design note of 2026-12-17 on the three-theme model for KoMet (theme model v2), which lists the ideas the model needs and ConceptBase lacks"
+    },
+    "oe:layers": {
+      "contexts": [
+        "human-institution"
+      ],
+      "lens": [
+        "function",
+        "culture"
+      ],
+      "rung": 4,
+      "scale": [
+        "society"
+      ]
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-oe-interdisciplinary-intergenerational-responsibility",
+  "labels": {
+    "en": "Intergenerational Responsibility"
+  },
+  "nonExamples": [
+    "Saving money for a holiday next summer. That is planning for oneself and creates no duty to anyone else."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-moral-circle",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-time-horizon",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-irreversibility",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-fairness",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-tragedy-of-the-commons"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2026-12-17",
+    "expiresOn": "2027-12-17",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

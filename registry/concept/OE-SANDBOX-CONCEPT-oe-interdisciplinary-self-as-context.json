@@ -1,0 +1,69 @@
+{
+  "citations": [
+    {
+      "text": "Godbee, M., & Kangas, M. (2020). The relationship between flexible perspective taking and emotional well-being: A systematic review of the self-as-context component of acceptance and commitment therapy. Behavior Therapy, 51(6), 917-932."
+    },
+    {
+      "text": "McHugh, L. (2015). A contextual behavioural science approach to the self and perspective taking. Current Opinion in Psychology, 2, 6-10."
+    },
+    {
+      "text": "Hayes, S. C., Hofmann, S. G., & Ciarrochi, J. (2020). A process-based approach to psychological diagnosis and treatment: The conceptual and treatment utility of an extended evolutionary meta model. Clinical Psychology Review, 82, 101908."
+    }
+  ],
+  "definedInVocabulary": "OE-INTERDISCIPLINARY-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "Seeing oneself as the place in which thoughts, feelings and sensations happen, and not as the content of any one of them. The view lets a person notice a thought without being run by it, and take different perspectives on oneself. It is a core process of acceptance and commitment therapy and a component of psychological flexibility. Wording for students: Noticing that you are the one who has the thought, and not the thought itself."
+    }
+  },
+  "examples": [
+    "Saying, I am having the thought that I will fail, and not, I will fail.",
+    "Looking at one's own anger as something moving through, without acting on it at once."
+  ],
+  "extensions": {
+    "oe:ecs.origin": {
+      "definitionAuthorship": "AI draft of 2026-12-18, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "TeachingBase page The Decentralized Self (author draft), and the lab_manager design note of 2026-12-16 on missing concepts and a layered model for the Ostrom, bees and brains space (section on the Decentralized Self)"
+    },
+    "oe:layers": {
+      "contexts": [
+        "human-institution"
+      ],
+      "lens": [
+        "subjective_experience",
+        "agency"
+      ],
+      "rung": 5,
+      "scale": [
+        "organism"
+      ]
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-oe-interdisciplinary-self-as-context",
+  "labels": {
+    "en": "Self-as-Context"
+  },
+  "nonExamples": [
+    "Suppressing a thought so that it is never noticed.",
+    "Believing that one has no self. The view keeps the person who notices."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-psychological-flexibility",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-decentralized-self",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-metacognition",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-metacognitive-regulation",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-cognitive-defusion",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-decentering",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-perspective-taking"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2026-12-18",
+    "expiresOn": "2027-12-18",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

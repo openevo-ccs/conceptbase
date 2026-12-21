@@ -1,0 +1,55 @@
+{
+  "definedInVocabulary": "OE-INTERDISCIPLINARY-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "A change that cannot be undone on any time scale that matters to the people affected, such as an extinction or the loss of a language. Irreversible changes call for more caution than reversible ones, because mistakes cannot be corrected afterwards. Wording for students: A change we cannot take back."
+    }
+  },
+  "examples": [
+    "A species that dies out.",
+    "A glacier that melts and does not regrow within centuries."
+  ],
+  "extensions": {
+    "oe:ecs.origin": {
+      "definitionAuthorship": "AI draft of 2026-12-17, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "lab_manager design note of 2026-12-17 on the three-theme model for KoMet (theme model v2), which lists the ideas the model needs and ConceptBase lacks"
+    },
+    "oe:layers": {
+      "contexts": [
+        "any"
+      ],
+      "lens": [
+        "function"
+      ],
+      "rung": 3,
+      "scale": [
+        "population",
+        "society"
+      ]
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-oe-interdisciplinary-irreversibility",
+  "labels": {
+    "en": "Irreversibility"
+  },
+  "nonExamples": [
+    "A bad exam result that can be retaken."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-CONCEPT-bio-core-extinction",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-tipping-point",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-non-linear-change",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-time-horizon",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-resilience"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2026-12-17",
+    "expiresOn": "2027-12-17",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

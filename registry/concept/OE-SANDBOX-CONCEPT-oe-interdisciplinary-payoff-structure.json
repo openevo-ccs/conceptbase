@@ -1,0 +1,58 @@
+{
+  "citations": [
+    {
+      "text": "Kollock, P. (1998). Social dilemmas: The anatomy of cooperation. Annual Review of Sociology, 24, 183-214."
+    }
+  ],
+  "definedInVocabulary": "OE-INTERDISCIPLINARY-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "How much each member gains or loses for each combination of choices made by the members. The structure decides whether acting for oneself, acting for the group or matching what others do pays best. Wording for students: Who gets what, depending on what each person chooses."
+    }
+  },
+  "examples": [
+    "A table showing what each of two foresters earns when each cuts a little or a lot.",
+    "A hunt that pays off only if enough hunters join it."
+  ],
+  "extensions": {
+    "oe:ecs.origin": {
+      "definitionAuthorship": "AI draft of 2026-12-16, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "lab_manager design notes of 2026-12-16 on missing concepts and a layered model for the Ostrom, bees and brains space, and the Human Ecology Review 2027 draft on collective intelligence and social-ecological dilemmas"
+    },
+    "oe:layers": {
+      "contexts": [
+        "any"
+      ],
+      "lens": [
+        "function"
+      ],
+      "rung": 3,
+      "scale": [
+        "group"
+      ]
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-oe-interdisciplinary-payoff-structure",
+  "labels": {
+    "en": "Payoff Structure"
+  },
+  "nonExamples": [
+    "The result of a choice that affects no one else. A payoff structure needs at least two members whose results depend on each other."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-social-dilemma",
+      "OE-CONCEPT-oe-interdisciplinary-cooperation",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-free-riding",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-interdependence"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2026-12-16",
+    "expiresOn": "2027-12-16",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

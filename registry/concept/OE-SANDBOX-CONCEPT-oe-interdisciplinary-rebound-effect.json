@@ -1,0 +1,59 @@
+{
+  "citations": [
+    {
+      "doi": "10.1016/j.ecolecon.2007.08.013",
+      "text": "Sorrell, S., & Dimitropoulos, J. (2008). The rebound effect: Microeconomic definitions, limitations and extensions. Ecological Economics, 65(3), 636-649."
+    }
+  ],
+  "definedInVocabulary": "OE-INTERDISCIPLINARY-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "When a gain in efficiency lowers the cost of using something, people use more of it, and part or all of the saving is lost. It links resource use to how choices respond to price and convenience. Wording for students: When something becomes more efficient and gets used so much more that the savings shrink."
+    }
+  },
+  "examples": [
+    "Efficient lighting that leads people to light more rooms for longer.",
+    "A fuel-saving engine that makes longer drives affordable."
+  ],
+  "extensions": {
+    "oe:ecs.origin": {
+      "definitionAuthorship": "AI draft of 2026-12-17, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "lab_manager design note of 2026-12-17 on the three-theme model for KoMet (theme model v2), which lists the ideas the model needs and ConceptBase lacks"
+    },
+    "oe:layers": {
+      "contexts": [
+        "human-institution"
+      ],
+      "lens": [
+        "function"
+      ],
+      "rung": 3,
+      "scale": [
+        "society"
+      ]
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-oe-interdisciplinary-rebound-effect",
+  "labels": {
+    "en": "Rebound Effect"
+  },
+  "nonExamples": [
+    "A product that is less efficient than advertised."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-efficiency",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-diminishing-returns",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-feedback-loop",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-maximum-sustainable-yield"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2026-12-17",
+    "expiresOn": "2027-12-17",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

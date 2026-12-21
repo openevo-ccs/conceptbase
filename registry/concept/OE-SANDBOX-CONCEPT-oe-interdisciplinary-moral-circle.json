@@ -1,0 +1,61 @@
+{
+  "citations": [
+    {
+      "text": "Singer, P. (1981). The Expanding Circle: Ethics and Evolution. Clarendon Press."
+    }
+  ],
+  "definedInVocabulary": "OE-INTERDISCIPLINARY-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "The set of beings whose interests a person or a society counts as mattering for their own sake. Circles have widened and narrowed over history and differ between groups. Debates today ask about distant people, later generations, animals and perhaps machines. Wording for students: The group of beings we think we owe fair treatment."
+    }
+  },
+  "examples": [
+    "A town debating whether wild animals on its land have claims that planning decisions must respect.",
+    "A school council deciding whether new pupils from abroad share in decisions on the school yard."
+  ],
+  "extensions": {
+    "oe:ecs.origin": {
+      "definitionAuthorship": "AI draft of 2026-12-17, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "lab_manager design note of 2026-12-17 on the three-theme model for KoMet (theme model v2), which lists the ideas the model needs and ConceptBase lacks"
+    },
+    "oe:layers": {
+      "contexts": [
+        "human-institution"
+      ],
+      "lens": [
+        "culture",
+        "function"
+      ],
+      "rung": 4,
+      "scale": [
+        "group",
+        "society"
+      ]
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-oe-interdisciplinary-moral-circle",
+  "labels": {
+    "en": "Moral Circle"
+  },
+  "nonExamples": [
+    "A circle of friends. Friendships are chosen by liking. A moral circle is about who counts, whatever our liking."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-sentience",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-fairness",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-intergenerational-responsibility",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-ultrasociality",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-prosociality"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2026-12-17",
+    "expiresOn": "2027-12-17",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

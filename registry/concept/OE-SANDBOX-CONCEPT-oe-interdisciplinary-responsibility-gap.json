@@ -1,0 +1,62 @@
+{
+  "citations": [
+    {
+      "doi": "10.1007/s10676-004-3422-1",
+      "text": "Matthias, A. (2004). The responsibility gap: Ascribing responsibility for the actions of learning automata. Ethics and Information Technology, 6(3), 175-183."
+    }
+  ],
+  "definedInVocabulary": "OE-INTERDISCIPLINARY-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "The problem that when an automated system causes harm, it can be unclear who answers for it: the maker, the owner, the user or nobody. The gap grows as systems act more on their own and in ways their makers cannot fully predict. Wording for students: When a machine does harm and it is unclear who has to answer for it."
+    }
+  },
+  "examples": [
+    "A self-driving car crash in which no single person chose the manoeuvre."
+  ],
+  "extensions": {
+    "oe:ecs.origin": {
+      "definitionAuthorship": "AI draft of 2026-12-17, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "lab_manager design note of 2026-12-17 on the three-theme model for KoMet (theme model v2), which lists the ideas the model needs and ConceptBase lacks"
+    },
+    "oe:layers": {
+      "contexts": [
+        "machine",
+        "human-institution"
+      ],
+      "lens": [
+        "agency",
+        "function"
+      ],
+      "rung": 2,
+      "scale": [
+        "society"
+      ]
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-oe-interdisciplinary-responsibility-gap",
+  "labels": {
+    "en": "Responsibility Gap"
+  },
+  "nonExamples": [
+    "A fault caused by a user who ignored clear instructions. The responsible party is plain there."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-CONCEPT-oe-interdisciplinary-agency",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-objective-function",
+      "OE-CONCEPT-oe-interdisciplinary-institutions",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-ai-development-race",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-fairness",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-group-agency"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2026-12-17",
+    "expiresOn": "2027-12-17",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

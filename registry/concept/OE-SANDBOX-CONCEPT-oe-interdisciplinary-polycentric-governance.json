@@ -1,0 +1,67 @@
+{
+  "citations": [
+    {
+      "text": "Ostrom, E. (2010). Polycentric systems for coping with collective action and global environmental change. Global Environmental Change, 20(4), 550-557."
+    },
+    {
+      "doi": "10.1017/CBO9780511807763",
+      "text": "Ostrom, E. (1990). Governing the Commons: The Evolution of Institutions for Collective Action. Cambridge University Press."
+    }
+  ],
+  "definedInVocabulary": "OE-INTERDISCIPLINARY-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "A way of governing in which many centres of decision-making, each with independence in its own area or scale, work side by side and in nested layers, linked by shared rules, contact and ways of settling conflicts. Wording for students: Many groups, each deciding for its own patch, that still work together."
+    }
+  },
+  "examples": [
+    "Irrigation groups in villages, a district council and a river-basin authority, each deciding its own matters and meeting over shared water.",
+    "Teachers, schools and regions each deciding part of what is taught, within shared standards."
+  ],
+  "extensions": {
+    "oe:ecs.origin": {
+      "definitionAuthorship": "AI draft of 2026-12-16, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "lab_manager design notes of 2026-12-16 on missing concepts and a layered model for the Ostrom, bees and brains space, and the Human Ecology Review 2027 draft on collective intelligence and social-ecological dilemmas"
+    },
+    "oe:layers": {
+      "contexts": [
+        "human-institution"
+      ],
+      "lens": [
+        "mechanism",
+        "function",
+        "culture"
+      ],
+      "rung": 1,
+      "scale": [
+        "group",
+        "society"
+      ]
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-oe-interdisciplinary-polycentric-governance",
+  "labels": {
+    "en": "Polycentric Governance"
+  },
+  "nonExamples": [
+    "One central authority that sets every rule for every place.",
+    "Many groups that never meet and share no rules. The links among the centres are what make the arrangement polycentric."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-collective-decision-making",
+      "OE-CONCEPT-oe-interdisciplinary-institutions",
+      "OE-CONCEPT-oe-interdisciplinary-norms",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-common-pool-resource",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-social-ecological-system-ses-framework"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2026-12-16",
+    "expiresOn": "2027-12-16",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

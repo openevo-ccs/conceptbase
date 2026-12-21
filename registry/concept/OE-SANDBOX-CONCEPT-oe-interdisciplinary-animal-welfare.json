@@ -1,0 +1,63 @@
+{
+  "citations": [
+    {
+      "doi": "10.1186/1751-0147-50-s1-s1",
+      "text": "Fraser, D. (2008). Understanding animal welfare. Acta Veterinaria Scandinavica, 50(Suppl 1), S1."
+    }
+  ],
+  "definedInVocabulary": "OE-INTERDISCIPLINARY-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "How well an animal is doing, judged by its health, how it feels and whether it can live in ways natural to it. It applies to farmed, kept and wild animals and depends on what is known about their senses and minds. Wording for students: How well an animal's life is going, in body and feelings."
+    }
+  },
+  "examples": [
+    "A farm that gives hens room to perch and dust-bathe.",
+    "A zoo that changes an enclosure after seeing signs of boredom in its apes."
+  ],
+  "extensions": {
+    "oe:ecs.origin": {
+      "definitionAuthorship": "AI draft of 2026-12-17, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "lab_manager design note of 2026-12-17 on the three-theme model for KoMet (theme model v2), which lists the ideas the model needs and ConceptBase lacks"
+    },
+    "oe:layers": {
+      "contexts": [
+        "nervous-system",
+        "human-institution"
+      ],
+      "lens": [
+        "subjective_experience",
+        "function"
+      ],
+      "rung": 2,
+      "scale": [
+        "organism",
+        "population"
+      ]
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-oe-interdisciplinary-animal-welfare",
+  "labels": {
+    "en": "Animal Welfare"
+  },
+  "nonExamples": [
+    "An animal's usefulness to people. Welfare is about how things are for the animal."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-sentience",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-moral-circle",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-comparing-across-species-with-care",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-comparative-cognition",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-biodiversity"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2026-12-17",
+    "expiresOn": "2027-12-17",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

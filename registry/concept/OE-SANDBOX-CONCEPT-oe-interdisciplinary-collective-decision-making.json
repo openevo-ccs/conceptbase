@@ -1,0 +1,45 @@
+{
+  "citations": [
+    {
+      "text": "Seeley, T. D. (2010). Honeybee Democracy. Princeton University Press."
+    }
+  ],
+  "definedInVocabulary": "OE-INTERDISCIPLINARY-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "A group ending up with one choice that its members share, whether by voting, by talking it through, by copying each other, or by a signal that builds until enough members agree. Wording for students: How a group turns many views into one choice."
+    }
+  },
+  "examples": [
+    "A honeybee swarm choosing a new nest site, where scouts advertise sites and the swarm leaves once enough scouts are at one site.",
+    "A village meeting that settles who may use a pasture and for how long."
+  ],
+  "extensions": {
+    "oe:ecs.origin": {
+      "definitionAuthorship": "AI draft of 2026-12-16, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "lab_manager design note of 2026-12-15 on Ostrom's principles across human and non-human systems (section on three problems of a group), and the ECS unit item on Honeybee Democracy"
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-oe-interdisciplinary-collective-decision-making",
+  "labels": {
+    "en": "Collective Decision-Making"
+  },
+  "nonExamples": [
+    "One person choosing alone for the group. The choice is the group's only when members' views or signals feed into it."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-collective-information-processing",
+      "OE-CONCEPT-oe-interdisciplinary-cooperation",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-social-interaction"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2026-12-16",
+    "expiresOn": "2027-12-16",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

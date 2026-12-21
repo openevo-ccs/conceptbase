@@ -1,0 +1,62 @@
+{
+  "citations": [
+    {
+      "doi": "10.1016/j.cognition.2025.106433",
+      "text": "Anwarzai, Z., Moser, C., Dromiack, H., Garg, K., & Ramos-Fernandez, G. (2026). Collective intelligence as collective information processing. Cognition, 106433."
+    }
+  ],
+  "definedInVocabulary": "OE-INTERDISCIPLINARY-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "The rule by which what many members signal, know or choose is combined into one result, such as averaging, majority vote, a threshold or the strongest signal winning. Different rules suit different problems and fail in different ways, for example when members copy each other or all make the same mistake. Wording for students: How a group combines many inputs into one answer."
+    }
+  },
+  "examples": [
+    "Averaging many people's guesses of a quantity.",
+    "A council that acts on a majority vote.",
+    "A swarm that acts once enough scouts are at one site.",
+    "Nerve cells in which the most active option holds the others back."
+  ],
+  "extensions": {
+    "oe:ecs.origin": {
+      "definitionAuthorship": "AI draft of 2026-12-16, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "lab_manager design notes of 2026-12-16 on missing concepts and a layered model for the Ostrom, bees and brains space, and the Human Ecology Review 2027 draft on collective intelligence and social-ecological dilemmas"
+    },
+    "oe:layers": {
+      "contexts": [
+        "any"
+      ],
+      "lens": [
+        "mechanism"
+      ],
+      "rung": 3,
+      "scale": [
+        "circuit",
+        "group"
+      ]
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-oe-interdisciplinary-aggregation-rule",
+  "labels": {
+    "en": "Aggregation Rule"
+  },
+  "nonExamples": [
+    "A formula that adds numbers in a spreadsheet with no separate members behind them. The concept is about combining what separate members contribute."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-collective-decision-making",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-quorum",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-collective-information-processing",
+      "OE-CONCEPT-oe-interdisciplinary-collective-intelligence"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2026-12-16",
+    "expiresOn": "2027-12-16",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

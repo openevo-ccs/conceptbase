@@ -1,0 +1,58 @@
+{
+  "definedInVocabulary": "OE-INTERDISCIPLINARY-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "A step on the ladder from small parts to larger wholes, such as cell, organ, organism, group, population and ecosystem. Each step has patterns that its parts alone do not show, and each can be studied on its own. Wording for students: One step on the ladder from small parts to big wholes."
+    }
+  },
+  "examples": [
+    "A nerve cell, a brain circuit, a brain and a person, each studied at its own level.",
+    "A bee, a colony and a colony's choice of nest site."
+  ],
+  "extensions": {
+    "oe:ecs.origin": {
+      "definitionAuthorship": "AI draft of 2026-12-16, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "lab_manager design notes of 2026-12-16 on missing concepts and a layered model for the Ostrom, bees and brains space, and the Human Ecology Review 2027 draft on collective intelligence and social-ecological dilemmas"
+    },
+    "oe:layers": {
+      "contexts": [
+        "any"
+      ],
+      "lens": [
+        "mechanism"
+      ],
+      "rung": 3,
+      "scale": [
+        "part",
+        "circuit",
+        "organism",
+        "group",
+        "population",
+        "society"
+      ]
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-oe-interdisciplinary-level-of-organization",
+  "labels": {
+    "en": "Level of Organization"
+  },
+  "nonExamples": [
+    "A level of difficulty in a game or a grade level in school. Those are other uses of the word."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-emergence",
+      "OE-CONCEPT-bio-core-multilevel-selection",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-complex-systems",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-reciprocal-causation"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2026-12-16",
+    "expiresOn": "2027-12-16",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

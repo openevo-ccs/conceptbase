@@ -1,0 +1,63 @@
+{
+  "citations": [
+    {
+      "doi": "10.1111/j.1467-9280.2008.02096.x",
+      "text": "Galinsky, A. D., Maddux, W. W., Gilin, D., & White, J. B. (2008). Why it pays to get inside the head of your opponent: The differential effects of perspective taking and empathy in negotiations. Psychological Science, 19(4), 378-384."
+    }
+  ],
+  "definedInVocabulary": "OE-INTERDISCIPLINARY-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "Working out how a situation looks from someone else's position: what they can see, know, want or feel, which may differ from what you know yourself. It can be a quick guess or a careful effort. It fails when we assume that others know what we know. Wording for students: Imagining how things look from where someone else stands."
+    }
+  },
+  "examples": [
+    "A child who hides a toy and then predicts where a friend who did not see it will look.",
+    "A planner asking how a new bus timetable looks to a night-shift worker."
+  ],
+  "extensions": {
+    "oe:ecs.origin": {
+      "definitionAuthorship": "AI draft of 2026-12-17, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "lab_manager design note of 2026-12-17 on the three-theme model for KoMet (theme model v2), which lists the ideas the model needs and ConceptBase lacks"
+    },
+    "oe:layers": {
+      "contexts": [
+        "human-institution",
+        "nervous-system"
+      ],
+      "lens": [
+        "agency",
+        "ontogeny"
+      ],
+      "rung": 4,
+      "scale": [
+        "organism",
+        "group"
+      ]
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-oe-interdisciplinary-perspective-taking",
+  "labels": {
+    "en": "Perspective-Taking"
+  },
+  "nonExamples": [
+    "Agreeing with someone. Taking a perspective means working out how things look to them, whether or not you share the view."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-theory-of-mind",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-empathy",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-common-ground",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-anthropomorphism",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-self-as-context"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2026-12-17",
+    "expiresOn": "2027-12-17",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

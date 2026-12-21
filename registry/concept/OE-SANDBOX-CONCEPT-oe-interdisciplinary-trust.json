@@ -1,0 +1,66 @@
+{
+  "citations": [
+    {
+      "doi": "10.5465/amr.1998.926617",
+      "text": "Rousseau, D. M., Sitkin, S. B., Burt, R. S., & Camerer, C. (1998). Not so different after all: A cross-discipline view of trust. Academy of Management Review, 23(3), 393-404."
+    }
+  ],
+  "definedInVocabulary": "OE-INTERDISCIPLINARY-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "Willingness to rely on someone or something while accepting the risk of being let down. Trust is built by track record, shared rules and good reasons. It can be misplaced in both directions: too much and too little. Wording for students: Relying on someone, or something, even though they might let us down."
+    }
+  },
+  "examples": [
+    "Passengers relying on a pilot.",
+    "A user who checks an AI answer against a second source before relying on it."
+  ],
+  "extensions": {
+    "oe:ecs.origin": {
+      "definitionAuthorship": "AI draft of 2026-12-17, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "lab_manager design note of 2026-12-17 on the three-theme model for KoMet (theme model v2), which lists the ideas the model needs and ConceptBase lacks"
+    },
+    "oe:layers": {
+      "contexts": [
+        "human-institution",
+        "machine"
+      ],
+      "lens": [
+        "function",
+        "agency"
+      ],
+      "rung": 4,
+      "scale": [
+        "organism",
+        "group",
+        "society"
+      ]
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-oe-interdisciplinary-trust",
+  "labels": {
+    "en": "Trust"
+  },
+  "nonExamples": [
+    "Certainty. Trusting means acting under doubt."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-CONCEPT-oe-interdisciplinary-cooperation",
+      "OE-CONCEPT-oe-interdisciplinary-institutions",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-honest-signal",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-algorithm-aversion",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-prosociality",
+      "OE-CONCEPT-oe-interdisciplinary-norms",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-group-agency"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2026-12-17",
+    "expiresOn": "2027-12-17",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

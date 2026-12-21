@@ -1,0 +1,71 @@
+{
+  "citations": [
+    {
+      "text": "List, C., & Pettit, P. (2011). Group Agency: The Possibility, Design, and Status of Corporate Agents. Oxford University Press."
+    }
+  ],
+  "definedInVocabulary": "OE-INTERDISCIPLINARY-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "The degree to which a group acts as one agent, with goals and a course of action of its own that the members carry out. A group is agent-like to the extent that members' goals, behaviors and outcomes line up (alignment), that what members know is combined into one view (pooling) and that the group settles on one course and acts on it (commitment). Wording for students: How far a group acts like one actor with one plan."
+    }
+  },
+  "examples": [
+    "A honeybee swarm that picks one nest site and flies there together.",
+    "A team that agrees a plan, shares the work and carries it out.",
+    "A brain that settles on one action out of many possible ones."
+  ],
+  "extensions": {
+    "oe:ecs.origin": {
+      "definitionAuthorship": "AI draft of 2026-12-18, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "TeachingBase page The Decentralized Self (author draft), and the lab_manager design note of 2026-12-16 on missing concepts and a layered model for the Ostrom, bees and brains space (section on the Decentralized Self)"
+    },
+    "oe:layers": {
+      "contexts": [
+        "any"
+      ],
+      "lens": [
+        "function",
+        "agency"
+      ],
+      "rung": 3,
+      "scale": [
+        "group",
+        "society"
+      ]
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-oe-interdisciplinary-group-agency",
+  "labels": {
+    "en": "Group Agency"
+  },
+  "nonExamples": [
+    "A crowd that happens to be in the same place with no shared aim or plan.",
+    "A group whose members each pursue different aims, so that no single course of action comes from the group."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-CONCEPT-oe-interdisciplinary-agency",
+      "OE-CONCEPT-oe-interdisciplinary-collective-intelligence",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-decentralized-self",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-decentralized-causal-reasoning",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-collective-decision-making",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-collective-action",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-level-of-organization",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-common-ground",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-voice-and-participation",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-trust",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-value-lock-in",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-responsibility-gap",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-teleology"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2026-12-18",
+    "expiresOn": "2027-12-18",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

@@ -1,0 +1,61 @@
+{
+  "citations": [
+    {
+      "doi": "10.1145/3457607",
+      "text": "Mehrabi, N., Morstatter, F., Saxena, N., Lerman, K., & Galstyan, A. (2021). A survey on bias and fairness in machine learning. ACM Computing Surveys, 54(6), Article 115."
+    }
+  ],
+  "definedInVocabulary": "OE-INTERDISCIPLINARY-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "Systematic differences in how an automated system treats groups or cases. They come from the data it learned from, the way its task was set up or the way it is used. Wording for students: When a program gives worse results for some people because of the examples it learned from."
+    }
+  },
+  "examples": [
+    "A face-recognition system trained mostly on lighter-skinned faces that makes more mistakes on darker-skinned faces.",
+    "A hiring tool trained on past hires that repeats the old pattern of who was hired."
+  ],
+  "extensions": {
+    "oe:ecs.origin": {
+      "definitionAuthorship": "AI draft of 2026-12-17, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "lab_manager design note of 2026-12-17 on the three-theme model for KoMet (theme model v2), which lists the ideas the model needs and ConceptBase lacks"
+    },
+    "oe:layers": {
+      "contexts": [
+        "machine"
+      ],
+      "lens": [
+        "mechanism",
+        "function"
+      ],
+      "rung": 3,
+      "scale": [
+        "society"
+      ]
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-oe-interdisciplinary-algorithmic-bias",
+  "labels": {
+    "en": "Algorithmic Bias"
+  },
+  "nonExamples": [
+    "A random error that is as likely to affect any group."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-generative-model",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-model-collapse",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-algorithmic-selection",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-fairness",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-imitation-bias"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2026-12-17",
+    "expiresOn": "2027-12-17",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

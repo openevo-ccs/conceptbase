@@ -1,0 +1,61 @@
+{
+  "citations": [
+    {
+      "doi": "10.1016/0022-5193(75)90111-3",
+      "text": "Zahavi, A. (1975). Mate selection: A selection for a handicap. Journal of Theoretical Biology, 53(1), 205-214."
+    }
+  ],
+  "definedInVocabulary": "OE-INTERDISCIPLINARY-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "A signal, such as a call, a display or a statement, that is costly or hard to fake, so that receivers can rely on it. Where faking is cheap, signals lose their value and receivers learn to discount them. Wording for students: A sign that is hard to fake, so we can believe it."
+    }
+  },
+  "examples": [
+    "A gazelle leaping high to show a hunter that it is fit to flee.",
+    "A certificate that is hard to forge."
+  ],
+  "extensions": {
+    "oe:ecs.origin": {
+      "definitionAuthorship": "AI draft of 2026-12-17, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "lab_manager design note of 2026-12-17 on the three-theme model for KoMet (theme model v2), which lists the ideas the model needs and ConceptBase lacks"
+    },
+    "oe:layers": {
+      "contexts": [
+        "any"
+      ],
+      "lens": [
+        "function",
+        "phylogeny"
+      ],
+      "rung": 3,
+      "scale": [
+        "organism",
+        "group"
+      ]
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-oe-interdisciplinary-honest-signal",
+  "labels": {
+    "en": "Honest Signal"
+  },
+  "nonExamples": [
+    "A message anyone can send at no cost, such as an unchecked claim on a social platform."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-CONCEPT-oe-interdisciplinary-communication",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-trust",
+      "OE-CONCEPT-oe-interdisciplinary-cooperation",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-free-riding"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2026-12-17",
+    "expiresOn": "2027-12-17",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}
