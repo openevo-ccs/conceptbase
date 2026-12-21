@@ -41,7 +41,7 @@
 
 meta:
   id: OE-SCHEMA-FRAMEWORK-RELATION
-  version: 1.0.0
+  version: 1.1.0
   status: proposed
   authors:
     - name: OpenEvo ConceptBase Maintainers
@@ -86,8 +86,10 @@ properties:
       - isControlledBy
       - explainsOriginOf
       - isExplainedBy
+      - isLensFor
     description: >
-      Controlled causal/mechanistic relation type. Five inverse pairs:
+      Controlled causal/mechanistic relation type, plus one lens type added in
+      RFC-0034. Five inverse pairs:
       requires has no declared inverse (deliberately -- "X requires Y"
       does not imply a single well-formed converse predicate, unlike the
       other four pairs which are each other's mirror image):
@@ -96,6 +98,10 @@ properties:
         implements         <-> isImplementedBy
         controls           <-> isControlledBy
         explainsOriginOf   <-> isExplainedBy
+      isLensFor (added 1.1.0, RFC-0034) is a non-causal link: the subject is a framework dimension
+      or learning outcome (for example an NGSS crosscutting concept, an NGSS practice or an AI4K12 outcome)
+      through which the object is examined or taught.
+      It has no declared inverse, and a causal claim must never be recorded with it.
       A relation and its inverse are both permitted to be asserted as
       separate records (as the seed content in /framework-relations/
       does throughout) rather than one being derived from the other --

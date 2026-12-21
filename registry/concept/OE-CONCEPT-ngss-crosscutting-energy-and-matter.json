@@ -1,0 +1,28 @@
+{
+  "citations": [
+    {
+      "text": "NGSS Lead States (2013). Next Generation Science Standards: For States, By States. Washington, DC: The National Academies Press."
+    }
+  ],
+  "definedInVocabulary": "NGSS-CROSSCUTTING-CONCEPTS-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "Tracking the flow of energy and matter into, out of and within a system shows what the system can and cannot do. Wording for students: Where stuff and energy come from, where they go and how they get used."
+    }
+  },
+  "extensions": {
+    "oe:authorship": "Definition paraphrased by an AI draft of 2026-12-16 from the cited appendix, awaiting review. Drafted with AI assistance, open for review.",
+    "oe:conceptRole": "framework-dimension",
+    "oe:ngss.dimension": "crosscutting-concept",
+    "oe:ngss.frameworkTag": "ngss-ccc:energy-and-matter",
+    "oe:ngss.number": 5,
+    "oe:ngss.source": "NGSS Appendix G, Crosscutting Concepts in the NGSS (April 2013)"
+  },
+  "id": "OE-CONCEPT-ngss-crosscutting-energy-and-matter",
+  "labels": {
+    "en": "Energy and Matter"
+  },
+  "status": "proposed",
+  "type": "oe:Concept",
+  "version": "1.0.0"
+}
