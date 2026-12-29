@@ -1,0 +1,56 @@
+{
+  "citations": [
+    {
+      "text": "Legg, S., & Hutter, M. (2007). A collection of definitions of intelligence. arXiv:0706.3639.",
+      "url": "https://arxiv.org/abs/0706.3639"
+    },
+    {
+      "text": "Gottfredson, L. S. (1997). Mainstream science on intelligence: An editorial with 52 signatories, history, and bibliography. Intelligence, 24(1), 13-23."
+    },
+    {
+      "doi": "10.1016/j.tree.2015.11.009",
+      "text": "Watson, R. A., & Szathmary, E. (2016). How can evolution learn? Trends in Ecology & Evolution, 31(2), 147-157."
+    }
+  ],
+  "definedInVocabulary": "OE-INTERDISCIPLINARY-v1.0.0",
+  "definitions": {
+    "en": {
+      "ai": "\"Intelligence measures an agent's ability to achieve goals in a wide range of environments\" (Legg and Hutter 2007). This sense applies to people, other animals and machines, and asks what an agent achieves, whatever goes on inside it.\n",
+      "biology": "Analogy with evolution. Watson and Szathmary (2016) argue that \"evolutionary processes and simple learning processes are formally equivalent\". They also state a limit: evolutionary exploration \"is myopic and dependent on undirected variation\". The analogy gives natural selection no foresight and no goal.\n",
+      "cognition": "\"A very general mental capability that, among other things, involves the ability to reason, plan, solve problems, think abstractly, comprehend complex ideas, learn quickly and learn from experience\" (a statement by 52 researchers, Gottfredson 1997, as quoted by Legg and Hutter 2007). The word is also used for a score on a test.\n",
+      "general": "The ability to reach goals or solve problems across a range of situations. Writers differ on whether this requires understanding, so say which sense is meant when the difference matters. Wording for students: being good at working out what to do, also in situations that are new.\n"
+    }
+  },
+  "examples": [
+    "A crow finding a new way to reach food.",
+    "A person solving a kind of problem they have not met before.",
+    "A program that learns to play many different games."
+  ],
+  "extensions": {
+    "oe:definition.review": {
+      "definitionAuthorship": "AI draft of 2026-12-29, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review."
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-oe-interdisciplinary-intelligence",
+  "labels": {
+    "en": "Intelligence"
+  },
+  "nonExamples": [
+    "A thermostat holding one temperature. It acts toward a set state in one narrow situation.",
+    "Natural selection described as planning a better design. It improves fit without foreseeing anything."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-CONCEPT-oe-interdisciplinary-agency",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-swarm-intelligence"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2026-12-29",
+    "expiresOn": "2027-12-29",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}
