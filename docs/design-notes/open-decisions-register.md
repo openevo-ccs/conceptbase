@@ -98,6 +98,8 @@ copied from that section.
   more deflationary "without requiring conscious intention" framing before any new human-anchored
   content extends it, or should the strand-level restatement instead be brought back in line with
   the current formal definition? Both are named as live options; the document takes no position.
+  **Decided 2026-12-29 (Dustin Eirdosh): revise the definition.** It now separates a broad graded sense,
+  which needs no intention, from intentional agency. Proposed in RFC-0039, open for review.
 - Should `OE-STRAND-oe-interdisciplinary-k12-agency-development-niche-912` be promoted from elective to required, given `OE-STRAND-oe-interdisciplinary-k12-culture-technology-collective-912`
   (required) already assumes required-track students have encountered agency-spectrum reasoning
   that `000224` alone actually develops? Or is the two-speed design (systems-level claim for

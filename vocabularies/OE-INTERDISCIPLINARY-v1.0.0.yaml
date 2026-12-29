@@ -228,18 +228,71 @@ concepts:
   - id: OE-CONCEPT-oe-interdisciplinary-agency
     type: oe:Concept
     status: stable
-    version: 1.0.0
+    version: 2.0.0
     definedInVocabulary: OE-INTERDISCIPLINARY-v1.0.0
     labels:
       en: Agency
     definitions:
       en:
         general: >
-          The capacity of an individual or system to act intentionally
-          and make choices that influence outcomes, rather than
-          responding passively to external forces.
+          The capacity of a system to work toward goals of its own by
+          adjusting what it does to the conditions it meets. A goal here is
+          a state the system reliably works to reach or keep. Agency in this
+          broad sense comes in degrees and kinds, from a cell keeping its
+          chemistry in range to a person planning years ahead, and it needs
+          no consciousness or deliberate intention. Intentional agency is one
+          kind of it. Say which sense is meant when the difference matters.
+        biology: >
+          Biological agency is "the capacity of a system to participate in
+          its own persistence, maintenance, and function by regulating its
+          own structures and activities in response to the conditions it
+          encounters" (Sultan, Moczek and Walsh 2022). It is read from how a
+          system behaves over time and connotes neither consciousness nor
+          deliberate intention. Levin and Dennett (2020) place cells,
+          tissues and organisms on one continuum of how much agency a system
+          has, with goals that differ in their reach across space and time.
+        cognition: >
+          Intentional agency. Acting on goals and beliefs the agent itself
+          represents, with the ability to imagine or weigh options before
+          acting and to hold back or change a planned action. Humans show it
+          richly, including reflection on why they act. Which other
+          animals have it, and how far, is an empirical question; Tomasello
+          (2025) proposes that a form of it is as old as the first mammals.
+        philosophy: >
+          In the philosophy of action, to act (beyond merely behaving) is for
+          behaviour to be caused in the right way by the agent's beliefs,
+          desires and intentions. Dennett (1988) separately describes the
+          intentional stance, the strategy of predicting a system by
+          attributing beliefs and desires to it, and counts any system that
+          can be predicted this way as an intentional system, whatever its
+          inner workings. That technical sense of "intentional" is wider than
+          deliberate intention.
     relations:
-      skos:related: [OE-CONCEPT-oe-interdisciplinary-development, OE-CONCEPT-oe-interdisciplinary-scaffolding, OE-CONCEPT-oe-interdisciplinary-selection, OE-SANDBOX-CONCEPT-oe-interdisciplinary-comparative-cognition, OE-SANDBOX-CONCEPT-oe-interdisciplinary-decentralized-causal-reasoning, OE-SANDBOX-CONCEPT-oe-interdisciplinary-agent-based-modeling, OE-SANDBOX-CONCEPT-oe-interdisciplinary-theory-of-mind]
+      skos:related: [OE-CONCEPT-oe-interdisciplinary-development, OE-CONCEPT-oe-interdisciplinary-scaffolding, OE-CONCEPT-oe-interdisciplinary-selection, OE-SANDBOX-CONCEPT-oe-interdisciplinary-comparative-cognition, OE-SANDBOX-CONCEPT-oe-interdisciplinary-decentralized-causal-reasoning, OE-SANDBOX-CONCEPT-oe-interdisciplinary-agent-based-modeling, OE-SANDBOX-CONCEPT-oe-interdisciplinary-theory-of-mind, OE-SANDBOX-CONCEPT-oe-interdisciplinary-teleology, OE-SANDBOX-CONCEPT-oe-interdisciplinary-anthropomorphism, OE-SANDBOX-CONCEPT-oe-interdisciplinary-group-agency]
+    examples:
+      - "A bacterium swimming toward sugar and changing course when the concentration changes."
+      - "A plant growing more root where the soil holds more water."
+      - "A person weighing two routes home and choosing one."
+    nonExamples:
+      - "A stone rolling down a hill."
+      - "The claim that giraffes grew long necks because they wanted or needed to reach high leaves. It offers a wish or a need as the direct cause of a heritable change."
+    citations:
+      - text: "Sultan, S. E., Moczek, A. P., & Walsh, D. (2022). Bridging the explanatory gaps: What can we learn from a biological agency perspective? BioEssays."
+        doi: "10.1002/bies.202100185"
+      - text: "Levin, M., & Dennett, D. C. (2020). Cognition all the way down. Aeon, 13 October 2020."
+        url: "https://aeon.co/essays/how-to-understand-cells-tissues-and-organisms-as-agents-with-agendas"
+      - text: "Dennett, D. C. (1988). Precis of The Intentional Stance. Behavioral and Brain Sciences, 11(3), 495-505."
+        doi: "10.1017/s0140525x00058611"
+      - text: "Okasha, S. (2023). The concept of agent in biology: Motivations and meanings. Biological Theory, 19(1), 6-10."
+        doi: "10.1007/s13752-023-00439-z"
+      - text: "Tomasello, M. (2025). Agency and intentionality. Current Opinion in Behavioral Sciences, 62, 101501."
+        doi: "10.1016/j.cobeha.2025.101501"
+    extensions:
+      oe:definition.review:
+        definitionAuthorship: "AI draft of 2026-12-29, awaiting review"
+        reviewLabel: "Drafted with AI assistance, open for review."
+        wordingForStudents: "Agency is being able to adjust what you do in order to reach or keep a goal. Some agents can also think about what they want before they act."
+        previousDefinition: "The capacity of an individual or system to act intentionally and make choices that influence outcomes, rather than responding passively to external forces."
 
   - id: OE-CONCEPT-oe-interdisciplinary-scaffolding
     type: oe:Concept
