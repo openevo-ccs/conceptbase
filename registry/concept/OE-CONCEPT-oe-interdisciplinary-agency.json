@@ -19,11 +19,16 @@
     {
       "doi": "10.1016/j.cobeha.2025.101501",
       "text": "Tomasello, M. (2025). Agency and intentionality. Current Opinion in Behavioral Sciences, 62, 101501."
+    },
+    {
+      "doi": "10.3389/fevo.2021.806283",
+      "text": "Roli, A., Jaeger, J., & Kauffman, S. A. (2022). How organisms come to know the world: Fundamental limits on artificial general intelligence. Frontiers in Ecology and Evolution, 9, 806283."
     }
   ],
   "definedInVocabulary": "OE-INTERDISCIPLINARY-v1.0.0",
   "definitions": {
     "en": {
+      "ai": "Sense and act. \"An agent is anything that can be viewed as perceiving its environment through sensors and acting upon that environment through effectors\" (Russell and Norvig 2021, as quoted by Roli, Jaeger and Kauffman 2022). This is the widest sense: a thermostat counts. An \"agent\" in an agent-based computer model may be anything that follows rules, and need have no goals of its own.\n",
       "biology": "Biological agency is \"the capacity of a system to participate in its own persistence, maintenance, and function by regulating its own structures and activities in response to the conditions it encounters\" (Sultan, Moczek and Walsh 2022). It is read from how a system behaves over time and connotes neither consciousness nor deliberate intention. Levin and Dennett (2020) place cells, tissues and organisms on one continuum of how much agency a system has, with goals that differ in their reach across space and time.\n",
       "cognition": "Intentional agency. Acting on goals and beliefs the agent itself represents, with the ability to imagine or weigh options before acting and to hold back or change a planned action. Humans show it richly, including reflection on why they act. Which other animals have it, and how far, is an empirical question; Tomasello (2025) proposes that a form of it is as old as the first mammals.\n",
       "general": "The capacity of a system to work toward goals of its own by adjusting what it does to the conditions it meets. A goal here is a state the system reliably works to reach or keep. Agency in this broad sense comes in degrees and kinds, from a cell keeping its chemistry in range to a person planning years ahead, and it needs no consciousness or deliberate intention. Intentional agency is one kind of it. Say which sense is meant when the difference matters.\n",
@@ -62,7 +67,8 @@
       "OE-SANDBOX-CONCEPT-oe-interdisciplinary-theory-of-mind",
       "OE-SANDBOX-CONCEPT-oe-interdisciplinary-teleology",
       "OE-SANDBOX-CONCEPT-oe-interdisciplinary-anthropomorphism",
-      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-group-agency"
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-group-agency",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-intelligence"
     ]
   },
   "status": "stable",
