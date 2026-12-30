@@ -519,7 +519,7 @@ concepts:
           which evolved independently, and which are distinctively
           elaborated in a given lineage.
     relations:
-      skos:related: [OE-CONCEPT-oe-interdisciplinary-learning, OE-CONCEPT-oe-interdisciplinary-agency, OE-SANDBOX-CONCEPT-oe-interdisciplinary-theory-of-mind, OE-SANDBOX-CONCEPT-oe-interdisciplinary-intuitive-theories, OE-SANDBOX-CONCEPT-oe-interdisciplinary-analogical-reasoning]
+      skos:related: [OE-CONCEPT-oe-interdisciplinary-learning, OE-CONCEPT-oe-interdisciplinary-agency, OE-SANDBOX-CONCEPT-oe-interdisciplinary-theory-of-mind, OE-SANDBOX-CONCEPT-oe-interdisciplinary-intuitive-theories, OE-SANDBOX-CONCEPT-oe-interdisciplinary-analogical-reasoning, OE-SANDBOX-CONCEPT-oe-interdisciplinary-musicality, OE-SANDBOX-CONCEPT-oe-interdisciplinary-scientificality]
     examples:
       - Testing tool-use problem-solving in corvids, great apes, and
         young children to compare the cognitive strategies each group
@@ -652,7 +652,7 @@ concepts:
           single governing cause behind an observed pattern even when
           none exists.
     relations:
-      skos:related: [OE-CONCEPT-oe-interdisciplinary-agency, OE-SANDBOX-CONCEPT-oe-interdisciplinary-restructuration, OE-SANDBOX-CONCEPT-oe-interdisciplinary-agent-based-modeling]
+      skos:related: [OE-CONCEPT-oe-interdisciplinary-agency, OE-SANDBOX-CONCEPT-oe-interdisciplinary-restructuration, OE-SANDBOX-CONCEPT-oe-interdisciplinary-agent-based-modeling, OE-SANDBOX-CONCEPT-oe-interdisciplinary-causal-reasoning]
     examples:
       - Explaining a traffic jam, an ant colony's foraging pattern, or
         a bird flock's shape as emerging from many individuals
@@ -834,7 +834,7 @@ concepts:
           construct to explain and predict how the world works,
           typically without formal instruction.
     relations:
-      skos:related: [OE-SANDBOX-CONCEPT-oe-interdisciplinary-comparative-cognition, OE-SANDBOX-CONCEPT-oe-interdisciplinary-theory-of-mind, OE-SANDBOX-CONCEPT-oe-interdisciplinary-analogical-reasoning]
+      skos:related: [OE-SANDBOX-CONCEPT-oe-interdisciplinary-comparative-cognition, OE-SANDBOX-CONCEPT-oe-interdisciplinary-theory-of-mind, OE-SANDBOX-CONCEPT-oe-interdisciplinary-analogical-reasoning, OE-SANDBOX-CONCEPT-oe-interdisciplinary-scientificality]
     examples:
       - A young child's untaught assumption that living things grow
         from the inside on their own, while artifacts only change when
@@ -3476,4 +3476,160 @@ concepts:
           of 2026-12-16 on missing concepts and a layered model for the Ostrom, bees and brains space (section
           on the Decentralized Self)
         definitionAuthorship: AI draft of 2026-12-18, awaiting review
+        reviewLabel: Drafted with AI assistance, open for review.
+
+  # --------------------------------------------------------------------------
+  # RFC-0040 (2026-12-30): musicality, scientificality and two parts they share.
+  # Species-by-species evidence for the parts is kept in SpeciesBase.
+  # --------------------------------------------------------------------------
+
+  - id: OE-SANDBOX-CONCEPT-oe-interdisciplinary-musicality
+    type: oe:Concept
+    sandboxMeta:
+      created: '2026-12-30'
+      expiresOn: '2027-12-30'
+      status: active
+    version: 0.1.0
+    definedInVocabulary: OE-INTERDISCIPLINARY-v1.0.0
+    labels:
+      en: Musicality
+    definitions:
+      en:
+        general: The abilities that let an individual perceive, make, learn and respond to patterned sound
+          and movement. Music is what groups build from these abilities and pass on. Its parts can be studied
+          one at a time and in several species, for example keeping time to a beat, learning new sounds
+          by hearing them, and learning from others.
+    relations:
+      skos:related:
+        - OE-SANDBOX-CONCEPT-oe-interdisciplinary-social-learning
+        - OE-SANDBOX-CONCEPT-oe-interdisciplinary-scientificality
+        - OE-SANDBOX-CONCEPT-oe-interdisciplinary-comparative-cognition
+    examples:
+      - A newborn's brain reacts when the first beat of a rhythm is missing.
+      - A sea lion learns to bob its head in time and keeps it up at new speeds.
+    nonExamples:
+      - A recording of a song. It is something made with these abilities.
+    citations:
+      - text: 'Honing, H., ten Cate, C., Peretz, I., & Trehub, S. E. (2015). Without it no music: cognition,
+          biology and evolution of musicality. Philosophical Transactions of the Royal Society B.'
+        doi: 10.1098/rstb.2014.0088
+      - text: Savage, P. E., Loui, P., Tarr, B., Schachner, A., Glowacki, L., Mithen, S., & Fitch, W. T.
+          (2020). Music as a coevolved system for social bonding. Behavioral and Brain Sciences.
+        doi: 10.1017/s0140525x20000333
+      - text: Mehr, S. A., Krasnow, M. M., Bryant, G. A., & Hagen, E. H. (2020). Origins of music in credible
+          signaling. Behavioral and Brain Sciences.
+        doi: 10.1017/s0140525x20000345
+    extensions:
+      oe:origin:
+        source: RFC-0040, comparative study of musicality and scientificality
+        definitionAuthorship: AI draft of 2026-12-30, awaiting review
+        reviewLabel: Drafted with AI assistance, open for review.
+  - id: OE-SANDBOX-CONCEPT-oe-interdisciplinary-scientificality
+    type: oe:Concept
+    sandboxMeta:
+      created: '2026-12-30'
+      expiresOn: '2027-12-30'
+      status: active
+    version: 0.1.0
+    definedInVocabulary: OE-INTERDISCIPLINARY-v1.0.0
+    labels:
+      en: Scientificality
+    definitions:
+      en:
+        general: 'The abilities that let individuals and groups find out how the world works: noticing patterns,
+          working out causes, testing ideas, sharing them and correcting them. Science is the practices
+          and institutions built from these abilities. Scholars disagree about how much of this evolved
+          for the purpose and how much was put together later from older abilities.'
+    relations:
+      skos:related:
+        - OE-SANDBOX-CONCEPT-oe-interdisciplinary-causal-reasoning
+        - OE-SANDBOX-CONCEPT-oe-interdisciplinary-social-learning
+        - OE-SANDBOX-CONCEPT-oe-interdisciplinary-musicality
+        - OE-SANDBOX-CONCEPT-oe-interdisciplinary-comparative-cognition
+        - OE-SANDBOX-CONCEPT-oe-interdisciplinary-intuitive-theories
+    examples:
+      - A tracker forms an idea about where an animal went, looks for signs there, and changes the idea.
+      - A class tests two explanations of why a plant on the windowsill grows toward the glass.
+    nonExamples:
+      - Memorising a fact from a textbook with no way of checking it.
+    citations:
+      - text: Feist, G. J. (2006). The Psychology of Science and the Origins of the Scientific Mind. Yale
+          University Press.
+        doi: 10.12987/9780300133486
+      - text: 'Liebenberg, L. (2021). The Origin of Science: The Evolutionary Roots of Scientific Reasoning
+          and its Implications for Tracking Science (2nd eBook ed.). CyberTracker.'
+      - text: 'Carruthers, P. (2002). The roots of scientific reasoning: infancy, modularity and the art
+          of tracking. In The Cognitive Basis of Science. Cambridge University Press.'
+        doi: 10.1017/cbo9780511613517.005
+    extensions:
+      oe:origin:
+        source: RFC-0040, comparative study of musicality and scientificality
+        definitionAuthorship: AI draft of 2026-12-30, awaiting review
+        reviewLabel: Drafted with AI assistance, open for review.
+  - id: OE-SANDBOX-CONCEPT-oe-interdisciplinary-social-learning
+    type: oe:Concept
+    sandboxMeta:
+      created: '2026-12-30'
+      expiresOn: '2027-12-30'
+      status: active
+    version: 0.1.0
+    definedInVocabulary: OE-INTERDISCIPLINARY-v1.0.0
+    labels:
+      en: Social Learning
+    definitions:
+      en:
+        general: Learning a skill or a piece of information by watching or interacting with others.
+    relations:
+      skos:broader:
+        - OE-CONCEPT-oe-interdisciplinary-learning
+      skos:related:
+        - OE-SANDBOX-CONCEPT-oe-interdisciplinary-musicality
+        - OE-SANDBOX-CONCEPT-oe-interdisciplinary-scientificality
+    examples:
+      - A cockatoo learns to open a bin lid after watching other cockatoos do it.
+      - A child copies how an adult holds a tool.
+    nonExamples:
+      - Solving a puzzle by trial and error with nobody else involved.
+    citations:
+      - text: Whiten, A. (2017). Social learning and culture in child and chimpanzee. Annual Review of Psychology.
+        doi: 10.1146/annurev-psych-010416-044108
+    extensions:
+      oe:origin:
+        source: RFC-0040, comparative study of musicality and scientificality
+        definitionAuthorship: AI draft of 2026-12-30, awaiting review
+        reviewLabel: Drafted with AI assistance, open for review.
+  - id: OE-SANDBOX-CONCEPT-oe-interdisciplinary-causal-reasoning
+    type: oe:Concept
+    sandboxMeta:
+      created: '2026-12-30'
+      expiresOn: '2027-12-30'
+      status: active
+    version: 0.1.0
+    definedInVocabulary: OE-INTERDISCIPLINARY-v1.0.0
+    labels:
+      en: Causal Reasoning
+    definitions:
+      en:
+        general: Working out how one thing brings about another, for example inferring a hidden cause from
+          its effect or choosing a way of acting that will work.
+    relations:
+      skos:related:
+        - OE-SANDBOX-CONCEPT-oe-interdisciplinary-scientificality
+        - OE-SANDBOX-CONCEPT-oe-interdisciplinary-decentralized-causal-reasoning
+    examples:
+      - A child works out which block makes a machine light up by trying blocks together and one at a time.
+      - An ape picks the tilted board, because food underneath would tip it.
+    nonExamples:
+      - Learning that a bell usually comes before food, with no idea of how one could bring about the other.
+    citations:
+      - text: 'Gopnik, A., Glymour, C., Sobel, D. M., Schulz, L. E., Kushnir, T., & Danks, D. (2004). A
+          theory of causal learning in children: causal maps and Bayes nets. Psychological Review.'
+        doi: 10.1037/0033-295x.111.1.3
+      - text: 'Penn, D. C., Holyoak, K. J., & Povinelli, D. J. (2008). Darwin''s mistake: explaining the
+          discontinuity between human and nonhuman minds. Behavioral and Brain Sciences.'
+        doi: 10.1017/s0140525x08003543
+    extensions:
+      oe:origin:
+        source: RFC-0040, comparative study of musicality and scientificality
+        definitionAuthorship: AI draft of 2026-12-30, awaiting review
         reviewLabel: Drafted with AI assistance, open for review.

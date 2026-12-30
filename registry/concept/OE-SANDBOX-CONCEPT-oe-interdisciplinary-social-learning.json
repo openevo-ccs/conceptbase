@@ -1,0 +1,48 @@
+{
+  "citations": [
+    {
+      "doi": "10.1146/annurev-psych-010416-044108",
+      "text": "Whiten, A. (2017). Social learning and culture in child and chimpanzee. Annual Review of Psychology."
+    }
+  ],
+  "definedInVocabulary": "OE-INTERDISCIPLINARY-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "Learning a skill or a piece of information by watching or interacting with others."
+    }
+  },
+  "examples": [
+    "A cockatoo learns to open a bin lid after watching other cockatoos do it.",
+    "A child copies how an adult holds a tool."
+  ],
+  "extensions": {
+    "oe:origin": {
+      "definitionAuthorship": "AI draft of 2026-12-30, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "RFC-0040, comparative study of musicality and scientificality"
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-oe-interdisciplinary-social-learning",
+  "labels": {
+    "en": "Social Learning"
+  },
+  "nonExamples": [
+    "Solving a puzzle by trial and error with nobody else involved."
+  ],
+  "relations": {
+    "skos:broader": [
+      "OE-CONCEPT-oe-interdisciplinary-learning"
+    ],
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-musicality",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-scientificality"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2026-12-30",
+    "expiresOn": "2027-12-30",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

@@ -1,0 +1,54 @@
+{
+  "citations": [
+    {
+      "doi": "10.1098/rstb.2014.0088",
+      "text": "Honing, H., ten Cate, C., Peretz, I., & Trehub, S. E. (2015). Without it no music: cognition, biology and evolution of musicality. Philosophical Transactions of the Royal Society B."
+    },
+    {
+      "doi": "10.1017/s0140525x20000333",
+      "text": "Savage, P. E., Loui, P., Tarr, B., Schachner, A., Glowacki, L., Mithen, S., & Fitch, W. T. (2020). Music as a coevolved system for social bonding. Behavioral and Brain Sciences."
+    },
+    {
+      "doi": "10.1017/s0140525x20000345",
+      "text": "Mehr, S. A., Krasnow, M. M., Bryant, G. A., & Hagen, E. H. (2020). Origins of music in credible signaling. Behavioral and Brain Sciences."
+    }
+  ],
+  "definedInVocabulary": "OE-INTERDISCIPLINARY-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "The abilities that let an individual perceive, make, learn and respond to patterned sound and movement. Music is what groups build from these abilities and pass on. Its parts can be studied one at a time and in several species, for example keeping time to a beat, learning new sounds by hearing them, and learning from others."
+    }
+  },
+  "examples": [
+    "A newborn's brain reacts when the first beat of a rhythm is missing.",
+    "A sea lion learns to bob its head in time and keeps it up at new speeds."
+  ],
+  "extensions": {
+    "oe:origin": {
+      "definitionAuthorship": "AI draft of 2026-12-30, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "RFC-0040, comparative study of musicality and scientificality"
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-oe-interdisciplinary-musicality",
+  "labels": {
+    "en": "Musicality"
+  },
+  "nonExamples": [
+    "A recording of a song. It is something made with these abilities."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-social-learning",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-scientificality",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-comparative-cognition"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2026-12-30",
+    "expiresOn": "2027-12-30",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}
