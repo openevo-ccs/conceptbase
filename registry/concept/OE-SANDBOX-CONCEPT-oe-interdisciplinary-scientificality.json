@@ -1,0 +1,55 @@
+{
+  "citations": [
+    {
+      "doi": "10.12987/9780300133486",
+      "text": "Feist, G. J. (2006). The Psychology of Science and the Origins of the Scientific Mind. Yale University Press."
+    },
+    {
+      "text": "Liebenberg, L. (2021). The Origin of Science: The Evolutionary Roots of Scientific Reasoning and its Implications for Tracking Science (2nd eBook ed.). CyberTracker."
+    },
+    {
+      "doi": "10.1017/cbo9780511613517.005",
+      "text": "Carruthers, P. (2002). The roots of scientific reasoning: infancy, modularity and the art of tracking. In The Cognitive Basis of Science. Cambridge University Press."
+    }
+  ],
+  "definedInVocabulary": "OE-INTERDISCIPLINARY-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "The abilities that let individuals and groups find out how the world works: noticing patterns, working out causes, testing ideas, sharing them and correcting them. Science is the practices and institutions built from these abilities. Scholars disagree about how much of this evolved for the purpose and how much was put together later from older abilities."
+    }
+  },
+  "examples": [
+    "A tracker forms an idea about where an animal went, looks for signs there, and changes the idea.",
+    "A class tests two explanations of why a plant on the windowsill grows toward the glass."
+  ],
+  "extensions": {
+    "oe:origin": {
+      "definitionAuthorship": "AI draft of 2026-12-30, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "RFC-0040, comparative study of musicality and scientificality"
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-oe-interdisciplinary-scientificality",
+  "labels": {
+    "en": "Scientificality"
+  },
+  "nonExamples": [
+    "Memorising a fact from a textbook with no way of checking it."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-causal-reasoning",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-social-learning",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-musicality",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-comparative-cognition",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-intuitive-theories"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2026-12-30",
+    "expiresOn": "2027-12-30",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}
