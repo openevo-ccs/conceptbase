@@ -1,0 +1,51 @@
+{
+  "citations": [
+    {
+      "doi": "10.1006/anbe.2000.1410",
+      "text": "Janik, V. M., & Slater, P. J. B. (2000). The different roles of social learning in vocal communication. Animal Behaviour."
+    },
+    {
+      "doi": "10.1098/rstb.2020.0244",
+      "text": "Janik, V. M., & Knörnschild, M. (2021). Vocal production learning in mammals revisited. Philosophical Transactions of the Royal Society B."
+    }
+  ],
+  "definedInVocabulary": "OE-INTERDISCIPLINARY-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "Changing the sounds one can make because of sounds one has heard, for example by copying a new call or song from another individual. Humans learn to speak and sing this way. So do several kinds of birds and some mammals, among them dolphins, seals, bats and elephants. Researchers keep this apart from learning when to use a call that one could already make. The full name is vocal production learning."
+    }
+  },
+  "examples": [
+    "A young songbird copies the song of an adult bird it hears.",
+    "A budgerigar takes on the contact call of a bird it lives with."
+  ],
+  "extensions": {
+    "oe:origin": {
+      "definitionAuthorship": "AI draft of 2026-12-31, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "RFC-0041, concepts for two parts of musicality"
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-oe-interdisciplinary-vocal-learning",
+  "labels": {
+    "en": "Vocal Learning"
+  },
+  "nonExamples": [
+    "A dog that learns to bark when asked. The bark is the same and only its timing is learned.",
+    "A newborn baby crying."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-musicality",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-social-learning",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-beat-synchrony"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2026-12-31",
+    "expiresOn": "2027-12-31",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

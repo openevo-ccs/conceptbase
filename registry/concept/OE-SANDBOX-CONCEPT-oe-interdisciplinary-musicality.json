@@ -41,7 +41,9 @@
     "skos:related": [
       "OE-SANDBOX-CONCEPT-oe-interdisciplinary-social-learning",
       "OE-SANDBOX-CONCEPT-oe-interdisciplinary-scientificality",
-      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-comparative-cognition"
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-comparative-cognition",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-beat-synchrony",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-vocal-learning"
     ]
   },
   "sandboxMeta": {

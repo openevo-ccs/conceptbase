@@ -1,0 +1,50 @@
+{
+  "citations": [
+    {
+      "doi": "10.1016/j.cub.2009.03.038",
+      "text": "Patel, A. D., Iversen, J. R., Bregman, M. R., & Schulz, I. (2009). Experimental evidence for synchronization to a musical beat in a nonhuman animal. Current Biology."
+    },
+    {
+      "doi": "10.3389/fnins.2013.00274",
+      "text": "Merchant, H., & Honing, H. (2014). Are non-human primates capable of rhythmic entrainment? Evidence for the gradual audiomotor evolution hypothesis. Frontiers in Neuroscience."
+    }
+  ],
+  "definedInVocabulary": "OE-INTERDISCIPLINARY-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "Moving in time with a regular pulse that one hears, and staying with it when the speed changes. It takes expecting the next beat ahead of time. Hearing that a pattern is regular without moving to it is a different ability, and researchers test the two separately. Also called beat synchrony or entrainment. It is one part of musicality, and which species have it is still being worked out."
+    }
+  },
+  "examples": [
+    "A child claps along to a song and stays in time when the song speeds up.",
+    "A cockatoo bobs its head in time with music."
+  ],
+  "extensions": {
+    "oe:origin": {
+      "definitionAuthorship": "AI draft of 2026-12-31, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "RFC-0041, concepts for two parts of musicality"
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-oe-interdisciplinary-beat-synchrony",
+  "labels": {
+    "en": "Keeping a Beat"
+  },
+  "nonExamples": [
+    "Two people whose steps happen to fall together for a moment.",
+    "A brain response showing that an animal noticed a missed sound, with no movement in time."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-musicality",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-vocal-learning"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2026-12-31",
+    "expiresOn": "2027-12-31",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}
