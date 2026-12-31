@@ -16,6 +16,9 @@
     "A student learning solely from a textbook (no AI system's own behavior is being learned from or is adapting in response)."
   ],
   "relations": {
+    "skos:broader": [
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-social-learning"
+    ],
     "skos:related": [
       "OE-CONCEPT-oe-interdisciplinary-learning",
       "OE-SANDBOX-CONCEPT-oe-interdisciplinary-machine-culture"
