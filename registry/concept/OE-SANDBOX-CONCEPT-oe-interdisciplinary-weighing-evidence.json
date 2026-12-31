@@ -1,0 +1,52 @@
+{
+  "citations": [
+    {
+      "doi": "10.1037/0033-295x.96.4.674",
+      "text": "Kuhn, D. (1989). Children and adults as intuitive scientists. Psychological Review, 96(4), 674-689."
+    },
+    {
+      "doi": "10.1024/1421-0185.64.3.141",
+      "text": "Koerber, S., Sodian, B., Thoermer, C., & Nett, U. (2005). Scientific reasoning in young children: preschoolers' ability to evaluate covariation evidence. Swiss Journal of Psychology, 64(3), 141-152."
+    }
+  ],
+  "definedInVocabulary": "OE-INTERDISCIPLINARY-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "Judging how strongly an observation or a report counts for or against an idea, including how far it can be trusted, and changing the idea when it counts enough."
+    }
+  },
+  "examples": [
+    "A child who sees that a light comes on with one switch every time, and with another only now and then, picks the first as the cause.",
+    "A reader who finds that two reports rest on the same single study counts them once."
+  ],
+  "extensions": {
+    "oe:origin": {
+      "definitionAuthorship": "AI draft of 2026-12-31, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "RFC-0042, abilities behind science"
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-oe-interdisciplinary-weighing-evidence",
+  "labels": {
+    "en": "Weighing Evidence"
+  },
+  "nonExamples": [
+    "Accepting a claim only because it was said first or said loudest."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-scientificality",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-causal-reasoning",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-exploring-and-testing",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-metacognition",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-explaining-and-arguing"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2026-12-31",
+    "expiresOn": "2027-12-31",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}
