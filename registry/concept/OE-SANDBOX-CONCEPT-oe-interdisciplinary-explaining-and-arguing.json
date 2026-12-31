@@ -1,0 +1,55 @@
+{
+  "citations": [
+    {
+      "doi": "10.1016/j.tics.2006.08.004",
+      "text": "Lombrozo, T. (2006). The structure and function of explanations. Trends in Cognitive Sciences, 10(10), 464-470."
+    },
+    {
+      "doi": "10.1017/s0140525x10000968",
+      "text": "Mercier, H., & Sperber, D. (2011). Why do humans reason? Arguments for an argumentative theory. Behavioral and Brain Sciences, 34(2), 57-74."
+    },
+    {
+      "doi": "10.1111/cdep.12384",
+      "text": "Köymen, B., & Tomasello, M. (2020). The early ontogeny of reason giving. Child Development Perspectives, 14(4), 215-220."
+    }
+  ],
+  "definedInVocabulary": "OE-INTERDISCIPLINARY-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "Saying why something happens or why a claim should be believed, and answering the reasons that other people give."
+    }
+  },
+  "examples": [
+    "Two children who disagree about which way to go give each other reasons before they choose.",
+    "A class hears two explanations of the seasons and says what each one would predict."
+  ],
+  "extensions": {
+    "oe:origin": {
+      "definitionAuthorship": "AI draft of 2026-12-31, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "RFC-0042, abilities behind science"
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-oe-interdisciplinary-explaining-and-arguing",
+  "labels": {
+    "en": "Explaining and Arguing"
+  },
+  "nonExamples": [
+    "Repeating the same answer more loudly."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-scientificality",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-weighing-evidence",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-social-learning",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-analogical-reasoning"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2026-12-31",
+    "expiresOn": "2027-12-31",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

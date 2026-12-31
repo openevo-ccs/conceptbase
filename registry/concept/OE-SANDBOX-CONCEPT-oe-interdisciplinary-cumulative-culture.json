@@ -26,6 +26,11 @@
   "relations": {
     "skos:broader": [
       "OE-CONCEPT-oe-interdisciplinary-culture"
+    ],
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-social-learning",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-scientificality",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-machine-culture"
     ]
   },
   "sandboxMeta": {
