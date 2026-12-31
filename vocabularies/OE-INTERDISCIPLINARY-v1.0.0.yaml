@@ -3507,6 +3507,8 @@ concepts:
         - OE-SANDBOX-CONCEPT-oe-interdisciplinary-social-learning
         - OE-SANDBOX-CONCEPT-oe-interdisciplinary-scientificality
         - OE-SANDBOX-CONCEPT-oe-interdisciplinary-comparative-cognition
+        - OE-SANDBOX-CONCEPT-oe-interdisciplinary-beat-synchrony
+        - OE-SANDBOX-CONCEPT-oe-interdisciplinary-vocal-learning
     examples:
       - A newborn's brain reacts when the first beat of a rhythm is missing.
       - A sea lion learns to bob its head in time and keeps it up at new speeds.
@@ -3526,6 +3528,73 @@ concepts:
       oe:origin:
         source: RFC-0040, comparative study of musicality and scientificality
         definitionAuthorship: AI draft of 2026-12-30, awaiting review
+        reviewLabel: Drafted with AI assistance, open for review.
+  - id: OE-SANDBOX-CONCEPT-oe-interdisciplinary-beat-synchrony
+    type: oe:Concept
+    sandboxMeta:
+      created: '2026-12-31'
+      expiresOn: '2027-12-31'
+      status: active
+    version: 0.1.0
+    definedInVocabulary: OE-INTERDISCIPLINARY-v1.0.0
+    labels:
+      en: Keeping a Beat
+    definitions:
+      en:
+        general: "Moving in time with a regular pulse that one hears, and staying with it when the speed changes. It takes expecting the next beat ahead of time. Hearing that a pattern is regular without moving to it is a different ability, and researchers test the two separately. Also called beat synchrony or entrainment. It is one part of musicality, and which species have it is still being worked out."
+    relations:
+      skos:related:
+        - OE-SANDBOX-CONCEPT-oe-interdisciplinary-musicality
+        - OE-SANDBOX-CONCEPT-oe-interdisciplinary-vocal-learning
+    examples:
+      - "A child claps along to a song and stays in time when the song speeds up."
+      - "A cockatoo bobs its head in time with music."
+    nonExamples:
+      - "Two people whose steps happen to fall together for a moment."
+      - "A brain response showing that an animal noticed a missed sound, with no movement in time."
+    citations:
+      - text: "Patel, A. D., Iversen, J. R., Bregman, M. R., & Schulz, I. (2009). Experimental evidence for synchronization to a musical beat in a nonhuman animal. Current Biology."
+        doi: 10.1016/j.cub.2009.03.038
+      - text: "Merchant, H., & Honing, H. (2014). Are non-human primates capable of rhythmic entrainment? Evidence for the gradual audiomotor evolution hypothesis. Frontiers in Neuroscience."
+        doi: 10.3389/fnins.2013.00274
+    extensions:
+      oe:origin:
+        source: RFC-0041, concepts for two parts of musicality
+        definitionAuthorship: AI draft of 2026-12-31, awaiting review
+        reviewLabel: Drafted with AI assistance, open for review.
+  - id: OE-SANDBOX-CONCEPT-oe-interdisciplinary-vocal-learning
+    type: oe:Concept
+    sandboxMeta:
+      created: '2026-12-31'
+      expiresOn: '2027-12-31'
+      status: active
+    version: 0.1.0
+    definedInVocabulary: OE-INTERDISCIPLINARY-v1.0.0
+    labels:
+      en: Vocal Learning
+    definitions:
+      en:
+        general: "Changing the sounds one can make because of sounds one has heard, for example by copying a new call or song from another individual. Humans learn to speak and sing this way. So do several kinds of birds and some mammals, among them dolphins, seals, bats and elephants. Researchers keep this apart from learning when to use a call that one could already make. The full name is vocal production learning."
+    relations:
+      skos:related:
+        - OE-SANDBOX-CONCEPT-oe-interdisciplinary-musicality
+        - OE-SANDBOX-CONCEPT-oe-interdisciplinary-social-learning
+        - OE-SANDBOX-CONCEPT-oe-interdisciplinary-beat-synchrony
+    examples:
+      - "A young songbird copies the song of an adult bird it hears."
+      - "A budgerigar takes on the contact call of a bird it lives with."
+    nonExamples:
+      - "A dog that learns to bark when asked. The bark is the same and only its timing is learned."
+      - "A newborn baby crying."
+    citations:
+      - text: "Janik, V. M., & Slater, P. J. B. (2000). The different roles of social learning in vocal communication. Animal Behaviour."
+        doi: 10.1006/anbe.2000.1410
+      - text: "Janik, V. M., & Knörnschild, M. (2021). Vocal production learning in mammals revisited. Philosophical Transactions of the Royal Society B."
+        doi: 10.1098/rstb.2020.0244
+    extensions:
+      oe:origin:
+        source: RFC-0041, concepts for two parts of musicality
+        definitionAuthorship: AI draft of 2026-12-31, awaiting review
         reviewLabel: Drafted with AI assistance, open for review.
   - id: OE-SANDBOX-CONCEPT-oe-interdisciplinary-scientificality
     type: oe:Concept
@@ -3593,6 +3662,7 @@ concepts:
       skos:related:
         - OE-SANDBOX-CONCEPT-oe-interdisciplinary-musicality
         - OE-SANDBOX-CONCEPT-oe-interdisciplinary-scientificality
+        - OE-SANDBOX-CONCEPT-oe-interdisciplinary-vocal-learning
         - OE-SANDBOX-CONCEPT-oe-interdisciplinary-explaining-and-arguing
         - OE-SANDBOX-CONCEPT-oe-interdisciplinary-cumulative-culture
     examples:
