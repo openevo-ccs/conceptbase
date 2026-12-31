@@ -7,12 +7,16 @@
     {
       "text": "Conant, R. C., & Ashby, W. R. (1970). Every good regulator of a system must be a model of that system. International Journal of Systems Science, 1(2), 89-97.",
       "doi": "10.1080/00207727008920220"
+    },
+    {
+      "text": "Giere, R. N. (2004). How models are used to represent reality. Philosophy of Science, 71(5), 742-752.",
+      "doi": "10.1086/425063"
     }
   ],
   "definedInVocabulary": "OE-INTERDISCIPLINARY-v1.0.0",
   "definitions": {
     "en": {
-      "general": "What a living being, a group or a machine holds about how some part of the world works, organised so that it can be used to guess what will happen, explain what happened or choose what to do, also in cases it has not met before. Researchers use the term more widely and more narrowly; in the widest use, anything that controls something well counts as having a model of it. Wording for students: what you take to be out there and how you think it works.\n"
+      "general": "Something that a living being, a group or a machine uses to stand for some part of the world, so as to guess what will happen, explain what happened or choose what to do, also in cases it has not met before. It may be held in a head or set out in words, drawings, equations or programs. It distinguishes some things, says what depends on what and says how much. Researchers use the term more widely and more narrowly; in the widest use, anything that controls something well counts as having a model of it. Wording for students: what you take to be out there and how you think it works.\n"
     }
   },
   "examples": [

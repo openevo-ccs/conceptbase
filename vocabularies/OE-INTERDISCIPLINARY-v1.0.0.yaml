@@ -3843,7 +3843,7 @@ concepts:
     definitions:
       en:
         general: >-
-          What a living being, a group or a machine holds about how some part of the world works, organised so that it can be used to guess what will happen, explain what happened or choose what to do, also in cases it has not met before. Researchers use the term more widely and more narrowly; in the widest use, anything that controls something well counts as having a model of it. Wording for students: what you take to be out there and how you think it works.
+          Something that a living being, a group or a machine uses to stand for some part of the world, so as to guess what will happen, explain what happened or choose what to do, also in cases it has not met before. It may be held in a head or set out in words, drawings, equations or programs. It distinguishes some things, says what depends on what and says how much. Researchers use the term more widely and more narrowly; in the widest use, anything that controls something well counts as having a model of it. Wording for students: what you take to be out there and how you think it works.
     relations:
       skos:related:
         - OE-SANDBOX-CONCEPT-oe-interdisciplinary-model
@@ -3860,6 +3860,8 @@ concepts:
         doi: '10.1111/tops.12703'
       - text: 'Conant, R. C., & Ashby, W. R. (1970). Every good regulator of a system must be a model of that system. International Journal of Systems Science, 1(2), 89-97.'
         doi: '10.1080/00207727008920220'
+      - text: 'Giere, R. N. (2004). How models are used to represent reality. Philosophy of Science, 71(5), 742-752.'
+        doi: '10.1086/425063'
     extensions:
       oe:origin:
         source: RFC-0043, world models in science education
@@ -3878,7 +3880,7 @@ concepts:
     definitions:
       en:
         general: >-
-          A world model, or a set of connected models, that a community has made explicit, that people other than its holders can check against the world, that says what it leaves out and how sure it is, and that is changed when checks fail. Each of these comes in degrees. Anyone who draws a line between scientific and other world models should say where it is drawn. Wording for students: a shared account of how something works that others can test and correct.
+          A world model, or a set of connected models, that a community has made explicit and that people other than its authors put to the test against rival models. It says what it leaves out and how sure it is, and it is changed when it fails. A model can be held in this way and still turn out to be wrong. Scientific models share such features in overlapping ways and in degrees. Anyone who draws a line between scientific and other world models should say where it is drawn. Wording for students: a shared account of how something works that others can test against other accounts and correct.
     relations:
       skos:broader:
         - OE-SANDBOX-CONCEPT-oe-interdisciplinary-world-model
@@ -3898,6 +3900,8 @@ concepts:
         doi: '10.1080/095006900289976'
       - text: 'Dubova, M., & Goldstone, R. L. (2023). Carving joints into nature: reengineering scientific concepts in light of concept-laden evidence. Trends in Cognitive Sciences, 27(7), 656-670.'
         doi: '10.1016/j.tics.2023.04.006'
+      - text: 'Kampourakis, K. (2016). The general aspects conceptualization as a pragmatic and effective means to introducing students to nature of science. Journal of Research in Science Teaching.'
+        doi: '10.1002/tea.21305'
     extensions:
       oe:origin:
         source: RFC-0043, world models in science education

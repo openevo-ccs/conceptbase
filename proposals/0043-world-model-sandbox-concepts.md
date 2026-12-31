@@ -16,8 +16,8 @@ Three sandbox concepts in `OE-INTERDISCIPLINARY-v1.0.0`, each under `www.w3id.or
 
 | Concept | Meaning in one line |
 |---|---|
-| World Model | What is held about how part of the world works, usable for guessing, explaining and choosing in new cases. |
-| Scientific World Model | A world model, or a set of them, that a community has made explicit, can check, states the limits of and corrects. |
+| World Model | What is used to stand for part of the world, for guessing, explaining and choosing in new cases. |
+| Scientific World Model | A world model, or a set of them, that a community has made explicit and tests against rivals, states the limits of and corrects. |
 | Worldview | Assumptions about what exists, how things work and what matters. |
 
 The wording of each is this proposal's own. The cited works use or study these ideas and do not supply the definitions.

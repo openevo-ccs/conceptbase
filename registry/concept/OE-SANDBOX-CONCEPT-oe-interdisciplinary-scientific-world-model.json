@@ -7,12 +7,16 @@
     {
       "text": "Dubova, M., & Goldstone, R. L. (2023). Carving joints into nature: reengineering scientific concepts in light of concept-laden evidence. Trends in Cognitive Sciences, 27(7), 656-670.",
       "doi": "10.1016/j.tics.2023.04.006"
+    },
+    {
+      "text": "Kampourakis, K. (2016). The general aspects conceptualization as a pragmatic and effective means to introducing students to nature of science. Journal of Research in Science Teaching.",
+      "doi": "10.1002/tea.21305"
     }
   ],
   "definedInVocabulary": "OE-INTERDISCIPLINARY-v1.0.0",
   "definitions": {
     "en": {
-      "general": "A world model, or a set of connected models, that a community has made explicit, that people other than its holders can check against the world, that says what it leaves out and how sure it is, and that is changed when checks fail. Each of these comes in degrees. Anyone who draws a line between scientific and other world models should say where it is drawn. Wording for students: a shared account of how something works that others can test and correct.\n"
+      "general": "A world model, or a set of connected models, that a community has made explicit and that people other than its authors put to the test against rival models. It says what it leaves out and how sure it is, and it is changed when it fails. A model can be held in this way and still turn out to be wrong. Scientific models share such features in overlapping ways and in degrees. Anyone who draws a line between scientific and other world models should say where it is drawn. Wording for students: a shared account of how something works that others can test against other accounts and correct.\n"
     }
   },
   "examples": [
