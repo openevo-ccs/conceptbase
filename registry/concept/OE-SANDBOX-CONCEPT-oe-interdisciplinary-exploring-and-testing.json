@@ -1,0 +1,51 @@
+{
+  "citations": [
+    {
+      "doi": "10.1037/0012-1649.43.4.1045",
+      "text": "Schulz, L. E., & Bonawitz, E. B. (2007). Serious fun: preschoolers engage in more exploratory play when evidence is confounded. Developmental Psychology, 43(4), 1045-1050."
+    },
+    {
+      "doi": "10.1016/j.cognition.2011.03.003",
+      "text": "Cook, C., Goodman, N. D., & Schulz, L. E. (2011). Where science starts: spontaneous experiments in preschoolers' exploratory play. Cognition, 120(3), 341-349."
+    }
+  ],
+  "definedInVocabulary": "OE-INTERDISCIPLINARY-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "Acting on things to find something out: trying, looking, changing something and watching what happens, and checking an idea against the result."
+    }
+  },
+  "examples": [
+    "A preschooler keeps playing with a toy whose workings are still unclear instead of switching to a new one.",
+    "A class gives two bean plants the same water and soil, changes only the light, and compares them."
+  ],
+  "extensions": {
+    "oe:origin": {
+      "definitionAuthorship": "AI draft of 2026-12-31, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "RFC-0042, abilities behind science"
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-oe-interdisciplinary-exploring-and-testing",
+  "labels": {
+    "en": "Exploring and Testing"
+  },
+  "nonExamples": [
+    "Following a recipe step by step with no open question about what will happen."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-scientificality",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-causal-reasoning",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-weighing-evidence",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-agent-based-modeling"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2026-12-31",
+    "expiresOn": "2027-12-31",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}
