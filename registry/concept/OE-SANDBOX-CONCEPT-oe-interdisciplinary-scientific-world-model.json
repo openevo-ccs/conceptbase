@@ -1,0 +1,55 @@
+{
+  "citations": [
+    {
+      "text": "Greca, I. M., & Moreira, M. A. (2000). Mental models, conceptual models, and modelling. International Journal of Science Education, 22(1), 1-11.",
+      "doi": "10.1080/095006900289976"
+    },
+    {
+      "text": "Dubova, M., & Goldstone, R. L. (2023). Carving joints into nature: reengineering scientific concepts in light of concept-laden evidence. Trends in Cognitive Sciences, 27(7), 656-670.",
+      "doi": "10.1016/j.tics.2023.04.006"
+    }
+  ],
+  "definedInVocabulary": "OE-INTERDISCIPLINARY-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "A world model, or a set of connected models, that a community has made explicit, that people other than its holders can check against the world, that says what it leaves out and how sure it is, and that is changed when checks fail. Each of these comes in degrees. Anyone who draws a line between scientific and other world models should say where it is drawn. Wording for students: a shared account of how something works that others can test and correct.\n"
+    }
+  },
+  "examples": [
+    "Accounts of how traits change in a population over generations, written as words, diagrams and equations and tested in many studies.",
+    "A class's causal map of why a pond turns green, revised after the class tests two of its links."
+  ],
+  "extensions": {
+    "oe:origin": {
+      "source": "RFC-0043, world models in science education",
+      "definitionAuthorship": "AI draft of 2026-12-31, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review."
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-oe-interdisciplinary-scientific-world-model",
+  "labels": {
+    "en": "Scientific World Model"
+  },
+  "nonExamples": [
+    "A private hunch that is never said or checked.",
+    "An account that stays the same whatever is observed."
+  ],
+  "relations": {
+    "skos:broader": [
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-world-model"
+    ],
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-scientificality",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-model",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-weighing-evidence",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-explaining-and-arguing"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2026-12-31",
+    "expiresOn": "2027-12-31",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

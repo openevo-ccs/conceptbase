@@ -19,7 +19,9 @@
   },
   "relations": {
     "skos:related": [
-      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-agent-based-modeling"
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-agent-based-modeling",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-world-model",
+      "OE-SANDBOX-CONCEPT-oe-interdisciplinary-scientific-world-model"
     ]
   },
   "sandboxMeta": {
