@@ -1,0 +1,38 @@
+{
+  "definedInVocabulary": "CURRICULUM-STUDIES-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "Software whose code everyone may read, use, change and share under the terms of its license."
+    }
+  },
+  "examples": [
+    "A university installs the software and adds a function for its own courses."
+  ],
+  "extensions": {
+    "oe:origin": {
+      "definitionAuthorship": "AI draft of 2027-01-01, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "RFC-0044, terms of computational curriculum studies"
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-curriculum-studies-open-source-software",
+  "labels": {
+    "en": "Open-Source Software"
+  },
+  "nonExamples": [
+    "A free app whose code is not published."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-curriculum-studies-federated-design",
+      "OE-SANDBOX-CONCEPT-curriculum-studies-interoperability"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2027-01-01",
+    "expiresOn": "2028-01-01",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

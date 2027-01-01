@@ -1,0 +1,55 @@
+{
+  "aliases": {
+    "en": [
+      "FAIR data"
+    ]
+  },
+  "citations": [
+    {
+      "doi": "10.1038/sdata.2016.18",
+      "text": "Wilkinson, M. D., Dumontier, M., Aalbersberg, I. J., Appleton, G., Axton, M., Baak, A., et al. (2016). The FAIR Guiding Principles for scientific data management and stewardship. Scientific Data, 3, 160018."
+    }
+  ],
+  "definedInVocabulary": "CURRICULUM-STUDIES-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "Four principles for data: findable, accessible, interoperable and reusable. They apply to use by people and by computer programs. FAIR data can have restricted access when the conditions are stated."
+    }
+  },
+  "examples": [
+    "A data set has an identifier, a description, a standard format and a license."
+  ],
+  "extensions": {
+    "oe:origin": {
+      "definitionAuthorship": "AI draft of 2027-01-01, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "RFC-0044, terms of computational curriculum studies"
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-curriculum-studies-fair-principles",
+  "labels": {
+    "en": "FAIR Principles"
+  },
+  "nonExamples": [
+    "A table in a private folder without a description."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-curriculum-studies-fair-theory",
+      "OE-SANDBOX-CONCEPT-curriculum-studies-information-science",
+      "OE-SANDBOX-CONCEPT-curriculum-studies-interoperability",
+      "OE-SANDBOX-CONCEPT-curriculum-studies-learning-progression-model",
+      "OE-SANDBOX-CONCEPT-curriculum-studies-metadata",
+      "OE-SANDBOX-CONCEPT-curriculum-studies-neurosymbolic-ai",
+      "OE-SANDBOX-CONCEPT-curriculum-studies-permanent-identifier",
+      "OE-SANDBOX-CONCEPT-curriculum-studies-provenance"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2027-01-01",
+    "expiresOn": "2028-01-01",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

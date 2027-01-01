@@ -1,0 +1,43 @@
+{
+  "aliases": {
+    "en": [
+      "MCP"
+    ]
+  },
+  "definedInVocabulary": "CURRICULUM-STUDIES-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "An open standard that connects AI assistants with data sources and tools."
+    }
+  },
+  "examples": [
+    "An AI assistant looks up a definition in ConceptBase before it answers."
+  ],
+  "extensions": {
+    "oe:origin": {
+      "definitionAuthorship": "AI draft of 2027-01-01, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "RFC-0044, terms of computational curriculum studies"
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-curriculum-studies-model-context-protocol",
+  "labels": {
+    "en": "Model Context Protocol"
+  },
+  "nonExamples": [
+    "A person copies a definition into a chat window."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-curriculum-studies-agentic-ai",
+      "OE-SANDBOX-CONCEPT-curriculum-studies-interoperability"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2027-01-01",
+    "expiresOn": "2028-01-01",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

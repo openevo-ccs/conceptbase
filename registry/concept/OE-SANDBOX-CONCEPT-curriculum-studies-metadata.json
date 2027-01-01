@@ -1,0 +1,42 @@
+{
+  "definedInVocabulary": "CURRICULUM-STUDIES-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "Information about a record, such as its source, author, date, language and license."
+    }
+  },
+  "examples": [
+    "The entry of a book in a library catalog."
+  ],
+  "extensions": {
+    "oe:origin": {
+      "definitionAuthorship": "AI draft of 2027-01-01, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "RFC-0044, terms of computational curriculum studies"
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-curriculum-studies-metadata",
+  "labels": {
+    "en": "Metadata"
+  },
+  "nonExamples": [
+    "The text of the book."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-curriculum-studies-controlled-vocabulary",
+      "OE-SANDBOX-CONCEPT-curriculum-studies-fair-principles",
+      "OE-SANDBOX-CONCEPT-curriculum-studies-information-science",
+      "OE-SANDBOX-CONCEPT-curriculum-studies-machine-readable-data",
+      "OE-SANDBOX-CONCEPT-curriculum-studies-provenance",
+      "OE-SANDBOX-CONCEPT-curriculum-studies-record"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2027-01-01",
+    "expiresOn": "2028-01-01",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

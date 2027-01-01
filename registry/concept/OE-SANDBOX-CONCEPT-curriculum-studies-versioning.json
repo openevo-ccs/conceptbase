@@ -1,0 +1,39 @@
+{
+  "definedInVocabulary": "CURRICULUM-STUDIES-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "Keeping the earlier states of a record or curriculum, so that people can see what was changed, when and why."
+    }
+  },
+  "examples": [
+    "A team compares the unit plan of this year with the plan of last year."
+  ],
+  "extensions": {
+    "oe:origin": {
+      "definitionAuthorship": "AI draft of 2027-01-01, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "RFC-0044, terms of computational curriculum studies"
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-curriculum-studies-versioning",
+  "labels": {
+    "en": "Versioning"
+  },
+  "nonExamples": [
+    "Overwriting a file."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-curriculum-studies-fair-theory",
+      "OE-SANDBOX-CONCEPT-curriculum-studies-provenance",
+      "OE-SANDBOX-CONCEPT-curriculum-studies-record"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2027-01-01",
+    "expiresOn": "2028-01-01",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

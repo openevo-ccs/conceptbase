@@ -1,0 +1,51 @@
+{
+  "citations": [
+    {
+      "doi": "10.1080/0022027042000294682",
+      "text": "Schmidt, W. H., Wang, H. C., & McKnight, C. C. (2005). Curriculum coherence: An examination of US mathematics and science content standards from an international perspective. Journal of Curriculum Studies, 37(5), 525–559."
+    },
+    {
+      "doi": "10.1002/sce.21525",
+      "text": "Jin, H., Mikeska, J. N., Hokayem, H., & Mavronikolas, E. (2019). Toward coherence in curriculum, instruction, and assessment: A review of learning progression literature. Science Education, 103(5), 1206–1234."
+    }
+  ],
+  "definedInVocabulary": "CURRICULUM-STUDIES-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "A kind of curriculum coherence that describes how learning builds across years. Some authors use the term differently (see Jin et al., 2019)."
+    }
+  },
+  "examples": [
+    "Students compare the behavior of animals in Grade 5 and explain differences between species with evolution in Grade 10."
+  ],
+  "extensions": {
+    "oe:origin": {
+      "definitionAuthorship": "AI draft of 2027-01-01, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "RFC-0044, terms of computational curriculum studies"
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-curriculum-studies-vertical-coherence",
+  "labels": {
+    "en": "Vertical Coherence"
+  },
+  "nonExamples": [
+    "Two subjects teach the same topic in the same month."
+  ],
+  "relations": {
+    "skos:broader": [
+      "OE-SANDBOX-CONCEPT-curriculum-studies-curriculum-coherence"
+    ],
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-curriculum-studies-horizontal-coherence",
+      "OE-SANDBOX-CONCEPT-curriculum-studies-learning-progression"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2027-01-01",
+    "expiresOn": "2028-01-01",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

@@ -1,0 +1,53 @@
+{
+  "aliases": {
+    "en": [
+      "Science of science",
+      "Meta-research"
+    ]
+  },
+  "citations": [
+    {
+      "doi": "10.1126/science.aao0185",
+      "text": "Fortunato, S., Bergstrom, C. T., Börner, K., Evans, J. A., Helbing, D., Milojević, S., et al. (2018). Science of science. Science, 359(6379), eaao0185."
+    },
+    {
+      "doi": "10.1371/journal.pbio.1002264",
+      "text": "Ioannidis, J. P. A., Fanelli, D., Dunne, D. D., & Goodman, S. N. (2015). Meta-research: Evaluation and improvement of research methods and practices. PLOS Biology, 13(10), e1002264."
+    }
+  ],
+  "definedInVocabulary": "CURRICULUM-STUDIES-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "The study of how research is organized and done, with the aim of improving it. It is also called science of science or meta-research."
+    }
+  },
+  "examples": [
+    "A study of which research topics cite each other."
+  ],
+  "extensions": {
+    "oe:origin": {
+      "definitionAuthorship": "AI draft of 2027-01-01, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "RFC-0044, terms of computational curriculum studies"
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-curriculum-studies-metascience",
+  "labels": {
+    "en": "Metascience"
+  },
+  "nonExamples": [
+    "A review that summarizes the results of several studies for teachers."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-curriculum-studies-network-science"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2027-01-01",
+    "expiresOn": "2028-01-01",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

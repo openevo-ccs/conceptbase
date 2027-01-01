@@ -1,0 +1,41 @@
+{
+  "definedInVocabulary": "CURRICULUM-STUDIES-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "AI programs that work on a task in several steps. They use tools, such as a search in a database, and adjust the next step to the result of the last one."
+    }
+  },
+  "examples": [
+    "An AI program searches a collection of curricula, compares the passages it finds and then searches again with better terms."
+  ],
+  "extensions": {
+    "oe:origin": {
+      "definitionAuthorship": "AI draft of 2027-01-01, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "RFC-0044, terms of computational curriculum studies"
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-curriculum-studies-agentic-ai",
+  "labels": {
+    "en": "Agentic AI"
+  },
+  "nonExamples": [
+    "A single answer of a language model to a single question."
+  ],
+  "relations": {
+    "skos:narrower": [
+      "OE-SANDBOX-CONCEPT-curriculum-studies-curriculum-agent"
+    ],
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-curriculum-studies-large-language-model",
+      "OE-SANDBOX-CONCEPT-curriculum-studies-model-context-protocol"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2027-01-01",
+    "expiresOn": "2028-01-01",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

@@ -1,0 +1,45 @@
+{
+  "aliases": {
+    "en": [
+      "ToS"
+    ]
+  },
+  "definedInVocabulary": "CURRICULUM-STUDIES-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "A set of statements about what schools are for, how they work and how they could be better. A person, a community, a group, a book or a research tradition can hold one."
+    }
+  },
+  "examples": [
+    "A school states that students should take part in decisions and that subjects should plan projects together."
+  ],
+  "extensions": {
+    "oe:origin": {
+      "definitionAuthorship": "AI draft of 2027-01-01, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "RFC-0044, terms of computational curriculum studies"
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-curriculum-studies-theory-of-schooling",
+  "labels": {
+    "en": "Theory of Schooling"
+  },
+  "nonExamples": [
+    "A list of school rules without a statement about their purpose."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-curriculum-studies-curriculum-coherence",
+      "OE-SANDBOX-CONCEPT-curriculum-studies-instructional-program-coherence",
+      "OE-SANDBOX-CONCEPT-curriculum-studies-fair-theory",
+      "OE-SANDBOX-CONCEPT-curriculum-studies-project-space"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2027-01-01",
+    "expiresOn": "2028-01-01",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

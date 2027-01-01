@@ -1,0 +1,1129 @@
+# ============================================================================
+# OpenEvo ConceptBase: Controlled Vocabulary CURRICULUM-STUDIES
+# ============================================================================
+# Path: /vocabularies/CURRICULUM-STUDIES-v1.0.0.yaml
+#
+# Terms that describe curricula as data and the work with them: kinds of
+# coherence, learning progressions, FAIR data and theory, knowledge graphs,
+# AI methods and the research fields involved. Added by RFC-0044 together
+# with the glossary of the OpenLPM technical document, so that the glossary
+# and the registry use the same definitions.
+#
+# All entries are sandbox concepts. Terms that name a method (metamodeling,
+# human-machine validation, similarity and distance measures, design-based
+# research) have their records in MethodsBase.
+# ============================================================================
+
+meta:
+  id: CURRICULUM-STUDIES
+  version: 1.0.0
+  status: proposed
+  scope: >
+    Terms of computational curriculum studies: coherence, learning
+    progressions, theories of schooling, FAIR data, linked data, AI methods
+    and the research fields that contribute to this work.
+  discipline: curriculum studies
+  license: CC-BY-NC-SA-4.0
+  authors:
+    - name: OpenEvo ConceptBase Maintainers
+  conformsTo: OE-SCHEMA-CONCEPT-v1.0.0
+  phase: 1
+
+concepts:
+- id: OE-SANDBOX-CONCEPT-curriculum-studies-academic-standards-exchange-format
+  type: oe:Concept
+  sandboxMeta:
+    created: '2027-01-01'
+    expiresOn: '2028-01-01'
+    status: active
+  version: 0.1.0
+  definedInVocabulary: CURRICULUM-STUDIES-v1.0.0
+  labels:
+    en: Competencies and Academic Standards Exchange
+  aliases:
+    en:
+    - CASE
+  definitions:
+    en:
+      general: An international format for the exchange of academic standards and competencies between computer systems. It was developed by the organization 1EdTech.
+  relations:
+    skos:related:
+    - OE-SANDBOX-CONCEPT-curriculum-studies-interoperability
+    - OE-SANDBOX-CONCEPT-curriculum-studies-machine-readable-data
+  examples:
+  - 'A state publishes its science standards in this format, and a school platform imports them.'
+  nonExamples:
+  - 'A standards document as a PDF file.'
+  extensions:
+    oe:origin:
+      source: RFC-0044, terms of computational curriculum studies
+      definitionAuthorship: AI draft of 2027-01-01, awaiting review
+      reviewLabel: Drafted with AI assistance, open for review.
+- id: OE-SANDBOX-CONCEPT-curriculum-studies-agentic-ai
+  type: oe:Concept
+  sandboxMeta:
+    created: '2027-01-01'
+    expiresOn: '2028-01-01'
+    status: active
+  version: 0.1.0
+  definedInVocabulary: CURRICULUM-STUDIES-v1.0.0
+  labels:
+    en: Agentic AI
+  definitions:
+    en:
+      general: AI programs that work on a task in several steps. They use tools, such as a search in a database, and adjust the next step to the result of the last one.
+  relations:
+    skos:narrower:
+    - OE-SANDBOX-CONCEPT-curriculum-studies-curriculum-agent
+    skos:related:
+    - OE-SANDBOX-CONCEPT-curriculum-studies-large-language-model
+    - OE-SANDBOX-CONCEPT-curriculum-studies-model-context-protocol
+  examples:
+  - 'An AI program searches a collection of curricula, compares the passages it finds and then searches again with better terms.'
+  nonExamples:
+  - 'A single answer of a language model to a single question.'
+  extensions:
+    oe:origin:
+      source: RFC-0044, terms of computational curriculum studies
+      definitionAuthorship: AI draft of 2027-01-01, awaiting review
+      reviewLabel: Drafted with AI assistance, open for review.
+- id: OE-SANDBOX-CONCEPT-curriculum-studies-base-repository
+  type: oe:Concept
+  sandboxMeta:
+    created: '2027-01-01'
+    expiresOn: '2028-01-01'
+    status: active
+  version: 0.1.0
+  definedInVocabulary: CURRICULUM-STUDIES-v1.0.0
+  labels:
+    en: Base Repository
+  definitions:
+    en:
+      general: A curated collection of records of one type, such as concepts, theories or publications. Each record has a permanent identifier and can be linked with records in other repositories.
+  relations:
+    skos:related:
+    - OE-SANDBOX-CONCEPT-curriculum-studies-knowledge-graph
+    - OE-SANDBOX-CONCEPT-curriculum-studies-permanent-identifier
+    - OE-SANDBOX-CONCEPT-curriculum-studies-record
+  examples:
+  - 'ConceptBase contains concepts, and LiteratureBase contains publications.'
+  nonExamples:
+  - 'A folder with documents that have no identifiers and no links.'
+  extensions:
+    oe:origin:
+      source: RFC-0044, terms of computational curriculum studies
+      definitionAuthorship: AI draft of 2027-01-01, awaiting review
+      reviewLabel: Drafted with AI assistance, open for review.
+- id: OE-SANDBOX-CONCEPT-curriculum-studies-computational-curriculum-studies
+  type: oe:Concept
+  sandboxMeta:
+    created: '2027-01-01'
+    expiresOn: '2028-01-01'
+    status: active
+  version: 0.1.0
+  definedInVocabulary: CURRICULUM-STUDIES-v1.0.0
+  labels:
+    en: Computational Curriculum Studies
+  definitions:
+    en:
+      general: The study and design of curricula with computational methods, such as text analysis, network analysis and AI. These methods are combined with the questions and theories of curriculum studies.
+  relations:
+    skos:related:
+    - OE-SANDBOX-CONCEPT-curriculum-studies-computational-linguistics
+    - OE-SANDBOX-CONCEPT-curriculum-studies-curriculum-coherence
+    - OE-SANDBOX-CONCEPT-curriculum-studies-network-science
+  examples:
+  - 'Researchers compare how several states order the topics of biology across grades.'
+  nonExamples:
+  - 'Using a computer to print or store a curriculum.'
+  extensions:
+    oe:origin:
+      source: RFC-0044, terms of computational curriculum studies
+      definitionAuthorship: AI draft of 2027-01-01, awaiting review
+      reviewLabel: Drafted with AI assistance, open for review.
+- id: OE-SANDBOX-CONCEPT-curriculum-studies-computational-linguistics
+  type: oe:Concept
+  sandboxMeta:
+    created: '2027-01-01'
+    expiresOn: '2028-01-01'
+    status: active
+  version: 0.1.0
+  definedInVocabulary: CURRICULUM-STUDIES-v1.0.0
+  labels:
+    en: Computational Linguistics
+  definitions:
+    en:
+      general: The scientific study of language with computational models and methods. It investigates, for example, how the meaning of a word depends on the words around it.
+  relations:
+    skos:related:
+    - OE-SANDBOX-CONCEPT-curriculum-studies-computational-curriculum-studies
+    - OE-SANDBOX-CONCEPT-curriculum-studies-natural-language-processing
+  examples:
+  - 'A study compares the meaning of the word competition in biology and economics curricula.'
+  extensions:
+    oe:origin:
+      source: RFC-0044, terms of computational curriculum studies
+      definitionAuthorship: AI draft of 2027-01-01, awaiting review
+      reviewLabel: Drafted with AI assistance, open for review.
+- id: OE-SANDBOX-CONCEPT-curriculum-studies-controlled-vocabulary
+  type: oe:Concept
+  sandboxMeta:
+    created: '2027-01-01'
+    expiresOn: '2028-01-01'
+    status: active
+  version: 0.1.0
+  definedInVocabulary: CURRICULUM-STUDIES-v1.0.0
+  labels:
+    en: Controlled Vocabulary
+  definitions:
+    en:
+      general: An agreed list of terms with definitions. It is used to describe records in a consistent way.
+  relations:
+    skos:related:
+    - OE-SANDBOX-CONCEPT-curriculum-studies-interoperability
+    - OE-SANDBOX-CONCEPT-curriculum-studies-metadata
+    - OE-SANDBOX-CONCEPT-curriculum-studies-ontology
+  examples:
+  - 'A fixed list of school subjects that every project uses in the same form.'
+  nonExamples:
+  - 'Free keywords that every author chooses alone.'
+  extensions:
+    oe:origin:
+      source: RFC-0044, terms of computational curriculum studies
+      definitionAuthorship: AI draft of 2027-01-01, awaiting review
+      reviewLabel: Drafted with AI assistance, open for review.
+- id: OE-SANDBOX-CONCEPT-curriculum-studies-curriculum-agent
+  type: oe:Concept
+  sandboxMeta:
+    created: '2027-01-01'
+    expiresOn: '2028-01-01'
+    status: active
+  version: 0.1.0
+  definedInVocabulary: CURRICULUM-STUDIES-v1.0.0
+  labels:
+    en: Curriculum Agent
+  definitions:
+    en:
+      general: An AI program with a defined role in curriculum work, such as finding sources, comparing curricula or criticizing a draft. People judge its proposals.
+  relations:
+    skos:broader:
+    - OE-SANDBOX-CONCEPT-curriculum-studies-agentic-ai
+    skos:related:
+    - OE-SANDBOX-CONCEPT-curriculum-studies-large-language-model
+  examples:
+  - 'An agent reads a unit plan and lists goals that have no matching learning activity.'
+  nonExamples:
+  - 'A general chatbot without a defined role or access to records.'
+  extensions:
+    oe:origin:
+      source: RFC-0044, terms of computational curriculum studies
+      definitionAuthorship: AI draft of 2027-01-01, awaiting review
+      reviewLabel: Drafted with AI assistance, open for review.
+- id: OE-SANDBOX-CONCEPT-curriculum-studies-curriculum-coherence
+  type: oe:Concept
+  sandboxMeta:
+    created: '2027-01-01'
+    expiresOn: '2028-01-01'
+    status: active
+  version: 0.1.0
+  definedInVocabulary: CURRICULUM-STUDIES-v1.0.0
+  labels:
+    en: Curriculum Coherence
+  aliases:
+    en:
+    - Coherence
+  definitions:
+    en:
+      general: How well the parts of a curriculum fit together. The parts can be topics, goals, subjects, grades, teaching materials and assessments.
+  relations:
+    skos:narrower:
+    - OE-SANDBOX-CONCEPT-curriculum-studies-vertical-coherence
+    - OE-SANDBOX-CONCEPT-curriculum-studies-horizontal-coherence
+    skos:related:
+    - OE-SANDBOX-CONCEPT-curriculum-studies-computational-curriculum-studies
+    - OE-SANDBOX-CONCEPT-curriculum-studies-instructional-program-coherence
+    - OE-SANDBOX-CONCEPT-curriculum-studies-learning-progression
+    - OE-SANDBOX-CONCEPT-curriculum-studies-theory-of-schooling
+  examples:
+  - 'A topic in Grade 9 uses a concept that students learned in Grade 7.'
+  nonExamples:
+  - 'A curriculum in which every document has the same layout, although the topics are unrelated.'
+  citations:
+  - text: 'Schmidt, W. H., Wang, H. C., & McKnight, C. C. (2005). Curriculum coherence: An examination of US mathematics and science content standards from an international perspective. Journal of Curriculum Studies, 37(5), 525–559.'
+    doi: 10.1080/0022027042000294682
+  - text: 'Jin, H., Mikeska, J. N., Hokayem, H., & Mavronikolas, E. (2019). Toward coherence in curriculum, instruction, and assessment: A review of learning progression literature. Science Education, 103(5), 1206–1234.'
+    doi: 10.1002/sce.21525
+  extensions:
+    oe:origin:
+      source: RFC-0044, terms of computational curriculum studies
+      definitionAuthorship: AI draft of 2027-01-01, awaiting review
+      reviewLabel: Drafted with AI assistance, open for review.
+- id: OE-SANDBOX-CONCEPT-curriculum-studies-vertical-coherence
+  type: oe:Concept
+  sandboxMeta:
+    created: '2027-01-01'
+    expiresOn: '2028-01-01'
+    status: active
+  version: 0.1.0
+  definedInVocabulary: CURRICULUM-STUDIES-v1.0.0
+  labels:
+    en: Vertical Coherence
+  definitions:
+    en:
+      general: A kind of curriculum coherence that describes how learning builds across years. Some authors use the term differently (see Jin et al., 2019).
+  relations:
+    skos:broader:
+    - OE-SANDBOX-CONCEPT-curriculum-studies-curriculum-coherence
+    skos:related:
+    - OE-SANDBOX-CONCEPT-curriculum-studies-horizontal-coherence
+    - OE-SANDBOX-CONCEPT-curriculum-studies-learning-progression
+  examples:
+  - 'Students compare the behavior of animals in Grade 5 and explain differences between species with evolution in Grade 10.'
+  nonExamples:
+  - 'Two subjects teach the same topic in the same month.'
+  citations:
+  - text: 'Schmidt, W. H., Wang, H. C., & McKnight, C. C. (2005). Curriculum coherence: An examination of US mathematics and science content standards from an international perspective. Journal of Curriculum Studies, 37(5), 525–559.'
+    doi: 10.1080/0022027042000294682
+  - text: 'Jin, H., Mikeska, J. N., Hokayem, H., & Mavronikolas, E. (2019). Toward coherence in curriculum, instruction, and assessment: A review of learning progression literature. Science Education, 103(5), 1206–1234.'
+    doi: 10.1002/sce.21525
+  extensions:
+    oe:origin:
+      source: RFC-0044, terms of computational curriculum studies
+      definitionAuthorship: AI draft of 2027-01-01, awaiting review
+      reviewLabel: Drafted with AI assistance, open for review.
+- id: OE-SANDBOX-CONCEPT-curriculum-studies-horizontal-coherence
+  type: oe:Concept
+  sandboxMeta:
+    created: '2027-01-01'
+    expiresOn: '2028-01-01'
+    status: active
+  version: 0.1.0
+  definedInVocabulary: CURRICULUM-STUDIES-v1.0.0
+  labels:
+    en: Horizontal Coherence
+  definitions:
+    en:
+      general: A kind of curriculum coherence that describes how subjects or parallel topics connect within the same year. Some authors use the term differently (see Jin et al., 2019).
+  relations:
+    skos:broader:
+    - OE-SANDBOX-CONCEPT-curriculum-studies-curriculum-coherence
+    skos:related:
+    - OE-SANDBOX-CONCEPT-curriculum-studies-vertical-coherence
+  examples:
+  - 'Biology and ethics teach human cooperation in the same term and refer to each other.'
+  nonExamples:
+  - 'A topic returns in the same subject two years later.'
+  citations:
+  - text: 'Jin, H., Mikeska, J. N., Hokayem, H., & Mavronikolas, E. (2019). Toward coherence in curriculum, instruction, and assessment: A review of learning progression literature. Science Education, 103(5), 1206–1234.'
+    doi: 10.1002/sce.21525
+  extensions:
+    oe:origin:
+      source: RFC-0044, terms of computational curriculum studies
+      definitionAuthorship: AI draft of 2027-01-01, awaiting review
+      reviewLabel: Drafted with AI assistance, open for review.
+- id: OE-SANDBOX-CONCEPT-curriculum-studies-instructional-program-coherence
+  type: oe:Concept
+  sandboxMeta:
+    created: '2027-01-01'
+    expiresOn: '2028-01-01'
+    status: active
+  version: 0.1.0
+  definedInVocabulary: CURRICULUM-STUDIES-v1.0.0
+  labels:
+    en: Instructional Program Coherence
+  aliases:
+    en:
+    - Program coherence
+  definitions:
+    en:
+      general: How far the programs for students and staff of a school follow a common framework over time. The framework guides curriculum, teaching, assessment and learning climate. Working conditions and resources support it.
+  relations:
+    skos:related:
+    - OE-SANDBOX-CONCEPT-curriculum-studies-curriculum-coherence
+    - OE-SANDBOX-CONCEPT-curriculum-studies-theory-of-schooling
+  examples:
+  - 'A school aligns its staff training, timetable and teaching materials with one shared approach to reading.'
+  nonExamples:
+  - 'A school starts many separate programs that compete for the time of the teachers.'
+  citations:
+  - text: 'Newmann, F. M., Smith, B., Allensworth, E., & Bryk, A. S. (2001). Instructional program coherence: What it is and why it should guide school improvement policy. Educational Evaluation and Policy Analysis, 23(4), 297–321.'
+    doi: 10.3102/01623737023004297
+  extensions:
+    oe:origin:
+      source: RFC-0044, terms of computational curriculum studies
+      definitionAuthorship: AI draft of 2027-01-01, awaiting review
+      reviewLabel: Drafted with AI assistance, open for review.
+- id: OE-SANDBOX-CONCEPT-curriculum-studies-fair-principles
+  type: oe:Concept
+  sandboxMeta:
+    created: '2027-01-01'
+    expiresOn: '2028-01-01'
+    status: active
+  version: 0.1.0
+  definedInVocabulary: CURRICULUM-STUDIES-v1.0.0
+  labels:
+    en: FAIR Principles
+  aliases:
+    en:
+    - FAIR data
+  definitions:
+    en:
+      general: 'Four principles for data: findable, accessible, interoperable and reusable. They apply to use by people and by computer programs. FAIR data can have restricted access when the conditions are stated.'
+  relations:
+    skos:related:
+    - OE-SANDBOX-CONCEPT-curriculum-studies-fair-theory
+    - OE-SANDBOX-CONCEPT-curriculum-studies-information-science
+    - OE-SANDBOX-CONCEPT-curriculum-studies-interoperability
+    - OE-SANDBOX-CONCEPT-curriculum-studies-learning-progression-model
+    - OE-SANDBOX-CONCEPT-curriculum-studies-metadata
+    - OE-SANDBOX-CONCEPT-curriculum-studies-neurosymbolic-ai
+    - OE-SANDBOX-CONCEPT-curriculum-studies-permanent-identifier
+    - OE-SANDBOX-CONCEPT-curriculum-studies-provenance
+  examples:
+  - 'A data set has an identifier, a description, a standard format and a license.'
+  nonExamples:
+  - 'A table in a private folder without a description.'
+  citations:
+  - text: 'Wilkinson, M. D., Dumontier, M., Aalbersberg, I. J., Appleton, G., Axton, M., Baak, A., et al. (2016). The FAIR Guiding Principles for scientific data management and stewardship. Scientific Data, 3, 160018.'
+    doi: 10.1038/sdata.2016.18
+  extensions:
+    oe:origin:
+      source: RFC-0044, terms of computational curriculum studies
+      definitionAuthorship: AI draft of 2027-01-01, awaiting review
+      reviewLabel: Drafted with AI assistance, open for review.
+- id: OE-SANDBOX-CONCEPT-curriculum-studies-fair-theory
+  type: oe:Concept
+  sandboxMeta:
+    created: '2027-01-01'
+    expiresOn: '2028-01-01'
+    status: active
+  version: 0.1.0
+  definedInVocabulary: CURRICULUM-STUDIES-v1.0.0
+  labels:
+    en: FAIR Theory
+  definitions:
+    en:
+      general: A theory that is described as a findable, accessible, interoperable and reusable object, so that people can share it and improve it step by step.
+  relations:
+    skos:related:
+    - OE-SANDBOX-CONCEPT-curriculum-studies-fair-principles
+    - OE-SANDBOX-CONCEPT-curriculum-studies-theory-of-schooling
+    - OE-SANDBOX-CONCEPT-curriculum-studies-versioning
+  examples:
+  - 'The statements of a theory are published with identifiers, sources and versions.'
+  nonExamples:
+  - 'A theory that is mentioned in a paper without stating its assumptions.'
+  citations:
+  - text: 'Van Lissa, C. J., Peikert, A., Ernst, M. S., van Dongen, N. N. N., Schönbrodt, F. D., & Brandmaier, A. M. (2026). To be FAIR: Theory specification needs an update. Perspectives on Psychological Science, 21(2), 173–191.'
+    doi: 10.1177/17456916251401850
+  extensions:
+    oe:origin:
+      source: RFC-0044, terms of computational curriculum studies
+      definitionAuthorship: AI draft of 2027-01-01, awaiting review
+      reviewLabel: Drafted with AI assistance, open for review.
+- id: OE-SANDBOX-CONCEPT-curriculum-studies-federated-design
+  type: oe:Concept
+  sandboxMeta:
+    created: '2027-01-01'
+    expiresOn: '2028-01-01'
+    status: active
+  version: 0.1.0
+  definedInVocabulary: CURRICULUM-STUDIES-v1.0.0
+  labels:
+    en: Federated Design
+  definitions:
+    en:
+      general: A way to connect independent projects. Each project keeps its own data and rules, and shared identifiers and formats allow the projects to use each other’s records.
+  relations:
+    skos:related:
+    - OE-SANDBOX-CONCEPT-curriculum-studies-interoperability
+    - OE-SANDBOX-CONCEPT-curriculum-studies-open-source-software
+    - OE-SANDBOX-CONCEPT-curriculum-studies-permanent-identifier
+    - OE-SANDBOX-CONCEPT-curriculum-studies-project-space
+  examples:
+  - 'Two school networks adapt a unit from each other and keep their own goals.'
+  nonExamples:
+  - 'One central database in which a single group decides about all content.'
+  extensions:
+    oe:origin:
+      source: RFC-0044, terms of computational curriculum studies
+      definitionAuthorship: AI draft of 2027-01-01, awaiting review
+      reviewLabel: Drafted with AI assistance, open for review.
+- id: OE-SANDBOX-CONCEPT-curriculum-studies-information-science
+  type: oe:Concept
+  sandboxMeta:
+    created: '2027-01-01'
+    expiresOn: '2028-01-01'
+    status: active
+  version: 0.1.0
+  definedInVocabulary: CURRICULUM-STUDIES-v1.0.0
+  labels:
+    en: Information Science
+  definitions:
+    en:
+      general: The study of how information is created, organized, found, shared and used.
+  relations:
+    skos:related:
+    - OE-SANDBOX-CONCEPT-curriculum-studies-fair-principles
+    - OE-SANDBOX-CONCEPT-curriculum-studies-metadata
+    - OE-SANDBOX-CONCEPT-curriculum-studies-ontology
+  examples:
+  - 'Research on how teachers search for teaching materials.'
+  extensions:
+    oe:origin:
+      source: RFC-0044, terms of computational curriculum studies
+      definitionAuthorship: AI draft of 2027-01-01, awaiting review
+      reviewLabel: Drafted with AI assistance, open for review.
+- id: OE-SANDBOX-CONCEPT-curriculum-studies-interoperability
+  type: oe:Concept
+  sandboxMeta:
+    created: '2027-01-01'
+    expiresOn: '2028-01-01'
+    status: active
+  version: 0.1.0
+  definedInVocabulary: CURRICULUM-STUDIES-v1.0.0
+  labels:
+    en: Interoperability
+  definitions:
+    en:
+      general: The ability of different systems to exchange data and to use them without losing their meaning.
+  relations:
+    skos:related:
+    - OE-SANDBOX-CONCEPT-curriculum-studies-academic-standards-exchange-format
+    - OE-SANDBOX-CONCEPT-curriculum-studies-controlled-vocabulary
+    - OE-SANDBOX-CONCEPT-curriculum-studies-fair-principles
+    - OE-SANDBOX-CONCEPT-curriculum-studies-federated-design
+    - OE-SANDBOX-CONCEPT-curriculum-studies-machine-readable-data
+    - OE-SANDBOX-CONCEPT-curriculum-studies-model-context-protocol
+    - OE-SANDBOX-CONCEPT-curriculum-studies-open-source-software
+  examples:
+  - 'A school platform reads a state curriculum and recognizes its grades, topics and goals.'
+  nonExamples:
+  - 'Copying text by hand from one program into another.'
+  citations:
+  - text: 'Wilkinson, M. D., Dumontier, M., Aalbersberg, I. J., Appleton, G., Axton, M., Baak, A., et al. (2016). The FAIR Guiding Principles for scientific data management and stewardship. Scientific Data, 3, 160018.'
+    doi: 10.1038/sdata.2016.18
+  extensions:
+    oe:origin:
+      source: RFC-0044, terms of computational curriculum studies
+      definitionAuthorship: AI draft of 2027-01-01, awaiting review
+      reviewLabel: Drafted with AI assistance, open for review.
+- id: OE-SANDBOX-CONCEPT-curriculum-studies-knowledge-graph
+  type: oe:Concept
+  sandboxMeta:
+    created: '2027-01-01'
+    expiresOn: '2028-01-01'
+    status: active
+  version: 0.1.0
+  definedInVocabulary: CURRICULUM-STUDIES-v1.0.0
+  labels:
+    en: Knowledge Graph
+  definitions:
+    en:
+      general: A network of facts in which items such as concepts, lessons and publications are connected by named relations. People and programs can follow the relations from one item to the next.
+  relations:
+    skos:related:
+    - OE-SANDBOX-CONCEPT-curriculum-studies-base-repository
+    - OE-SANDBOX-CONCEPT-curriculum-studies-learning-progression-model
+    - OE-SANDBOX-CONCEPT-curriculum-studies-linked-data
+    - OE-SANDBOX-CONCEPT-curriculum-studies-network-science
+    - OE-SANDBOX-CONCEPT-curriculum-studies-neurosymbolic-ai
+    - OE-SANDBOX-CONCEPT-curriculum-studies-ontology
+  examples:
+  - 'A lesson addresses a concept, and the concept is explained in a publication.'
+  nonExamples:
+  - 'A list of lessons without relations.'
+  citations:
+  - text: 'Hogan, A., Blomqvist, E., Cochez, M., D’Amato, C., de Melo, G., Gutierrez, C., et al. (2021). Knowledge graphs. ACM Computing Surveys, 54(4), 1–37.'
+    doi: 10.1145/3447772
+  extensions:
+    oe:origin:
+      source: RFC-0044, terms of computational curriculum studies
+      definitionAuthorship: AI draft of 2027-01-01, awaiting review
+      reviewLabel: Drafted with AI assistance, open for review.
+- id: OE-SANDBOX-CONCEPT-curriculum-studies-large-language-model
+  type: oe:Concept
+  sandboxMeta:
+    created: '2027-01-01'
+    expiresOn: '2028-01-01'
+    status: active
+  version: 0.1.0
+  definedInVocabulary: CURRICULUM-STUDIES-v1.0.0
+  labels:
+    en: Large Language Model
+  aliases:
+    en:
+    - LLM
+  definitions:
+    en:
+      general: An AI model that was trained on large collections of text to predict how a text continues. It can answer questions, translate, summarize and draft text.
+  relations:
+    skos:related:
+    - OE-SANDBOX-CONCEPT-curriculum-studies-agentic-ai
+    - OE-SANDBOX-CONCEPT-curriculum-studies-curriculum-agent
+    - OE-SANDBOX-CONCEPT-curriculum-studies-natural-language-processing
+    - OE-SANDBOX-CONCEPT-curriculum-studies-neurosymbolic-ai
+  examples:
+  - 'A model drafts a worksheet from the description of a learning goal.'
+  nonExamples:
+  - 'A program that searches a text for an exact word.'
+  extensions:
+    oe:origin:
+      source: RFC-0044, terms of computational curriculum studies
+      definitionAuthorship: AI draft of 2027-01-01, awaiting review
+      reviewLabel: Drafted with AI assistance, open for review.
+- id: OE-SANDBOX-CONCEPT-curriculum-studies-learning-progression
+  type: oe:Concept
+  sandboxMeta:
+    created: '2027-01-01'
+    expiresOn: '2028-01-01'
+    status: active
+  version: 0.1.0
+  definedInVocabulary: CURRICULUM-STUDIES-v1.0.0
+  labels:
+    en: Learning Progression
+  aliases:
+    en:
+    - LP
+  definitions:
+    en:
+      general: A model of how student learning develops over an extended period of time.
+  relations:
+    skos:narrower:
+    - OE-SANDBOX-CONCEPT-curriculum-studies-learning-progression-model
+    skos:related:
+    - OE-SANDBOX-CONCEPT-curriculum-studies-curriculum-coherence
+    - OE-SANDBOX-CONCEPT-curriculum-studies-vertical-coherence
+  examples:
+  - 'A sequence from noticing differences between animals to explaining how populations change.'
+  nonExamples:
+  - 'A list of textbook chapters without an assumption about learning.'
+  citations:
+  - text: 'Lehrer, R., & Schauble, L. (2015). Learning progressions: The whole world is NOT a stage. Science Education, 99(3), 432–437.'
+    doi: 10.1002/sce.21168
+  - text: 'Duncan, R. G., & Hmelo-Silver, C. E. (2009). Learning progressions: Aligning curriculum, instruction, and assessment. Journal of Research in Science Teaching, 46(6), 606–609.'
+    doi: 10.1002/tea.20316
+  extensions:
+    oe:origin:
+      source: RFC-0044, terms of computational curriculum studies
+      definitionAuthorship: AI draft of 2027-01-01, awaiting review
+      reviewLabel: Drafted with AI assistance, open for review.
+- id: OE-SANDBOX-CONCEPT-curriculum-studies-learning-progression-model
+  type: oe:Concept
+  sandboxMeta:
+    created: '2027-01-01'
+    expiresOn: '2028-01-01'
+    status: active
+  version: 0.1.0
+  definedInVocabulary: CURRICULUM-STUDIES-v1.0.0
+  labels:
+    en: Learning Progression Model
+  aliases:
+    en:
+    - LPM
+  definitions:
+    en:
+      general: A model in structured form that describes how learning goals, concepts and levels build on each other. Its parts and their relations are separate records that people and programs can read. Official curricula can be stored in the same form.
+  relations:
+    skos:broader:
+    - OE-SANDBOX-CONCEPT-curriculum-studies-learning-progression
+    skos:related:
+    - OE-SANDBOX-CONCEPT-curriculum-studies-fair-principles
+    - OE-SANDBOX-CONCEPT-curriculum-studies-knowledge-graph
+  examples:
+  - 'The biology curriculum of a state as linked goals and concepts.'
+  nonExamples:
+  - 'A scanned curriculum document.'
+  extensions:
+    oe:origin:
+      source: RFC-0044, terms of computational curriculum studies
+      definitionAuthorship: AI draft of 2027-01-01, awaiting review
+      reviewLabel: Drafted with AI assistance, open for review.
+- id: OE-SANDBOX-CONCEPT-curriculum-studies-linked-data
+  type: oe:Concept
+  sandboxMeta:
+    created: '2027-01-01'
+    expiresOn: '2028-01-01'
+    status: active
+  version: 0.1.0
+  definedInVocabulary: CURRICULUM-STUDIES-v1.0.0
+  labels:
+    en: Linked Data
+  definitions:
+    en:
+      general: Data in which records refer to each other through identifiers and named relations.
+  relations:
+    skos:related:
+    - OE-SANDBOX-CONCEPT-curriculum-studies-knowledge-graph
+    - OE-SANDBOX-CONCEPT-curriculum-studies-permanent-identifier
+    - OE-SANDBOX-CONCEPT-curriculum-studies-record
+  examples:
+  - 'A lesson record contains the identifier of the concept that it addresses.'
+  nonExamples:
+  - 'A text that mentions a concept without saying which definition is meant.'
+  extensions:
+    oe:origin:
+      source: RFC-0044, terms of computational curriculum studies
+      definitionAuthorship: AI draft of 2027-01-01, awaiting review
+      reviewLabel: Drafted with AI assistance, open for review.
+- id: OE-SANDBOX-CONCEPT-curriculum-studies-machine-readable-data
+  type: oe:Concept
+  sandboxMeta:
+    created: '2027-01-01'
+    expiresOn: '2028-01-01'
+    status: active
+  version: 0.1.0
+  definedInVocabulary: CURRICULUM-STUDIES-v1.0.0
+  labels:
+    en: Machine-Readable Data
+  definitions:
+    en:
+      general: Data in a structure that a computer program can process without guessing what each part means.
+  relations:
+    skos:related:
+    - OE-SANDBOX-CONCEPT-curriculum-studies-academic-standards-exchange-format
+    - OE-SANDBOX-CONCEPT-curriculum-studies-interoperability
+    - OE-SANDBOX-CONCEPT-curriculum-studies-metadata
+    - OE-SANDBOX-CONCEPT-curriculum-studies-ontology
+  examples:
+  - 'A table that has separate columns for grade, subject and goal.'
+  nonExamples:
+  - 'A photograph of a curriculum page.'
+  extensions:
+    oe:origin:
+      source: RFC-0044, terms of computational curriculum studies
+      definitionAuthorship: AI draft of 2027-01-01, awaiting review
+      reviewLabel: Drafted with AI assistance, open for review.
+- id: OE-SANDBOX-CONCEPT-curriculum-studies-metadata
+  type: oe:Concept
+  sandboxMeta:
+    created: '2027-01-01'
+    expiresOn: '2028-01-01'
+    status: active
+  version: 0.1.0
+  definedInVocabulary: CURRICULUM-STUDIES-v1.0.0
+  labels:
+    en: Metadata
+  definitions:
+    en:
+      general: Information about a record, such as its source, author, date, language and license.
+  relations:
+    skos:related:
+    - OE-SANDBOX-CONCEPT-curriculum-studies-controlled-vocabulary
+    - OE-SANDBOX-CONCEPT-curriculum-studies-fair-principles
+    - OE-SANDBOX-CONCEPT-curriculum-studies-information-science
+    - OE-SANDBOX-CONCEPT-curriculum-studies-machine-readable-data
+    - OE-SANDBOX-CONCEPT-curriculum-studies-provenance
+    - OE-SANDBOX-CONCEPT-curriculum-studies-record
+  examples:
+  - 'The entry of a book in a library catalog.'
+  nonExamples:
+  - 'The text of the book.'
+  extensions:
+    oe:origin:
+      source: RFC-0044, terms of computational curriculum studies
+      definitionAuthorship: AI draft of 2027-01-01, awaiting review
+      reviewLabel: Drafted with AI assistance, open for review.
+- id: OE-SANDBOX-CONCEPT-curriculum-studies-metascience
+  type: oe:Concept
+  sandboxMeta:
+    created: '2027-01-01'
+    expiresOn: '2028-01-01'
+    status: active
+  version: 0.1.0
+  definedInVocabulary: CURRICULUM-STUDIES-v1.0.0
+  labels:
+    en: Metascience
+  aliases:
+    en:
+    - Science of science
+    - Meta-research
+  definitions:
+    en:
+      general: The study of how research is organized and done, with the aim of improving it. It is also called science of science or meta-research.
+  relations:
+    skos:related:
+    - OE-SANDBOX-CONCEPT-curriculum-studies-network-science
+  examples:
+  - 'A study of which research topics cite each other.'
+  nonExamples:
+  - 'A review that summarizes the results of several studies for teachers.'
+  citations:
+  - text: 'Fortunato, S., Bergstrom, C. T., Börner, K., Evans, J. A., Helbing, D., Milojević, S., et al. (2018). Science of science. Science, 359(6379), eaao0185.'
+    doi: 10.1126/science.aao0185
+  - text: 'Ioannidis, J. P. A., Fanelli, D., Dunne, D. D., & Goodman, S. N. (2015). Meta-research: Evaluation and improvement of research methods and practices. PLOS Biology, 13(10), e1002264.'
+    doi: 10.1371/journal.pbio.1002264
+  extensions:
+    oe:origin:
+      source: RFC-0044, terms of computational curriculum studies
+      definitionAuthorship: AI draft of 2027-01-01, awaiting review
+      reviewLabel: Drafted with AI assistance, open for review.
+- id: OE-SANDBOX-CONCEPT-curriculum-studies-model-context-protocol
+  type: oe:Concept
+  sandboxMeta:
+    created: '2027-01-01'
+    expiresOn: '2028-01-01'
+    status: active
+  version: 0.1.0
+  definedInVocabulary: CURRICULUM-STUDIES-v1.0.0
+  labels:
+    en: Model Context Protocol
+  aliases:
+    en:
+    - MCP
+  definitions:
+    en:
+      general: An open standard that connects AI assistants with data sources and tools.
+  relations:
+    skos:related:
+    - OE-SANDBOX-CONCEPT-curriculum-studies-agentic-ai
+    - OE-SANDBOX-CONCEPT-curriculum-studies-interoperability
+  examples:
+  - 'An AI assistant looks up a definition in ConceptBase before it answers.'
+  nonExamples:
+  - 'A person copies a definition into a chat window.'
+  extensions:
+    oe:origin:
+      source: RFC-0044, terms of computational curriculum studies
+      definitionAuthorship: AI draft of 2027-01-01, awaiting review
+      reviewLabel: Drafted with AI assistance, open for review.
+- id: OE-SANDBOX-CONCEPT-curriculum-studies-natural-language-processing
+  type: oe:Concept
+  sandboxMeta:
+    created: '2027-01-01'
+    expiresOn: '2028-01-01'
+    status: active
+  version: 0.1.0
+  definedInVocabulary: CURRICULUM-STUDIES-v1.0.0
+  labels:
+    en: Natural Language Processing
+  aliases:
+    en:
+    - NLP
+  definitions:
+    en:
+      general: Computer methods that read, compare or generate human language.
+  relations:
+    skos:related:
+    - OE-SANDBOX-CONCEPT-curriculum-studies-computational-linguistics
+    - OE-SANDBOX-CONCEPT-curriculum-studies-large-language-model
+  examples:
+  - 'A program finds passages with similar meaning in two curricula.'
+  extensions:
+    oe:origin:
+      source: RFC-0044, terms of computational curriculum studies
+      definitionAuthorship: AI draft of 2027-01-01, awaiting review
+      reviewLabel: Drafted with AI assistance, open for review.
+- id: OE-SANDBOX-CONCEPT-curriculum-studies-network-science
+  type: oe:Concept
+  sandboxMeta:
+    created: '2027-01-01'
+    expiresOn: '2028-01-01'
+    status: active
+  version: 0.1.0
+  definedInVocabulary: CURRICULUM-STUDIES-v1.0.0
+  labels:
+    en: Network Science
+  definitions:
+    en:
+      general: The study of systems as networks of items and connections. Its measures describe the position of an item and the structure of the whole network.
+  relations:
+    skos:related:
+    - OE-SANDBOX-CONCEPT-curriculum-studies-computational-curriculum-studies
+    - OE-SANDBOX-CONCEPT-curriculum-studies-knowledge-graph
+    - OE-SANDBOX-CONCEPT-curriculum-studies-metascience
+  examples:
+  - 'A study finds the concepts that connect many topics of a curriculum.'
+  citations:
+  - text: 'Siew, C. S. Q., Wulff, D. U., Beckage, N. M., & Kenett, Y. N. (2019). Cognitive network science: A review of research on cognition through the lens of network representations, processes, and dynamics. Complexity, 2019, 2108423.'
+    doi: 10.1155/2019/2108423
+  extensions:
+    oe:origin:
+      source: RFC-0044, terms of computational curriculum studies
+      definitionAuthorship: AI draft of 2027-01-01, awaiting review
+      reviewLabel: Drafted with AI assistance, open for review.
+- id: OE-SANDBOX-CONCEPT-curriculum-studies-neurosymbolic-ai
+  type: oe:Concept
+  sandboxMeta:
+    created: '2027-01-01'
+    expiresOn: '2028-01-01'
+    status: active
+  version: 0.1.0
+  definedInVocabulary: CURRICULUM-STUDIES-v1.0.0
+  labels:
+    en: Neurosymbolic AI
+  definitions:
+    en:
+      general: AI that combines a neural part with a symbolic part. The neural part, such as a language model, learns patterns from data. The symbolic part represents facts, relations and rules explicitly.
+  relations:
+    skos:related:
+    - OE-SANDBOX-CONCEPT-curriculum-studies-fair-principles
+    - OE-SANDBOX-CONCEPT-curriculum-studies-knowledge-graph
+    - OE-SANDBOX-CONCEPT-curriculum-studies-large-language-model
+  examples:
+  - 'A language model proposes a link, and a program checks it against the records of a knowledge graph.'
+  nonExamples:
+  - 'A language model that answers only from its training data.'
+  citations:
+  - text: 'Garcez, A. d., & Lamb, L. C. (2023). Neurosymbolic AI: The 3rd wave. Artificial Intelligence Review, 56(11), 12387–12406.'
+    doi: 10.1007/s10462-023-10448-w
+  extensions:
+    oe:origin:
+      source: RFC-0044, terms of computational curriculum studies
+      definitionAuthorship: AI draft of 2027-01-01, awaiting review
+      reviewLabel: Drafted with AI assistance, open for review.
+- id: OE-SANDBOX-CONCEPT-curriculum-studies-ontology
+  type: oe:Concept
+  sandboxMeta:
+    created: '2027-01-01'
+    expiresOn: '2028-01-01'
+    status: active
+  version: 0.1.0
+  definedInVocabulary: CURRICULUM-STUDIES-v1.0.0
+  labels:
+    en: Ontology
+  definitions:
+    en:
+      general: In information science, a formal description of the types of things in a field and the relations between them. In philosophy, the word refers to the study of what exists.
+  relations:
+    skos:related:
+    - OE-SANDBOX-CONCEPT-curriculum-studies-controlled-vocabulary
+    - OE-SANDBOX-CONCEPT-curriculum-studies-information-science
+    - OE-SANDBOX-CONCEPT-curriculum-studies-knowledge-graph
+    - OE-SANDBOX-CONCEPT-curriculum-studies-machine-readable-data
+  examples:
+  - 'A description that says a curriculum contains goals and that a goal addresses concepts.'
+  nonExamples:
+  - 'A glossary that defines terms without relations.'
+  extensions:
+    oe:origin:
+      source: RFC-0044, terms of computational curriculum studies
+      definitionAuthorship: AI draft of 2027-01-01, awaiting review
+      reviewLabel: Drafted with AI assistance, open for review.
+- id: OE-SANDBOX-CONCEPT-curriculum-studies-open-source-software
+  type: oe:Concept
+  sandboxMeta:
+    created: '2027-01-01'
+    expiresOn: '2028-01-01'
+    status: active
+  version: 0.1.0
+  definedInVocabulary: CURRICULUM-STUDIES-v1.0.0
+  labels:
+    en: Open-Source Software
+  definitions:
+    en:
+      general: Software whose code everyone may read, use, change and share under the terms of its license.
+  relations:
+    skos:related:
+    - OE-SANDBOX-CONCEPT-curriculum-studies-federated-design
+    - OE-SANDBOX-CONCEPT-curriculum-studies-interoperability
+  examples:
+  - 'A university installs the software and adds a function for its own courses.'
+  nonExamples:
+  - 'A free app whose code is not published.'
+  extensions:
+    oe:origin:
+      source: RFC-0044, terms of computational curriculum studies
+      definitionAuthorship: AI draft of 2027-01-01, awaiting review
+      reviewLabel: Drafted with AI assistance, open for review.
+- id: OE-SANDBOX-CONCEPT-curriculum-studies-permanent-identifier
+  type: oe:Concept
+  sandboxMeta:
+    created: '2027-01-01'
+    expiresOn: '2028-01-01'
+    status: active
+  version: 0.1.0
+  definedInVocabulary: CURRICULUM-STUDIES-v1.0.0
+  labels:
+    en: Permanent Identifier
+  aliases:
+    en:
+    - Persistent identifier
+  definitions:
+    en:
+      general: A unique name for a record that does not change, so that other records and publications can refer to it.
+  relations:
+    skos:related:
+    - OE-SANDBOX-CONCEPT-curriculum-studies-base-repository
+    - OE-SANDBOX-CONCEPT-curriculum-studies-fair-principles
+    - OE-SANDBOX-CONCEPT-curriculum-studies-federated-design
+    - OE-SANDBOX-CONCEPT-curriculum-studies-linked-data
+    - OE-SANDBOX-CONCEPT-curriculum-studies-record
+  examples:
+  - 'The DOI of a research article.'
+  nonExamples:
+  - 'The page number of a document that is revised every year.'
+  extensions:
+    oe:origin:
+      source: RFC-0044, terms of computational curriculum studies
+      definitionAuthorship: AI draft of 2027-01-01, awaiting review
+      reviewLabel: Drafted with AI assistance, open for review.
+- id: OE-SANDBOX-CONCEPT-curriculum-studies-project-space
+  type: oe:Concept
+  sandboxMeta:
+    created: '2027-01-01'
+    expiresOn: '2028-01-01'
+    status: active
+  version: 0.1.0
+  definedInVocabulary: CURRICULUM-STUDIES-v1.0.0
+  labels:
+    en: Project Space
+  definitions:
+    en:
+      general: A workspace for a group in OpenLPM with its own goals, members, roles and content.
+  relations:
+    skos:related:
+    - OE-SANDBOX-CONCEPT-curriculum-studies-federated-design
+    - OE-SANDBOX-CONCEPT-curriculum-studies-theory-of-schooling
+    - OE-SANDBOX-CONCEPT-curriculum-studies-user-interface
+  examples:
+  - 'A teacher education course works on a biology curriculum in its own space.'
+  nonExamples:
+  - 'A public page that nobody can comment on.'
+  extensions:
+    oe:origin:
+      source: RFC-0044, terms of computational curriculum studies
+      definitionAuthorship: AI draft of 2027-01-01, awaiting review
+      reviewLabel: Drafted with AI assistance, open for review.
+- id: OE-SANDBOX-CONCEPT-curriculum-studies-provenance
+  type: oe:Concept
+  sandboxMeta:
+    created: '2027-01-01'
+    expiresOn: '2028-01-01'
+    status: active
+  version: 0.1.0
+  definedInVocabulary: CURRICULUM-STUDIES-v1.0.0
+  labels:
+    en: Provenance
+  definitions:
+    en:
+      general: Information about the origin of a record. It states who or what created the record, from which source, and how it was checked or changed.
+  relations:
+    skos:related:
+    - OE-SANDBOX-CONCEPT-curriculum-studies-fair-principles
+    - OE-SANDBOX-CONCEPT-curriculum-studies-metadata
+    - OE-SANDBOX-CONCEPT-curriculum-studies-versioning
+  examples:
+  - 'A record states that a language model proposed it and that a program compared it with the source.'
+  nonExamples:
+  - 'A statement without a source.'
+  extensions:
+    oe:origin:
+      source: RFC-0044, terms of computational curriculum studies
+      definitionAuthorship: AI draft of 2027-01-01, awaiting review
+      reviewLabel: Drafted with AI assistance, open for review.
+- id: OE-SANDBOX-CONCEPT-curriculum-studies-record
+  type: oe:Concept
+  sandboxMeta:
+    created: '2027-01-01'
+    expiresOn: '2028-01-01'
+    status: active
+  version: 0.1.0
+  definedInVocabulary: CURRICULUM-STUDIES-v1.0.0
+  labels:
+    en: Record
+  definitions:
+    en:
+      general: A single structured entry in a base repository, such as one concept, one lesson or one publication.
+  relations:
+    skos:related:
+    - OE-SANDBOX-CONCEPT-curriculum-studies-base-repository
+    - OE-SANDBOX-CONCEPT-curriculum-studies-linked-data
+    - OE-SANDBOX-CONCEPT-curriculum-studies-metadata
+    - OE-SANDBOX-CONCEPT-curriculum-studies-permanent-identifier
+    - OE-SANDBOX-CONCEPT-curriculum-studies-versioning
+  examples:
+  - 'The entry for the concept cooperation in ConceptBase.'
+  nonExamples:
+  - 'A whole collection of entries.'
+  extensions:
+    oe:origin:
+      source: RFC-0044, terms of computational curriculum studies
+      definitionAuthorship: AI draft of 2027-01-01, awaiting review
+      reviewLabel: Drafted with AI assistance, open for review.
+- id: OE-SANDBOX-CONCEPT-curriculum-studies-theory-of-schooling
+  type: oe:Concept
+  sandboxMeta:
+    created: '2027-01-01'
+    expiresOn: '2028-01-01'
+    status: active
+  version: 0.1.0
+  definedInVocabulary: CURRICULUM-STUDIES-v1.0.0
+  labels:
+    en: Theory of Schooling
+  aliases:
+    en:
+    - ToS
+  definitions:
+    en:
+      general: A set of statements about what schools are for, how they work and how they could be better. A person, a community, a group, a book or a research tradition can hold one.
+  relations:
+    skos:related:
+    - OE-SANDBOX-CONCEPT-curriculum-studies-curriculum-coherence
+    - OE-SANDBOX-CONCEPT-curriculum-studies-instructional-program-coherence
+    - OE-SANDBOX-CONCEPT-curriculum-studies-fair-theory
+    - OE-SANDBOX-CONCEPT-curriculum-studies-project-space
+  examples:
+  - 'A school states that students should take part in decisions and that subjects should plan projects together.'
+  nonExamples:
+  - 'A list of school rules without a statement about their purpose.'
+  extensions:
+    oe:origin:
+      source: RFC-0044, terms of computational curriculum studies
+      definitionAuthorship: AI draft of 2027-01-01, awaiting review
+      reviewLabel: Drafted with AI assistance, open for review.
+- id: OE-SANDBOX-CONCEPT-curriculum-studies-user-interface
+  type: oe:Concept
+  sandboxMeta:
+    created: '2027-01-01'
+    expiresOn: '2028-01-01'
+    status: active
+  version: 0.1.0
+  definedInVocabulary: CURRICULUM-STUDIES-v1.0.0
+  labels:
+    en: User Interface
+  aliases:
+    en:
+    - UI
+  definitions:
+    en:
+      general: The part of a program that people see and use, such as a website, a map or a form.
+  relations:
+    skos:related:
+    - OE-SANDBOX-CONCEPT-curriculum-studies-project-space
+  examples:
+  - 'The page on which student teachers select goals for a lesson.'
+  nonExamples:
+  - 'The database behind the page.'
+  extensions:
+    oe:origin:
+      source: RFC-0044, terms of computational curriculum studies
+      definitionAuthorship: AI draft of 2027-01-01, awaiting review
+      reviewLabel: Drafted with AI assistance, open for review.
+- id: OE-SANDBOX-CONCEPT-curriculum-studies-versioning
+  type: oe:Concept
+  sandboxMeta:
+    created: '2027-01-01'
+    expiresOn: '2028-01-01'
+    status: active
+  version: 0.1.0
+  definedInVocabulary: CURRICULUM-STUDIES-v1.0.0
+  labels:
+    en: Versioning
+  definitions:
+    en:
+      general: Keeping the earlier states of a record or curriculum, so that people can see what was changed, when and why.
+  relations:
+    skos:related:
+    - OE-SANDBOX-CONCEPT-curriculum-studies-fair-theory
+    - OE-SANDBOX-CONCEPT-curriculum-studies-provenance
+    - OE-SANDBOX-CONCEPT-curriculum-studies-record
+  examples:
+  - 'A team compares the unit plan of this year with the plan of last year.'
+  nonExamples:
+  - 'Overwriting a file.'
+  extensions:
+    oe:origin:
+      source: RFC-0044, terms of computational curriculum studies
+      definitionAuthorship: AI draft of 2027-01-01, awaiting review
+      reviewLabel: Drafted with AI assistance, open for review.

@@ -1,0 +1,40 @@
+{
+  "definedInVocabulary": "CURRICULUM-STUDIES-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "Data in a structure that a computer program can process without guessing what each part means."
+    }
+  },
+  "examples": [
+    "A table that has separate columns for grade, subject and goal."
+  ],
+  "extensions": {
+    "oe:origin": {
+      "definitionAuthorship": "AI draft of 2027-01-01, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "RFC-0044, terms of computational curriculum studies"
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-curriculum-studies-machine-readable-data",
+  "labels": {
+    "en": "Machine-Readable Data"
+  },
+  "nonExamples": [
+    "A photograph of a curriculum page."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-curriculum-studies-academic-standards-exchange-format",
+      "OE-SANDBOX-CONCEPT-curriculum-studies-interoperability",
+      "OE-SANDBOX-CONCEPT-curriculum-studies-metadata",
+      "OE-SANDBOX-CONCEPT-curriculum-studies-ontology"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2027-01-01",
+    "expiresOn": "2028-01-01",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

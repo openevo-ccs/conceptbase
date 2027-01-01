@@ -1,0 +1,36 @@
+{
+  "definedInVocabulary": "CURRICULUM-STUDIES-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "The study of how information is created, organized, found, shared and used."
+    }
+  },
+  "examples": [
+    "Research on how teachers search for teaching materials."
+  ],
+  "extensions": {
+    "oe:origin": {
+      "definitionAuthorship": "AI draft of 2027-01-01, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "RFC-0044, terms of computational curriculum studies"
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-curriculum-studies-information-science",
+  "labels": {
+    "en": "Information Science"
+  },
+  "relations": {
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-curriculum-studies-fair-principles",
+      "OE-SANDBOX-CONCEPT-curriculum-studies-metadata",
+      "OE-SANDBOX-CONCEPT-curriculum-studies-ontology"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2027-01-01",
+    "expiresOn": "2028-01-01",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

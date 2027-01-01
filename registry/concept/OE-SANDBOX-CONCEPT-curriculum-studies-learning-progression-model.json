@@ -1,0 +1,46 @@
+{
+  "aliases": {
+    "en": [
+      "LPM"
+    ]
+  },
+  "definedInVocabulary": "CURRICULUM-STUDIES-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "A model in structured form that describes how learning goals, concepts and levels build on each other. Its parts and their relations are separate records that people and programs can read. Official curricula can be stored in the same form."
+    }
+  },
+  "examples": [
+    "The biology curriculum of a state as linked goals and concepts."
+  ],
+  "extensions": {
+    "oe:origin": {
+      "definitionAuthorship": "AI draft of 2027-01-01, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "RFC-0044, terms of computational curriculum studies"
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-curriculum-studies-learning-progression-model",
+  "labels": {
+    "en": "Learning Progression Model"
+  },
+  "nonExamples": [
+    "A scanned curriculum document."
+  ],
+  "relations": {
+    "skos:broader": [
+      "OE-SANDBOX-CONCEPT-curriculum-studies-learning-progression"
+    ],
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-curriculum-studies-fair-principles",
+      "OE-SANDBOX-CONCEPT-curriculum-studies-knowledge-graph"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2027-01-01",
+    "expiresOn": "2028-01-01",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}
