@@ -1,0 +1,42 @@
+{
+  "aliases": {
+    "en": [
+      "UI"
+    ]
+  },
+  "definedInVocabulary": "CURRICULUM-STUDIES-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "The part of a program that people see and use, such as a website, a map or a form."
+    }
+  },
+  "examples": [
+    "The page on which student teachers select goals for a lesson."
+  ],
+  "extensions": {
+    "oe:origin": {
+      "definitionAuthorship": "AI draft of 2027-01-01, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "RFC-0044, terms of computational curriculum studies"
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-curriculum-studies-user-interface",
+  "labels": {
+    "en": "User Interface"
+  },
+  "nonExamples": [
+    "The database behind the page."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-curriculum-studies-project-space"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2027-01-01",
+    "expiresOn": "2028-01-01",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

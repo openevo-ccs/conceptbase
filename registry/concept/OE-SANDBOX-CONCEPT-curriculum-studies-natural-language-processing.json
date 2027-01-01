@@ -1,0 +1,40 @@
+{
+  "aliases": {
+    "en": [
+      "NLP"
+    ]
+  },
+  "definedInVocabulary": "CURRICULUM-STUDIES-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "Computer methods that read, compare or generate human language."
+    }
+  },
+  "examples": [
+    "A program finds passages with similar meaning in two curricula."
+  ],
+  "extensions": {
+    "oe:origin": {
+      "definitionAuthorship": "AI draft of 2027-01-01, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "RFC-0044, terms of computational curriculum studies"
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-curriculum-studies-natural-language-processing",
+  "labels": {
+    "en": "Natural Language Processing"
+  },
+  "relations": {
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-curriculum-studies-computational-linguistics",
+      "OE-SANDBOX-CONCEPT-curriculum-studies-large-language-model"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2027-01-01",
+    "expiresOn": "2028-01-01",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

@@ -1,0 +1,35 @@
+{
+  "definedInVocabulary": "CURRICULUM-STUDIES-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "The scientific study of language with computational models and methods. It investigates, for example, how the meaning of a word depends on the words around it."
+    }
+  },
+  "examples": [
+    "A study compares the meaning of the word competition in biology and economics curricula."
+  ],
+  "extensions": {
+    "oe:origin": {
+      "definitionAuthorship": "AI draft of 2027-01-01, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "RFC-0044, terms of computational curriculum studies"
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-curriculum-studies-computational-linguistics",
+  "labels": {
+    "en": "Computational Linguistics"
+  },
+  "relations": {
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-curriculum-studies-computational-curriculum-studies",
+      "OE-SANDBOX-CONCEPT-curriculum-studies-natural-language-processing"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2027-01-01",
+    "expiresOn": "2028-01-01",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

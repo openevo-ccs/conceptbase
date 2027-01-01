@@ -1,0 +1,48 @@
+{
+  "citations": [
+    {
+      "doi": "10.1145/3447772",
+      "text": "Hogan, A., Blomqvist, E., Cochez, M., D’Amato, C., de Melo, G., Gutierrez, C., et al. (2021). Knowledge graphs. ACM Computing Surveys, 54(4), 1–37."
+    }
+  ],
+  "definedInVocabulary": "CURRICULUM-STUDIES-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "A network of facts in which items such as concepts, lessons and publications are connected by named relations. People and programs can follow the relations from one item to the next."
+    }
+  },
+  "examples": [
+    "A lesson addresses a concept, and the concept is explained in a publication."
+  ],
+  "extensions": {
+    "oe:origin": {
+      "definitionAuthorship": "AI draft of 2027-01-01, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "RFC-0044, terms of computational curriculum studies"
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-curriculum-studies-knowledge-graph",
+  "labels": {
+    "en": "Knowledge Graph"
+  },
+  "nonExamples": [
+    "A list of lessons without relations."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-curriculum-studies-base-repository",
+      "OE-SANDBOX-CONCEPT-curriculum-studies-learning-progression-model",
+      "OE-SANDBOX-CONCEPT-curriculum-studies-linked-data",
+      "OE-SANDBOX-CONCEPT-curriculum-studies-network-science",
+      "OE-SANDBOX-CONCEPT-curriculum-studies-neurosymbolic-ai",
+      "OE-SANDBOX-CONCEPT-curriculum-studies-ontology"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2027-01-01",
+    "expiresOn": "2028-01-01",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

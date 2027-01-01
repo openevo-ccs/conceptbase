@@ -1,0 +1,46 @@
+{
+  "citations": [
+    {
+      "doi": "10.1002/sce.21525",
+      "text": "Jin, H., Mikeska, J. N., Hokayem, H., & Mavronikolas, E. (2019). Toward coherence in curriculum, instruction, and assessment: A review of learning progression literature. Science Education, 103(5), 1206–1234."
+    }
+  ],
+  "definedInVocabulary": "CURRICULUM-STUDIES-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "A kind of curriculum coherence that describes how subjects or parallel topics connect within the same year. Some authors use the term differently (see Jin et al., 2019)."
+    }
+  },
+  "examples": [
+    "Biology and ethics teach human cooperation in the same term and refer to each other."
+  ],
+  "extensions": {
+    "oe:origin": {
+      "definitionAuthorship": "AI draft of 2027-01-01, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "RFC-0044, terms of computational curriculum studies"
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-curriculum-studies-horizontal-coherence",
+  "labels": {
+    "en": "Horizontal Coherence"
+  },
+  "nonExamples": [
+    "A topic returns in the same subject two years later."
+  ],
+  "relations": {
+    "skos:broader": [
+      "OE-SANDBOX-CONCEPT-curriculum-studies-curriculum-coherence"
+    ],
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-curriculum-studies-vertical-coherence"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2027-01-01",
+    "expiresOn": "2028-01-01",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

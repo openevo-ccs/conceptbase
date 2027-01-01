@@ -1,0 +1,40 @@
+{
+  "definedInVocabulary": "CURRICULUM-STUDIES-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "A way to connect independent projects. Each project keeps its own data and rules, and shared identifiers and formats allow the projects to use each other’s records."
+    }
+  },
+  "examples": [
+    "Two school networks adapt a unit from each other and keep their own goals."
+  ],
+  "extensions": {
+    "oe:origin": {
+      "definitionAuthorship": "AI draft of 2027-01-01, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "RFC-0044, terms of computational curriculum studies"
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-curriculum-studies-federated-design",
+  "labels": {
+    "en": "Federated Design"
+  },
+  "nonExamples": [
+    "One central database in which a single group decides about all content."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-curriculum-studies-interoperability",
+      "OE-SANDBOX-CONCEPT-curriculum-studies-open-source-software",
+      "OE-SANDBOX-CONCEPT-curriculum-studies-permanent-identifier",
+      "OE-SANDBOX-CONCEPT-curriculum-studies-project-space"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2027-01-01",
+    "expiresOn": "2028-01-01",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

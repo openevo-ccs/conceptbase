@@ -1,0 +1,42 @@
+{
+  "citations": [
+    {
+      "doi": "10.1155/2019/2108423",
+      "text": "Siew, C. S. Q., Wulff, D. U., Beckage, N. M., & Kenett, Y. N. (2019). Cognitive network science: A review of research on cognition through the lens of network representations, processes, and dynamics. Complexity, 2019, 2108423."
+    }
+  ],
+  "definedInVocabulary": "CURRICULUM-STUDIES-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "The study of systems as networks of items and connections. Its measures describe the position of an item and the structure of the whole network."
+    }
+  },
+  "examples": [
+    "A study finds the concepts that connect many topics of a curriculum."
+  ],
+  "extensions": {
+    "oe:origin": {
+      "definitionAuthorship": "AI draft of 2027-01-01, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "RFC-0044, terms of computational curriculum studies"
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-curriculum-studies-network-science",
+  "labels": {
+    "en": "Network Science"
+  },
+  "relations": {
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-curriculum-studies-computational-curriculum-studies",
+      "OE-SANDBOX-CONCEPT-curriculum-studies-knowledge-graph",
+      "OE-SANDBOX-CONCEPT-curriculum-studies-metascience"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2027-01-01",
+    "expiresOn": "2028-01-01",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

@@ -1,0 +1,56 @@
+{
+  "aliases": {
+    "en": [
+      "LP"
+    ]
+  },
+  "citations": [
+    {
+      "doi": "10.1002/sce.21168",
+      "text": "Lehrer, R., & Schauble, L. (2015). Learning progressions: The whole world is NOT a stage. Science Education, 99(3), 432–437."
+    },
+    {
+      "doi": "10.1002/tea.20316",
+      "text": "Duncan, R. G., & Hmelo-Silver, C. E. (2009). Learning progressions: Aligning curriculum, instruction, and assessment. Journal of Research in Science Teaching, 46(6), 606–609."
+    }
+  ],
+  "definedInVocabulary": "CURRICULUM-STUDIES-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "A model of how student learning develops over an extended period of time."
+    }
+  },
+  "examples": [
+    "A sequence from noticing differences between animals to explaining how populations change."
+  ],
+  "extensions": {
+    "oe:origin": {
+      "definitionAuthorship": "AI draft of 2027-01-01, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "RFC-0044, terms of computational curriculum studies"
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-curriculum-studies-learning-progression",
+  "labels": {
+    "en": "Learning Progression"
+  },
+  "nonExamples": [
+    "A list of textbook chapters without an assumption about learning."
+  ],
+  "relations": {
+    "skos:narrower": [
+      "OE-SANDBOX-CONCEPT-curriculum-studies-learning-progression-model"
+    ],
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-curriculum-studies-curriculum-coherence",
+      "OE-SANDBOX-CONCEPT-curriculum-studies-vertical-coherence"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2027-01-01",
+    "expiresOn": "2028-01-01",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

@@ -1,0 +1,45 @@
+{
+  "citations": [
+    {
+      "doi": "10.1177/17456916251401850",
+      "text": "Van Lissa, C. J., Peikert, A., Ernst, M. S., van Dongen, N. N. N., Schönbrodt, F. D., & Brandmaier, A. M. (2026). To be FAIR: Theory specification needs an update. Perspectives on Psychological Science, 21(2), 173–191."
+    }
+  ],
+  "definedInVocabulary": "CURRICULUM-STUDIES-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "A theory that is described as a findable, accessible, interoperable and reusable object, so that people can share it and improve it step by step."
+    }
+  },
+  "examples": [
+    "The statements of a theory are published with identifiers, sources and versions."
+  ],
+  "extensions": {
+    "oe:origin": {
+      "definitionAuthorship": "AI draft of 2027-01-01, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "RFC-0044, terms of computational curriculum studies"
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-curriculum-studies-fair-theory",
+  "labels": {
+    "en": "FAIR Theory"
+  },
+  "nonExamples": [
+    "A theory that is mentioned in a paper without stating its assumptions."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-curriculum-studies-fair-principles",
+      "OE-SANDBOX-CONCEPT-curriculum-studies-theory-of-schooling",
+      "OE-SANDBOX-CONCEPT-curriculum-studies-versioning"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2027-01-01",
+    "expiresOn": "2028-01-01",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

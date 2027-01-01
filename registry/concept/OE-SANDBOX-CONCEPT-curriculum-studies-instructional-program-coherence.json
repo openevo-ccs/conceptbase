@@ -1,0 +1,49 @@
+{
+  "aliases": {
+    "en": [
+      "Program coherence"
+    ]
+  },
+  "citations": [
+    {
+      "doi": "10.3102/01623737023004297",
+      "text": "Newmann, F. M., Smith, B., Allensworth, E., & Bryk, A. S. (2001). Instructional program coherence: What it is and why it should guide school improvement policy. Educational Evaluation and Policy Analysis, 23(4), 297–321."
+    }
+  ],
+  "definedInVocabulary": "CURRICULUM-STUDIES-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "How far the programs for students and staff of a school follow a common framework over time. The framework guides curriculum, teaching, assessment and learning climate. Working conditions and resources support it."
+    }
+  },
+  "examples": [
+    "A school aligns its staff training, timetable and teaching materials with one shared approach to reading."
+  ],
+  "extensions": {
+    "oe:origin": {
+      "definitionAuthorship": "AI draft of 2027-01-01, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "RFC-0044, terms of computational curriculum studies"
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-curriculum-studies-instructional-program-coherence",
+  "labels": {
+    "en": "Instructional Program Coherence"
+  },
+  "nonExamples": [
+    "A school starts many separate programs that compete for the time of the teachers."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-curriculum-studies-curriculum-coherence",
+      "OE-SANDBOX-CONCEPT-curriculum-studies-theory-of-schooling"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2027-01-01",
+    "expiresOn": "2028-01-01",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

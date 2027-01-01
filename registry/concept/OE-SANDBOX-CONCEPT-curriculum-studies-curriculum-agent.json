@@ -1,0 +1,40 @@
+{
+  "definedInVocabulary": "CURRICULUM-STUDIES-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "An AI program with a defined role in curriculum work, such as finding sources, comparing curricula or criticizing a draft. People judge its proposals."
+    }
+  },
+  "examples": [
+    "An agent reads a unit plan and lists goals that have no matching learning activity."
+  ],
+  "extensions": {
+    "oe:origin": {
+      "definitionAuthorship": "AI draft of 2027-01-01, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "RFC-0044, terms of computational curriculum studies"
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-curriculum-studies-curriculum-agent",
+  "labels": {
+    "en": "Curriculum Agent"
+  },
+  "nonExamples": [
+    "A general chatbot without a defined role or access to records."
+  ],
+  "relations": {
+    "skos:broader": [
+      "OE-SANDBOX-CONCEPT-curriculum-studies-agentic-ai"
+    ],
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-curriculum-studies-large-language-model"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2027-01-01",
+    "expiresOn": "2028-01-01",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}

@@ -1,0 +1,46 @@
+{
+  "aliases": {
+    "en": [
+      "Persistent identifier"
+    ]
+  },
+  "definedInVocabulary": "CURRICULUM-STUDIES-v1.0.0",
+  "definitions": {
+    "en": {
+      "general": "A unique name for a record that does not change, so that other records and publications can refer to it."
+    }
+  },
+  "examples": [
+    "The DOI of a research article."
+  ],
+  "extensions": {
+    "oe:origin": {
+      "definitionAuthorship": "AI draft of 2027-01-01, awaiting review",
+      "reviewLabel": "Drafted with AI assistance, open for review.",
+      "source": "RFC-0044, terms of computational curriculum studies"
+    }
+  },
+  "id": "OE-SANDBOX-CONCEPT-curriculum-studies-permanent-identifier",
+  "labels": {
+    "en": "Permanent Identifier"
+  },
+  "nonExamples": [
+    "The page number of a document that is revised every year."
+  ],
+  "relations": {
+    "skos:related": [
+      "OE-SANDBOX-CONCEPT-curriculum-studies-base-repository",
+      "OE-SANDBOX-CONCEPT-curriculum-studies-fair-principles",
+      "OE-SANDBOX-CONCEPT-curriculum-studies-federated-design",
+      "OE-SANDBOX-CONCEPT-curriculum-studies-linked-data",
+      "OE-SANDBOX-CONCEPT-curriculum-studies-record"
+    ]
+  },
+  "sandboxMeta": {
+    "created": "2027-01-01",
+    "expiresOn": "2028-01-01",
+    "status": "active"
+  },
+  "type": "oe:Concept",
+  "version": "0.1.0"
+}
